@@ -1155,45 +1155,57 @@ Die Strecke lässt sich in beliebige Abschnitte teilen. Wer nur einen Tag hat, f
   },
   {
     slug: 'woerthersee-hotels-alle-budgets',
-    title: 'Wörthersee-Unterkünfte für jedes Budget – vom Camping bis zum Luxushotel',
-    excerpt: 'Ob Luxushotel in Velden, günstige Ferienwohnung in Maria Wörth oder Campingplatz direkt am Seeufer – hier findest du die passende Unterkunft für jedes Budget am Wörthersee.',
+    planningMistakes: [
+      { fehler: 'Ein „Seehotel“ buchen und selbstverständlich einen eigenen Badeplatz erwarten', besser: 'Nicht jedes Haus mit Seeblick hat einen eigenen Strand oder Steg – manche liegen oberhalb des Ufers oder an der Straße. Vor dem Buchen nachfragen oder die Lage auf der Karte prüfen. Ohne eigenen Zugang bleiben die Strandbäder und die freien Seezugänge.' },
+      { fehler: 'Ohne Auto am Südufer wohnen und täglich nach Velden oder Klagenfurt wollen', besser: 'Die Bahn fährt nur am Nordufer (Krumpendorf, Pörtschach, Velden). Am Südufer ist man auf Bus, Rad oder Schiff angewiesen, und die Schiffe fahren nur in der Saison. Wer ohne Auto kommt, wohnt am Nordufer oder in Klagenfurt bequemer.' },
+      { fehler: 'Den Parkplatz erst bei der Ankunft klären', besser: 'In Velden und Pörtschach kann Parkraum im Sommer knapp sein. Vorab fragen, ob die Unterkunft einen Parkplatz hat und ob er extra kostet.' },
+    ],
+    title: 'Wörthersee-Unterkünfte für jedes Budget – vom Campingplatz bis zum Schlosshotel',
+    excerpt: 'Schlosshotel in Velden, Pension in Pörtschach, Ferienwohnung am Südufer oder Campingplatz neben dem Strandbad Klagenfurt: welches Ufer zu welchem Urlaub passt und worauf man beim Buchen achten sollte.',
     date: '2026-05-23',
     category: 'Unterkunft',
     region: 'kaernten',
-    bestSeason: 'Ganzjährig',
-    highlights: ['Überblick von Camping (22 €) bis Luxus (300 €+)', 'Günstige Geheimtipps abseits von Velden', 'Konkrete Buchungshinweise für Hochsaison'],
+    bestSeason: 'Mai–September',
+    highlights: ['Nordufer mit Bahn, Südufer ruhiger, Klagenfurt mit Stadt', 'Drei Schlosshotels direkt am Ufer', 'Campingplatz neben dem Strandbad Klagenfurt'],
     content: `
-Der Wörthersee gilt als mondäner Urlaubssee – und das stimmt für Velden und Pörtschach. Aber: Es gibt für jedes Budget die richtige Unterkunft. Hier ist der komplette Überblick, damit du nicht zu viel zahlst.
+Der Wörthersee hat den Ruf des mondänen Sommersees – und an den Promenaden von Velden und Pörtschach stimmt das auch. Rund um den See gibt es aber alles vom Campingplatz bis zum Schlosshotel. Oft wichtiger als die Preisklasse ist die Frage, an welchem Ufer man wohnt. Konkrete Preise nennen wir bewusst nicht: Sie schwanken mit Saison und Nachfrage stark – aktuelle Angebote zeigen die Unterkünfte selbst und die Buchungsportale.
 
-## Luxus: Velden am See (ab 300 €/Nacht)
+## Welches Ufer passt zu mir?
 
-### Casino Velden & Casineum Hotel
-Direkt am See, historisches Gebäude, exzellenter Service. Die bekannteste Adresse am Wörthersee. Buchung früh, da oft ausgebucht.
+### Nordufer: Krumpendorf, Pörtschach, Velden
+Am Nordufer liegen die bekannten Orte, und nur hier fährt die Bahn: Krumpendorf, Pörtschach und Velden haben Bahnhöfe, dazu Strandbäder und Schiffsanlegestellen. Das passt, wenn man ohne Auto anreist oder abends an die Promenade will. **Velden** an der Westbucht ist der belebteste Ort, mit Seecorso, Schloss und Casino ([mehr zu Velden](/blog/velden-am-woerthersee-urlaub)). **Pörtschach** hat das Promenadenbad und gleich zwei Schiffsanlegestellen. **Krumpendorf** grenzt im Osten an Klagenfurt und ist ruhiger; das Kropfitschbad dort hat einen langen Badesteg.
 
-### Seepark Hotel Klagenfurt
-Weniger bekannt als Velden, dafür direkter Seezugang und modernes Design. Häufig günstiger als die Veldener Konkurrenz bei gleichem Komfort.
+### Südufer: Maria Wörth, Reifnitz, Dellach
+Das Südufer gilt als ruhiger als die Nordseite. Bekanntestes Ziel ist die Halbinsel von [Maria Wörth](/blog/maria-woerth-woerthersee) mit ihren Kirchen, bei Reifnitz gibt es freie Seezugänge. Eine Bahn gibt es hier nicht – unterwegs ist man mit Bus, Rad oder in der Saison mit der [Wörthersee-Schifffahrt](/blog/woerthersee-schifffahrt).
 
-## Mittelklasse: 80–180 €/Nacht
+### Klagenfurt und die Ostbucht
+Wer Stadt und See verbinden will, wohnt in Klagenfurt. Am Ostende des Sees liegen das Strandbad Klagenfurt, der Europapark und [Minimundus](/blog/minimundus-klagenfurt) nebeneinander; in die Altstadt kommt man mit dem Stadtbus oder mit dem Rad am Lendkanal entlang.
 
-### Pörtschach – beste Mittelklasse-Option
-Ruhiger als Velden, aber ebenfalls direkt am See. Hotels mit Seezugang ab 100 €/Nacht. Gute Infrastruktur, kurze Wege.
+## Gehoben: Schlosshotels direkt am Ufer
+Die Kärnten Werbung nennt drei Schlosshotels am Wörthersee:
+- **Falkensteiner Schlosshotel Velden:** das Schloss aus der Fernsehserie „Ein Schloss am Wörthersee“, direkt an der Seepromenade, mit großem Spa-Bereich
+- **Hotel Schloss Seefels:** zwischen Pörtschach und Velden in der Gemeinde Techelsberg, zum Teil in den Fels gebaut; Besonderheit ist ein in den See eingelassener Pool, der ganzjährig beheizt wird
+- **Hotel Schloss Leonstain** in Pörtschach: Zimmer im Biedermeierstil in einem um 1550 errichteten Bau, dazu Badestrand und Beachrestaurant; prominentester Gast war laut Kärnten Werbung Johannes Brahms, der 1877 in Pörtschach komponierte
 
-### Krumpendorf – unterschätzter Geheimtipp
-Gemeinde am Ostufer – günstigere Unterkünfte bei identischem Seeblick und ruhigerem Ambiente. Autobus nach Klagenfurt fährt regelmäßig.
+Mitten in Velden, gegenüber dem Casino, liegt außerdem das **Casinohotel Velden** – laut Buchungsportalen mit eigenem Seezugang.
 
-## Budget: Ferienwohnungen & Camping (22–70 €/Nacht)
+## In Klagenfurt: am Lendkanal statt am Seeufer
+**Das Seepark** (vier Sterne, früher Seepark Hotel) liegt nicht direkt am Wörthersee, sondern am Lendkanal, unweit von Europapark und Minimundus. Das Haus hat unter anderem ein 25-Meter-Sportbecken. Wer lieber in der Altstadt wohnt, findet dort Hotels und Ferienwohnungen – zum Baden geht es dann mit Bus oder Rad an den See.
 
-### Ferienwohnungen in Maria Wörth
-Südliches Seeufer, weniger touristisch als Norden, private Vermieter oft sehr günstig. Suche auf booking.com oder Airbnb.
+## Mittlere Preisklasse: Pensionen und kleinere Hotels
+Neben den großen Häusern gibt es an beiden Ufern Pensionen, Gasthöfe und kleinere Hotels, manche mit eigenem Badesteg. Ob ein Haus wirklich direkt am Wasser liegt, verraten am zuverlässigsten die Karte im Buchungsportal und eine kurze Nachfrage.
 
-### Camping Metnitzstrand Klagenfurt
-Campingplatz direkt am Wörthersee, nur 5 km vom Stadtzentrum. Stellplatz ab 22 €/Nacht, Bungalows ab 50 €.
+## Günstig: Ferienwohnung oder Campingplatz
+Ferienwohnungen und Privatzimmer gibt es rund um den See, auch in den Orten etwas oberhalb des Ufers – dann braucht man zum Baden allerdings Rad, Bus oder Auto.
 
-## Worauf immer achten
-- Seezugang: Nicht alle "Seehotels" haben direkten Zugang – im Zweifelsfall nachfragen oder in den Fotos prüfen
-- Parken: In Velden und Pörtschach teuer – Unterkunft mit kostenlosem Parkplatz wählen
-- Hochsaison Juli/August: Mindestens 3 Monate vorher buchen
-- Nebensaison Mai/Juni und September: Oft nur 60% des Sommerpreises
+Direkt neben dem Strandbad Klagenfurt, am Metnitzstrand, liegt der **Falkensteiner Camping Wörthersee** mit über vier Hektar Fläche; geöffnet ist er laut Campingportalen etwa von Mai bis September. Weitere Plätze direkt am Wasser – auch an den Nachbarseen – stehen im Artikel [Camping direkt am Kärntner See](/blog/camping-kaernten-direkt-am-see).
+
+## Wann buchen?
+- **Juli und August:** früh buchen, vor allem für Häuser mit eigenem Seezugang und Stellplätze am Ufer
+- **Mai, Juni, September:** am See ruhiger, Unterkünfte sind oft leichter zu bekommen – die Schifffahrt fährt im Frühjahr und Herbst aber nicht alle Stationen an, Fahrplan vorab prüfen
+- **Herbst und Winter:** manche Häuser am See schließen außerhalb der Saison, der Campingplatz in Klagenfurt ebenfalls – Öffnungszeiten vorab prüfen
+
+Wo du schwimmen kannst, steht in der Übersicht [Badestellen am Wörthersee](/blog/beste-badestellen-woerthersee). Unterkünfte direkt am Wasser an anderen Seen sammelt die Seite [Unterkünfte am See](/unterkuenfte/am-see).
     `,
     affiliateLinks: [
       { label: 'Hotels am Wörthersee – booking.com', url: 'https://www.booking.com/region/at/worthersee.de.html' },
@@ -1202,93 +1214,100 @@ Campingplatz direkt am Wörthersee, nur 5 km vom Stadtzentrum. Stellplatz ab 22 
   },
   {
     slug: 'glamping-kaernten-tipps',
-    title: 'Glamping in Kärnten – die schönsten Naturübernachtungen mit Komfort',
-    excerpt: 'Safarizelt am Faaker See, Almhütte auf dem Dobratsch, Öko-Lodge am Weissensee – Kärnten bietet einzigartige Glamping-Erlebnisse zwischen Bergen und Seen.',
+    planningMistakes: [
+      { fehler: 'Glamping mit Hotelservice verwechseln', besser: 'Bettwäsche, Handtücher, Endreinigung und Frühstück sind nicht überall im Preis enthalten, und nicht jedes Zelt hat eine eigene Küche oder ein eigenes Bad. Vor dem Buchen nachlesen, was dabei ist.' },
+      { fehler: 'Im Frühjahr oder Herbst mit lauen Sommernächten rechnen', besser: 'Zelte und Mobilheime kühlen nachts schnell aus, besonders in höheren Lagen wie am Weissensee (930 m). Nach Heizung fragen und warme Kleidung einpacken.' },
+    ],
+    title: 'Glamping in Kärnten – Lodge-Zelt, Erdhaus und Chalet statt Hotelzimmer',
+    excerpt: 'Glamping-Zelte und Baumzelte am Pirkdorfer See, Mobilheime direkt am Faaker See, Erdhäuser am Weissensee und Chalets an der Piste in Bad Kleinkirchheim: echte Kärntner Adressen für Naturnächte mit Komfort – und worauf man beim Buchen achtet.',
     date: '2026-05-19',
     category: 'Unterkunft',
     region: 'kaernten',
     bestSeason: 'Mai–September',
-    highlights: ['Naturnächte ohne eigene Ausrüstung nötig', 'Von Safarizelt bis Baumhaus', 'Romantikpakete mit lokalem Wein & Almjause'],
+    highlights: ['Glamping-Resort am Pirkdorfer See unter der Petzen', 'Erdhäuser am Weissensee, ganzjährig buchbar', 'Keine eigene Ausrüstung nötig'],
     content: `
-Glamping – also Camping mit Komfort – hat sich in Kärnten in den letzten Jahren enorm entwickelt. Die Kulisse aus Bergen und Seen macht die Region prädestiniert für außergewöhnliche Übernachtungserlebnisse ohne Abstriche beim Komfort.
+Glamping – ein Kunstwort aus „glamourös“ und „Camping“ – heißt: draußen in der Natur übernachten, aber mit richtigem Bett und meist eigenem Bad. In Kärnten reicht die Spanne vom Lodge-Zelt auf dem Campingplatz bis zum Chalet. Die Kärnten Werbung sammelt solche Adressen unter dem Titel [Unterkünfte der besonderen Art](https://www.kaernten.at/aktivitaeten/sommer/kultur-kulinarik/unterkuenfte-der-besonderen-art/) – vom Chalet über Troadkasten und Erdhäuschen bis zum Baumzelt.
 
 ## Was ist Glamping?
-Zwischen einfachem Camping und Hotelzimmer: vorgefertigte Zelte, Holzlodges oder Almhütten mit Bett, oft eigenem Bad und manchmal Frühstücksservice. Keine eigene Ausrüstung nötig.
+Etwas zwischen Zeltplatz und Hotelzimmer: fest aufgebaute Zelte, Mobilheime, Tiny Houses oder kleine Holzhäuser mit Betten, oft mit eigenem Bad und Küche. Eigene Ausrüstung braucht man nicht. Was genau dabei ist – Bettwäsche, Handtücher, Frühstück –, unterscheidet sich je Anbieter.
 
-## Die besten Glamping-Spots in Kärnten
+## Vier Adressen in Kärnten
 
-### Safarizelt am Faaker See
-Direkt am türkisblauen Wasser, mit Seeblick vom Bett. Ab ca. 120 €/Nacht für 2 Personen. Frühstück auf der Terrasse mit Mittagskogel-Panorama.
+### Lakeside Petzen Glamping am Pirkdorfer See
+In Südkärnten, in Feistritz ob Bleiburg, liegt am Pirkdorfer See ein Campingplatz mit eigenem Glamping-Bereich. Laut Kärnten Werbung gibt es dort 8 Glamping-Zelte, 7 Chalets und 3 Baumzelte; der Betreiber nennt außerdem Tiny Houses, einen Pool, eine Sauna und einen Kinderspielbereich. Über dem See steht die Petzen mit ihrem Wander- und Skigebiet. Laut Betreiber ist die Anlage ganzjährig geöffnet und hundefreundlich.
 
-### Almhütten auf der Villacher Alpe (Dobratsch)
-Umgebaute Almhütten auf über 1.700 m Seehöhe, umgeben vom Naturpark. Einzigartige Lage, Sterne-Himmel ohne Lichtverschmutzung.
+### Mobilheime direkt am Faaker See
+Ohne Zelt, aber mit Seezugang: Das Strandcamping Gruber in Faak am See vermietet laut eigener Website 19 Mobilheime direkt am Ufer, je 25 m² groß mit 9 m² Holzterrasse und für bis zu fünf Personen. Zum Platz gehören eine große Liegewiese mit Kiesstrand und ein eigener Badesteg. Mehr zum See: [Badestellen am Faaker See](/blog/faaker-see-badestellen).
 
-### Weissensee Öko-Lodge
-Am unberührten Weissensee: Lodges aus Naturmaterialien, Motorbootverbot garantiert absolute Stille. Abends kein Lärm, nur Wasser und Wind.
+### Erdhäuser am Weissensee
+Die Ferienanlage Morgenfurt am Weissensee hat neben Apartments sogenannte Erdhäuser, die die Kärnten Werbung ebenfalls zu den besonderen Unterkünften zählt. Laut Betreiber kühlen sie sich im Sommer ohne Technik über die Erde, jedes hat eine eigene Südterrasse mit gemauerter Steinliege, und sie sind ganzjährig buchbar. Der Weissensee liegt auf 930 m, private Motorboote sind auf dem See nicht erlaubt – entsprechend still ist es am Wasser. Mehr dazu: [Weissensee](/blog/weissensee-kaernten-geheimtipp).
 
-### Bauernhof-Glamping in den Nockbergen
-Kärntner Bauernhöfe im UNESCO-Biosphärenpark bieten zunehmend komfortable Unterkünfte – traditionelles Kärnten-Feeling mit Komfort.
+### Chalets an der Piste in Bad Kleinkirchheim
+Kein Zelt, aber auf derselben Liste der Kärnten Werbung: die Trattlers Hof-Chalets in Bad Kleinkirchheim. Laut Betreiber sind es 14 Chalets direkt an der Skipiste und an den Wander- und Radwegen der Nockberge; laut Buchungsportal mit privatem Spa-Bereich und beheiztem Außenbad. Mehr zur Gegend: [Bad Kleinkirchheim](/blog/bad-kleinkirchheim-therme-ski) und [Nockberge](/blog/nockberge-biosphaerenpark-wandern).
 
 ## Preise und Buchung
-- Preisrahmen: 80–200 €/Nacht für 2 Personen
-- Buchung: Direkt beim Anbieter oder über glamping.info
+- **Preise:** schwanken stark mit Saison, Größe und Personenzahl – direkt beim Anbieter oder im Buchungsportal vergleichen. Konkrete Beträge nennen wir bewusst nicht.
+- **Früh dran sein:** Glamping-Einheiten gibt es auf jedem Platz nur wenige. Für Juli und August lohnt es sich, früh zu buchen.
+- **Weitere Adressen:** Kärntner Campingplätze mit Mietunterkünften listet unter anderem das Portal camping.at.
 
-## Wann buchen?
-Glamping-Plätze sind limitiert. Für Juli/August spätestens im März buchen – besonders Seezugang-Plätze sind begehrt.
-
-## Tipp für Romantiker
-Almhütten mit eigenem Whirlpool und Bergblick sind die romantischste Option. Viele Anbieter haben Pärchenpakete mit lokalem Wein, Kärnter Jause und geführter Almwanderung.
+## Lieber klassisch campen?
+Wer das eigene Zelt oder den Wohnwagen mitbringt, findet fünf Plätze direkt am Wasser im Artikel [Camping direkt am Kärntner See](/blog/camping-kaernten-direkt-am-see).
     `,
     affiliateLinks: [
-      { label: 'Glamping & besondere Unterkünfte Kärnten – booking.com', url: 'https://www.booking.com/searchresults.de.html?ss=K%C3%A4rnten&nflt=class%3D1' },
+      { label: 'Unterkünfte in Kärnten vergleichen – booking.com', url: 'https://www.booking.com/searchresults.de.html?ss=K%C3%A4rnten' },
     ],
   },
   {
     slug: 'camping-kaernten-direkt-am-see',
-    title: 'Camping direkt am Kärntner See – die 5 besten Plätze für Naturliebhaber',
-    excerpt: 'Zelt auf, See direkt davor, morgens ins Wasser springen: Diese fünf Campingplätze in Kärnten bieten die unmittelbarste Verbindung zu Natur und Wasser – ab 20 €/Nacht.',
+    planningMistakes: [
+      { fehler: 'Mit dem Hund zum Camping Brunner am See fahren', besser: 'Laut Campingportal sind dort keine Hunde erlaubt. Bei Camping Knaller am Weissensee sind Hunde willkommen (nur nicht im Strandbad), auch der Platz am Pirkdorfer See wirbt als hundefreundlich. Im Zweifel vorab beim Platz nachfragen.' },
+      { fehler: 'Im Oktober spontan am Wörthersee zelten wollen', besser: 'Der Falkensteiner Camping Wörthersee in Klagenfurt hat laut Campingportal nur etwa von Mai bis September geöffnet. Für Herbst- und Wintercamping eignen sich ganzjährig geöffnete Plätze wie Brunner am See oder Knaller am Weissensee.' },
+    ],
+    title: 'Camping direkt am Kärntner See – fünf Plätze am Ufer im Überblick',
+    excerpt: 'Zelt auf, See davor: fünf Campingplätze direkt am Wasser – am Ossiacher, Millstätter, Faaker und Weissensee sowie neben dem Strandbad Klagenfurt am Wörthersee. Mit Lage, Saison und dem, was man vorab wissen sollte.',
     date: '2026-05-11',
     category: 'Unterkunft',
     region: 'kaernten',
     bestSeason: 'Mai–September',
-    highlights: ['5 Plätze direkt am Seeufer', 'Ab 20 €/Nacht (Zelt + 2 Personen)', 'Wörthersee, Millstätter See, Weissensee & mehr'],
+    highlights: ['Fünf Plätze mit direktem Seezugang', 'Zwei davon ganzjährig geöffnet', 'Ossiacher, Millstätter, Faaker, Weissensee und Wörthersee'],
     content: `
-Es gibt keine naturverbundenere Art, Kärntens Seen zu erleben, als morgens das Zelt zu öffnen und direkt ins Wasser zu springen. Diese fünf Campingplätze machen genau das möglich.
+Am Kärntner See zelten heißt im besten Fall: morgens das Zelt öffnen und nach ein paar Schritten im Wasser stehen. Diese fünf Plätze liegen direkt am Ufer. Preise nennen wir bewusst nicht – sie hängen stark von Saison, Stellplatz und Personenzahl ab; die aktuellen Tarife stehen bei den Plätzen selbst.
 
-## Die 5 besten Campingplätze direkt am See
+## Fünf Campingplätze direkt am See
 
-### 1. Camping Ossiacher See Süd – Strandcamping
-- See: Ossiacher See, Südseite
-- Lage: Direkt am Seeufer, flaches Gelände
-- Preis: Ab 25 €/Nacht (2 Personen + Zelt)
-- Besonderheit: Eigener Badestrand, Segelbootverleih, sehr familienfreundlich, gute Sanitäranlagen
+### 1. Seecamping Berghof (Ossiacher See)
+- **Lage:** am Südufer des Ossiacher Sees bei Landskron (Villach), terrassenförmige Wiesen direkt am Wasser mit schattenspendenden Bäumen
+- **Besonderheit:** laut Betreiber seit rund 70 Jahren in Familienhand; direkter Seezugang, eigene Liegewiesen und rund ein Kilometer Uferpromenade
+- **Mehr zum See:** [Ossiacher See](/blog/ossiacher-see-badeurlaub)
 
 ### 2. Camping Brunner am See (Millstätter See)
-- See: Millstätter See
-- Lage: 50 Meter vom Seeufer
-- Preis: Ab 30 €/Nacht
-- Besonderheit: Familienbetrieb seit 60 Jahren, ruhige Lage, hervorragende Sanitäranlagen
+- **Lage:** in Döbriach am Ostende des Millstätter Sees, direkt am Ufer
+- **Besonderheit:** 1965 eröffnet und laut Betreiber ganzjährig geöffnet; Hunde sind laut Campingportal nicht erlaubt
+- **Mehr zum See:** [Millstätter See](/blog/millstaetter-see-wandern-und-schwimmen)
 
-### 3. Strandcamping Metnitz (Wörthersee)
-- See: Wörthersee, Ostufer Klagenfurt
-- Preis: Ab 22 €/Nacht
-- Besonderheit: Günstigster Campingplatz mit direktem Wörthersee-Zugang, Stadtbus nach Klagenfurt verfügbar
+### 3. Falkensteiner Camping Wörthersee (Klagenfurt)
+- **Lage:** am Metnitzstrand im Osten des Wörthersees, direkt neben dem Strandbad Klagenfurt; Europapark und [Minimundus](/blog/minimundus-klagenfurt) liegen gleich daneben
+- **Besonderheit:** über vier Hektar Fläche, laut Campingportal etwa von Mai bis September geöffnet; in die Innenstadt geht es mit dem Stadtbus oder mit dem Rad am Lendkanal entlang
+- **Mehr zum See:** [Badestellen am Wörthersee](/blog/beste-badestellen-woerthersee)
 
-### 4. Camping Techendorf (Weissensee)
-- See: Weissensee auf 930 m Seehöhe
-- Preis: Ab 20 €/Nacht
-- Besonderheit: Motorbootverbot = absolute Stille, kristallklares Wasser, ursprüngliche Natur
+### 4. Camping Knaller (Weissensee)
+- **Lage:** in Techendorf, dem Hauptort am Weissensee, auf 930 m Seehöhe
+- **Besonderheit:** laut Kärnten Werbung rund 100 Stellplätze, eigenes Strandbad und ganzjährig geöffnet – im Winter mit direktem Einstieg zum Eislaufen. Hunde sind willkommen, aber nicht im Strandbad. Private Motorboote sind auf dem See nicht erlaubt. Weitere Plätze am See sind etwa das Seecamping Müller und das Terrassencamping Ronacher
+- **Mehr zum See:** [Weissensee](/blog/weissensee-kaernten-geheimtipp)
 
-### 5. Camping Berghof (Faaker See)
-- See: Faaker See
-- Preis: Ab 28 €/Nacht
-- Besonderheit: Schönster Blick auf den Mittagskogel, gute Infrastruktur, Kanuverleih vor Ort
+### 5. Strandcamping Gruber (Faaker See)
+- **Lage:** in Faak am See, direkt am Ufer
+- **Besonderheit:** laut Betreiber 2,6 Hektar mit 140 Stellplätzen, eine rund 6.000 m² große Liegewiese mit Kiesstrand und eigenem Badesteg, Verleih von Tret- und Angelbooten sowie SUP; dazu Mobilheime am Ufer (siehe [Glamping in Kärnten](/blog/glamping-kaernten-tipps)). Ebenfalls direkt am See und mit eigenem Badestrand: Camping Arneitz
+- **Mehr zum See:** [Badestellen am Faaker See](/blog/faaker-see-badestellen)
 
 ## Worauf beim Buchen achten
-- Schatten: Im Hochsommer wichtig – auf Baumplätze achten und danach fragen
-- Lärm: Plätze mit Disco/Bar meiden, wenn man Ruhe will
-- Sanitäranlagen: Sehr unterschiedliche Qualität – aktuelle Bewertungen lesen
-- Buchung: Für Juli/August mind. 3 Monate vorher reservieren, besonders am Wörthersee
+- **Schatten:** im Hochsommer Gold wert – nach Plätzen unter Bäumen fragen
+- **Ruhe:** Stellplätze nahe Bar, Animation oder Straße können abends laut sein – aktuelle Bewertungen lesen
+- **Hund:** Nicht jeder Platz erlaubt Hunde, und auch wo sie willkommen sind, sind sie am Badestrand oft nicht erlaubt
+- **Saison:** Viele Plätze haben nur vom Frühling bis in den Herbst offen; ganzjährig geöffnet sind laut eigenen Angaben etwa Brunner am See und Knaller am Weissensee
+- **Früh buchen:** für Juli und August rechtzeitig reservieren, vor allem für Stellplätze in der ersten Reihe am Wasser
+
+Lieber mit Bett statt Schlafsack? Lodge-Zelte, Mobilheime und Chalets stehen im Artikel [Glamping in Kärnten](/blog/glamping-kaernten-tipps).
     `,
     affiliateLinks: [
       { label: 'Campingzelt für 2 Personen – Amazon', url: 'https://www.amazon.de/s?k=campingzelt+2+personen+wasserdicht' },
