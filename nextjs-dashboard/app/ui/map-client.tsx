@@ -32,6 +32,9 @@ type ViewBox = { s: number; w: number; n: number; e: number; lat: number; lng: n
 /** Wie viele Ziele die Liste „im Kartenausschnitt“ zeigt, bevor man „Alle zeigen“ wählt. */
 const LISTE_START = 12;
 
+/** Dasselbe für die Unterkünfte im Ausschnitt (kürzer: es sind Sammel-Suchen je Ort, keine Einzelhäuser). */
+const UNTERKUNFT_START = 6;
+
 /** Steht der Artikel im aktuellen Kategorie-Filter? Kategorien, die der Filter (noch) nicht
  *  kennt, bleiben immer sichtbar – eine neue Post-Kategorie soll nicht still von der Karte fallen. */
 function inFilter(category: string, aktiv: string[]): boolean {
@@ -132,6 +135,8 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
   const showPeaksRef  = useRef(true);
   // Marker der Ausflugsziele je spotKey – damit „Auf der Karte“ in der Liste das Popup öffnen kann.
   const articleMarkersRef = useRef<Map<string, any>>(new Map());
+  // Dasselbe für die Unterkünfte, je Unterkunft-id.
+  const stayMarkersRef = useRef<Map<string, any>>(new Map());
 
   const [baseLayer,     setBaseLayer]     = useState<'osm' | 'topo'>('osm');
   const [showTrails,    setShowTrails]    = useState(true);
@@ -149,6 +154,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
   const [panelOpen,     setPanelOpen]     = useState(true);
   const [viewBox,       setViewBox]       = useState<ViewBox | null>(null);
   const [listAll,       setListAll]       = useState(false);
+  const [staysAll,      setStaysAll]      = useState(false);
 
   // Ausflugsziele (Artikel-Startpunkte) – ein Pin je Ort, mehrere Artikel → Zahl im Pin. Wird bei
   // jedem Wechsel des Kategorie-Filters neu aufgebaut: Ein Sammel-Pin zählt und listet dann nur die
@@ -240,8 +246,10 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
         // Peaks layer group
         peaksLayerRef.current = L.layerGroup().addTo(map);
 
-        // Unterkünfte (Affiliate) layer
+        // Unterkünfte (Affiliate) layer. Bewusst ohne Preis: Die Links führen auf Sammel-Suchen je
+        // Ort, ein „ab X €“ wäre eine unbelegte Zahl.
         staysLayerRef.current = L.layerGroup().addTo(map);
+        stayMarkersRef.current.clear();
         unterkuenfte.forEach((u) => {
           const info = TYP_INFO[u.typ];
           const icon = L.divIcon({
@@ -251,12 +259,12 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
             iconAnchor: [13, 26],
             popupAnchor: [0, -24],
           });
-          L.marker([u.lat, u.lng], { icon })
+          const marker = L.marker([u.lat, u.lng], { icon, title: u.name })
             .bindPopup(
               `<div style="min-width:185px;font-family:system-ui,sans-serif">
-                <div style="font-size:10px;color:${info.color};font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px">${u.typ} &middot; ${u.see}</div>
-                <div style="font-size:14px;font-weight:700;color:#111827;margin-bottom:2px">${u.name}</div>
-                <div style="font-size:12px;color:#6b7280;margin-bottom:8px">${u.ort} &nbsp;&middot;&nbsp; ab <strong style="color:#15803d">${u.abPreis}&thinsp;&euro;</strong>/Nacht</div>
+                <div style="font-size:10px;color:${info.color};font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px">${escapeHtml(u.typ)} &middot; ${escapeHtml(u.see)}</div>
+                <div style="font-size:14px;font-weight:700;color:#111827;margin-bottom:2px">${escapeHtml(u.name)}</div>
+                <div style="font-size:12px;color:#6b7280;margin-bottom:8px">${escapeHtml(u.ort)}</div>
                 <a href="${cloak(u.bookingUrl)}" target="_blank" rel="noopener sponsored"
                    style="display:block;text-align:center;background:#15803d;color:#fff;font-size:12px;font-weight:600;padding:7px 10px;border-radius:3px;text-decoration:none;letter-spacing:.01em">
                    Verfügbarkeit prüfen
@@ -265,6 +273,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
               { closeButton: true }
             )
             .addTo(staysLayerRef.current);
+          stayMarkersRef.current.set(u.id, marker);
         });
 
         // Ausflugsziele (Artikel-Startpunkte) layer, gefiltert nach ?kat= (sonst alle Kategorien)
@@ -474,13 +483,14 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
   }
 
   /** „Auf der Karte“ aus der Liste: Karte ins Bild scrollen, auf den Pin zoomen, Popup öffnen.
-   *  Ohne Animation, damit das Popup nicht mitten in einen Zoom-Übergang aufgeht. */
-  function showOnMap(lat: number, lng: number, key: string) {
+   *  Ohne Animation, damit das Popup nicht mitten in einen Zoom-Übergang aufgeht.
+   *  `marker` ist der Leaflet-Marker aus articleMarkersRef bzw. stayMarkersRef. */
+  function showOnMap(lat: number, lng: number, marker: any) {
     const map = mapRef.current;
     if (!map) return;
     containerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
     map.setView([lat, lng], Math.max(map.getZoom(), 12), { animate: false });
-    articleMarkersRef.current.get(key)?.openPopup();
+    marker?.openPopup();
   }
 
   // ── render ────────────────────────────────────────────────────────────────
@@ -511,6 +521,19 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
     inView.sort((x, y) => x.d - y.d || x.title.localeCompare(y.title, 'de'));
   }
   const listed = listAll ? inView : inView.slice(0, LISTE_START);
+
+  // Unterkünfte im aktuellen Ausschnitt, genauso sortiert (nur wenn die Ebene an ist).
+  type StayInView = (typeof unterkuenfte)[number] & { d: number };
+  const staysInView: StayInView[] = [];
+  if (viewBox && showStays) {
+    const cosLat = Math.cos((viewBox.lat * Math.PI) / 180);
+    for (const u of unterkuenfte) {
+      if (u.lat < viewBox.s || u.lat > viewBox.n || u.lng < viewBox.w || u.lng > viewBox.e) continue;
+      staysInView.push({ ...u, d: (u.lat - viewBox.lat) ** 2 + ((u.lng - viewBox.lng) * cosLat) ** 2 });
+    }
+    staysInView.sort((x, y) => x.d - y.d || x.name.localeCompare(y.name, 'de'));
+  }
+  const staysListed = staysAll ? staysInView : staysInView.slice(0, UNTERKUNFT_START);
 
   return (
     <>
@@ -796,7 +819,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
                   <span>{a.region}</span>
                   <button
                     type="button"
-                    onClick={() => showOnMap(a.lat, a.lng, a.key)}
+                    onClick={() => showOnMap(a.lat, a.lng, articleMarkersRef.current.get(a.key))}
                     aria-label={`${a.title} auf der Karte zeigen`}
                     className="tap shrink-0 text-ink underline underline-offset-2 decoration-signal hover:text-signal"
                   >
@@ -817,6 +840,76 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
             {listAll ? `Nur die ${LISTE_START} nächsten zeigen` : `Alle ${inView.length} zeigen`}
           </button>
         )}
+      </section>
+    )}
+
+    {/* ── Unterkünfte im Kartenausschnitt (Affiliate) ─────────────────────── */}
+    {/* Gleiches Prinzip wie oben, folgt der Ebene „Unterkünfte“. Jeder Eintrag ist eine Sammel-Suche
+        je Ort bei booking.com, daher ohne Preis und ohne Bewertung. */}
+    {mapReady && showStays && viewBox && (
+      <section aria-labelledby="karte-unterkuenfte-titel" className="mt-8 border-t-2 border-ink pt-4">
+        <h2 id="karte-unterkuenfte-titel" className="font-serif text-tagline font-bold text-ink">
+          Übernachten im Kartenausschnitt
+        </h2>
+        <p className="text-caption text-ink-soft mt-1" aria-live="polite">
+          {staysInView.length === 0
+            ? 'Im Ausschnitt liegt gerade keiner unserer Unterkunft-Orte – herauszoomen oder oben rechts ein Bundesland wählen.'
+            : `${staysInView.length === 1 ? '1 Ort' : `${staysInView.length} Orte`} zum Übernachten im Ausschnitt${staysInView.length > 1 ? ', der Kartenmitte nächster zuerst' : ''}. Der Link öffnet die Unterkunftssuche für diesen Ort – Preise und freie Zimmer dort prüfen.`}
+        </p>
+        {staysListed.length > 0 && (
+          <ul className="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {staysListed.map((u) => (
+              <li key={u.id} className="flex flex-col border border-hairline p-3 rounded-sm">
+                <span className="flex items-center gap-1.5 font-mono text-[11.5px] uppercase tracking-[0.06em] text-ink-soft">
+                  <span aria-hidden className="inline-block w-2.5 h-2.5 rounded-full shrink-0" style={{ backgroundColor: TYP_INFO[u.typ].color }} />
+                  {u.typ} · {u.see}
+                </span>
+                <span className="mt-1.5 text-caption font-semibold text-ink leading-snug">{u.name}</span>
+                <span className="text-fine text-ink-soft">{u.ort}</span>
+                <span className="mt-auto pt-2 flex items-center justify-between gap-3 text-fine">
+                  <a
+                    href={cloak(u.bookingUrl)}
+                    target="_blank"
+                    rel="noopener noreferrer sponsored"
+                    aria-label={`${u.name}: Verfügbarkeit prüfen (booking.com, neues Fenster)`}
+                    className="tap font-semibold text-ink underline underline-offset-2 decoration-signal hover:text-signal"
+                  >
+                    Verfügbarkeit prüfen*
+                  </a>
+                  <button
+                    type="button"
+                    onClick={() => showOnMap(u.lat, u.lng, stayMarkersRef.current.get(u.id))}
+                    aria-label={`${u.name} auf der Karte zeigen`}
+                    className="tap shrink-0 text-ink-soft underline underline-offset-2 decoration-hairline hover:text-ink"
+                  >
+                    Auf der Karte
+                  </button>
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
+        {staysInView.length > UNTERKUNFT_START && (
+          <button
+            type="button"
+            onClick={() => setStaysAll((v) => !v)}
+            aria-expanded={staysAll}
+            className="btn-secondary mt-4"
+          >
+            {staysAll ? `Nur die ${UNTERKUNFT_START} nächsten zeigen` : `Alle ${staysInView.length} zeigen`}
+          </button>
+        )}
+        <p className="text-[11px] text-ink-soft mt-3">
+          {staysInView.length > 0 && '* Affiliate-Links über booking.com – ohne Mehrkosten für dich. '}
+          Mehrere Tage bleiben?{' '}
+          <Link href="/unterkuenfte/basislager" className="text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark">
+            Basislager mit vielen Zielen im Umkreis
+          </Link>
+          {' · '}
+          <Link href="/unterkuenfte/am-see" className="text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark">
+            Unterkünfte direkt am See
+          </Link>
+        </p>
       </section>
     )}
     </>

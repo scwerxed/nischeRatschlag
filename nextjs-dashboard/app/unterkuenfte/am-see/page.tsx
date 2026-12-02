@@ -81,7 +81,7 @@ export default function UnterkuenfteAmSeePage() {
                       {u.typ} · {u.see}
                     </span>
                     <span className="block font-semibold text-ink group-hover:underline decoration-signal decoration-2 underline-offset-4 mt-1 leading-snug">{u.name}</span>
-                    <span className="block text-caption text-ink-soft mt-0.5">{u.ort} · ab {u.abPreis}&thinsp;€/Nacht →</span>
+                    <span className="block text-caption text-ink-soft mt-0.5">{u.ort} · Verfügbarkeit prüfen →</span>
                     {seeSlug && (
                       <span className="block text-fine text-sky-700 mt-2">Mehr über {u.see} im Artikel</span>
                     )}
@@ -121,7 +121,7 @@ export default function UnterkuenfteAmSeePage() {
         </Link>
       </div>
 
-      <p className="text-fine text-ink-soft mt-6">Preise sind Richtwerte („ab“-Preise) und können je nach Saison und Verfügbarkeit abweichen – aktuelle Preise direkt beim Anbieter prüfen.</p>
+      <p className="text-fine text-ink-soft mt-6">Wir nennen bewusst keine Preise: Sie schwanken stark mit Saison und Verfügbarkeit – aktuelle Preise direkt beim Anbieter prüfen.</p>
     </div>
   );
 }

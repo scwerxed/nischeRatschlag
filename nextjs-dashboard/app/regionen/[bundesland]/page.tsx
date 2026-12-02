@@ -334,7 +334,7 @@ export default async function RegionPage({ params }: Props) {
                   >
                     <span className="block text-fine font-mono text-[11.5px] uppercase tracking-[0.06em] text-ink-soft">{u.typ} · {u.see}</span>
                     <span className="block font-semibold text-ink group-hover:underline decoration-signal decoration-2 underline-offset-4 mt-1 leading-snug">{u.name}</span>
-                    <span className="block text-caption text-ink-soft mt-0.5">{u.ort} · ab {u.abPreis}&thinsp;€/Nacht →</span>
+                    <span className="block text-caption text-ink-soft mt-0.5">{u.ort} · Verfügbarkeit prüfen →</span>
                   </a>
                 ))}
               </div>
