@@ -45,141 +45,198 @@ export type Post = {
 export const posts: Post[] = [
   {
     slug: 'alpaka-wanderung-kaernten',
-    title: 'Alpaka-Wanderung in Kärnten – die schönsten Touren mit den flauschigen Begleitern',
-    excerpt: 'Mit Alpakas durch die Kärntner Natur spazieren: Wo es die besten Touren gibt, was sie kosten, und warum das gerade für Familien und gestresste Großstädter ein Erlebnis ist.',
+    planningMistakes: [
+      { fehler: 'Am Wochenende spontan zum Alpakahof fahren', besser: 'Alle hier genannten Höfe gehen nur nach Anmeldung oder zu festen Terminen. Ein paar Tage vorher anrufen oder schreiben – in den Sommerferien lieber früher.' },
+      { fehler: 'Mit dem Kleinkind zur Wanderung anmelden', besser: 'Das Mindestalter ist je Hof verschieden: Der Alpakahof Carinthia in Griffen nimmt laut eigener Angabe erst Schulkinder mit, beim Bergbauernhof Stauder gehen Kinder unter 7 Jahren nur mit einem Erwachsenen. Für ganz Kleine ist ein Hofbesuch oft die bessere Wahl.' },
+      { fehler: 'Den Hund mitnehmen', besser: 'Beim Bergbauernhof Stauder sind Hunde bei den Wanderungen ausdrücklich nicht erlaubt. Auch bei den anderen Höfen vorher fragen.' },
+    ],
+    title: 'Alpaka-Wanderung in Kärnten – fünf Höfe vom Wörthersee bis Griffen',
+    excerpt: 'Mit Alpakas an der Leine über Wiesen und Forstwege: fünf Kärntner Höfe am Wörthersee, über dem Millstätter See, bei St. Veit und in Griffen – mit Ablauf, Mindestalter und den Regeln, die man vor der Anmeldung kennen sollte.',
     date: '2026-06-07',
     category: 'Ausflug',
     region: 'kaernten',
     bestSeason: 'April–Oktober',
-    highlights: ['Mehrere Höfe in ganz Kärnten', 'Ideal für Familien & ohne Vorkenntnisse', 'Entschleunigung pur – das „Tier-Yoga" der Berge'],
+    highlights: ['Fünf Höfe zwischen Wörthersee, Millstätter See, St. Veit und Griffen', 'Meist 1 bis 2 Stunden, nur mit Anmeldung', 'Mindestalter und Hunde-Regeln je Hof verschieden'],
     content: `
-Alpaka-Wandern ist von der Kuriosität zum echten Trend-Ausflug geworden – und Kärnten hat einige der schönsten Höfe dafür. Die ruhigen, neugierigen Tiere führt man an der Leine über Wiesen- und Waldwege. Kein Reiten, kein Stress, einfach gemeinsames Spazieren. Klingt simpel, wirkt aber erstaunlich entspannend.
+Alpaka-Wandern ist kein Reiten und keine Bergtour: Man führt ein Alpaka an der Leine und geht in gemütlichem Tempo über Wiesen, Wald- und Forstwege rund um den Hof. In Kärnten bieten das mehrere Alpakahalter an – fast immer **nur nach Anmeldung**, weil die Gruppen klein sind und die Tiere nicht beliebig oft unterwegs sein sollen.
 
-## Was ist eine Alpaka-Wanderung?
+## So läuft eine Alpaka-Wanderung ab
 
-Du bekommst auf dem Hof ein (oder zwei) Alpakas zugeteilt, eine kurze Einführung im Umgang mit den Tieren, und dann geht's los – meist 1 bis 2 Stunden gemütlich durch die Landschaft. Alpakas sind sanftmütig, spucken (anders als ihr Ruf) selten Menschen an und eignen sich perfekt auch für Kinder ab ca. 4 Jahren.
+Am Anfang steht eine kurze Einführung: wie man ein Alpaka führt, was es mag und was nicht. Dann bekommen die Tiere ihr Halfter, und es geht los. Bei den Höfen in diesem Artikel dauert das Ganze meist **1 bis 2 Stunden** samt Einführung; danach folgt oft ein Besuch bei der Herde oder im Hofladen mit Wolle, Seifen und anderen Alpakaprodukten. Alpakas sind Herdentiere und eher zurückhaltend – gespuckt wird vor allem untereinander, etwa im Streit ums Futter. Hektik mögen sie nicht: Wer ruhig bleibt, hat die entspanntesten Begleiter.
 
-## Für wen lohnt sich das?
+## Fünf Höfe in Kärnten
 
-- **Familien**: Kinder lieben die flauschigen Tiere, das Tempo ist kindgerecht
-- **Paare**: ungewöhnliches Date abseits von Restaurant und Kino
-- **Gestresste**: Der langsame Rhythmus der Tiere wirkt nachweislich beruhigend – manche Höfe bieten sogar „Alpaka-Yoga" an
-- **Fotografen**: Alpakas vor Bergkulisse sind ein dankbares Motiv
+### Wörthersee Alpakas – Techelsberg
+Alpakazucht in Schwarzendorf in der Gemeinde Techelsberg, auf dem Hügel über dem Nordufer des Wörthersees. Spaziergänge und Wanderungen führen laut Hof durch eigene Wälder und Wege – ganzjährig, aber **nur nach Terminvereinbarung**. Im Juli und August gibt es außerdem Alpaka-Yoga gemeinsam mit einem Yoga-Anbieter. Gut mit einem Badetag kombinierbar: In derselben Gemeinde liegt der Forstsee (siehe [Badestellen abseits der Strandbäder](/blog/gratis-badestellen-kaernten-insider)), unten am See warten Pörtschach und Velden.
 
-## Wo in Kärnten?
+### Unterherzog Alpaka – Obermillstatt
+Alpakahof in Obermillstatt, oberhalb von Millstatt am Millstätter See. Die Wanderungen dauern je nach Route 1 bis 2 Stunden und führen vor allem über Forstwege mit wenig Autoverkehr; laut Hof gibt es einen festen Termin am **Samstagnachmittag**, weitere auf Anfrage. Im Anschluss folgt eine kleine Hofführung, auf Wunsch auch ein Picknick im Gehege. Mitgehen kann laut Hof jeder, der sich auf Forstwegen „über Stock und Stein“ sicher fühlt. Mit der Gästekarte der Region Millstätter See gibt es Rabatt.
 
-Alpaka-Höfe gibt es u. a. rund um den Wörthersee, im Gegendtal, im Lavanttal und in den Nockbergen. Die meisten bieten Touren nur **mit Voranmeldung** an – spontan vorbeifahren funktioniert selten. Such am besten nach „Alpakawanderung + [deine Urlaubsregion]" und buche ein paar Tage im Voraus.
+### Hirschbergalpakas – Bergbauernhof Stauder
+Bergbauernhof am Hühnersberg im Bezirk Spittal. Mit Einführung, Wanderung und Besuch bei der Stutenherde dauert die Runde rund 1,5 bis 2 Stunden; nach etwa 45 Minuten wird an einem Aussichtsplatz mit **Blick auf den Millstätter See** gerastet. Buchbar ist sie ganzjährig nach Terminvereinbarung, dazu kommen feste Termine für gemischte Gruppen, bei denen man einzelne Alpakas bucht. Kinder unter 7 Jahren gehen nur in Begleitung eines Erwachsenen mit, **Hunde sind nicht erlaubt**. Auch hier gibt es mit der Gästekarte der Region Millstätter See Rabatt.
 
-## Was kostet es?
+### Alpakas unterm Lindenbaum – St. Veit an der Glan
+Familienbetrieb bei St. Veit an der Glan in Mittelkärnten. Die Alpaka-Wanderung dauert etwa 1,5 Stunden; außerdem gibt es Keramik-Workshops direkt im Alpakagehege. Termine über das Kontaktformular des Hofes. Nicht weit entfernt liegt [Burg Hochosterwitz](/blog/burg-hochosterwitz-ausflug) – zusammen ergibt das einen schönen Familientag.
 
-- Pro Person ca. **25–40 €** für eine 1–2-stündige Tour
-- Kinder oft ermäßigt
-- Manche Höfe nehmen pro Alpaka (für 2 Personen teilbar)
+### Alpakahof Carinthia – Griffen
+Alpakahof in der Gemeinde Griffen im Bezirk Völkermarkt. Nach einer Einführung bekommt jede Person ein eigenes Alpaka – laut Hof stehen sechs Tiere für die Wanderung bereit. Gesamtdauer rund 2 Stunden, reine Gehzeit etwa eine Stunde, danach wird gefüttert und die Stutenherde besucht. Gegangen wird vor allem an Wochenenden und Feiertagen, im Sommer wie im Winter, solange die Wege eisfrei sind. Wichtig für Familien: Für **Kleinkinder ist die Wanderung laut Hof nicht geeignet**, Kinder dürfen ab dem Schulalter mit; für Jüngere empfiehlt der Hof einen Hofbesuch.
+
+### Lamas und Alpakas gemischt
+Im Lamaland bei Hermagor im Gailtal laufen Lamas und Alpakas gemeinsam mit, ein reines Alpaka-Trekking gibt es dort nicht. Mehr dazu im Artikel [Lama-Trekking in Kärnten](/blog/lama-trekking-kaernten).
+
+## Was kostet eine Alpaka-Wanderung?
+
+Konkrete Preise nennen wir bewusst nicht – sie ändern sich, und die Höfe rechnen sehr unterschiedlich ab: manche pro Person, andere pro Alpaka oder als Gesamtpreis für eine kleine Gruppe mit Aufschlag für jede weitere Person. Begleitpersonen ohne eigenes Tier zahlen oft weniger, kleine Kinder teils nichts. Die aktuellen Tarife stehen auf den Websites der Höfe (Links in der Seitenleiste).
 
 ## Praktische Tipps
 
-- **Festes Schuhwerk** anziehen – es geht über Wiesen und Waldwege
-- Alpakas mögen **keine hektischen Bewegungen** – ruhig bleiben, dann sind sie zutraulich
-- **Nicht füttern** ohne Erlaubnis – die Höfe haben klare Regeln
-- Bei Hitze starten viele Touren früh morgens oder am Abend
-- Wetterfest packen: Bei Dauerregen werden Touren oft abgesagt
+- **Feste Schuhe** – es geht über Wiesen, Wald- und Forstwege
+- **Wetterfeste Kleidung** und Sonnenschutz; bei Schlechtwetter verschieben die Höfe die Wanderung oder sagen ab
+- **Nicht ungefragt füttern** – jeder Hof hat seine eigenen Regeln
+- **Hund** lieber daheim lassen oder vorab fragen
+- An heißen Sommertagen nach einem Termin am Vormittag oder Abend fragen
+- Ein paar Minuten vor Beginn da sein – die Einführung gehört dazu
 
-## Kombi-Tipp
+## Kombi-Tipps
 
-Viele Alpaka-Höfe liegen in ruhigen Seitentälern – ideal, um danach in einem Almgasthof einzukehren oder einen nahen Badesee anzusteuern. So wird aus der Tour ein ganzer Ausflugstag.
+Die Höfe am Millstätter See passen gut zu einem Tag am Wasser oder einer Wanderung (siehe [Millstätter See: Wandern und Schwimmen](/blog/millstaetter-see-wandern-und-schwimmen)). Weitere Tiererlebnisse: [Lama-Trekking](/blog/lama-trekking-kaernten), [Eselwanderung](/blog/eselwanderung-kaernten) und [Greifvogelschau](/blog/greifvogelschau-adler-kaernten).
     `,
     affiliateLinks: [
       { label: 'Outdoor-Schuhe für die Tour – Amazon', url: 'https://www.amazon.de/s?k=wanderschuhe+leicht' },
       { label: 'Unterkünfte in Kärnten – booking.com', url: 'https://www.booking.com/region/at/carinthia.de.html' },
     ],
+    officialLinks: [
+      { label: 'Wörthersee Alpakas – Techelsberg', url: 'https://www.woerthersee-alpakas.at/' },
+      { label: 'Unterherzog Alpaka – Obermillstatt', url: 'https://unterherzog-alpaka.at/alpaka-wanderungen-mehr/' },
+      { label: 'Hirschbergalpakas – Bergbauernhof Stauder', url: 'https://www.bauernhof-stauder.at/alpakawanderung/' },
+      { label: 'Alpakas unterm Lindenbaum – St. Veit an der Glan', url: 'https://www.glanzeralpakas.at/' },
+      { label: 'Alpakahof Carinthia – Griffen', url: 'https://www.alpakahof-carinthia.at/alpakawanderung/' },
+    ],
   },
   {
     slug: 'lama-trekking-kaernten',
-    title: 'Lama-Trekking in Kärnten – Wandern mit den ruhigen Packtieren',
-    excerpt: 'Lamas sind etwas größer und eigenständiger als Alpakas – und perfekte Wanderbegleiter. Was Lama-Trekking ausmacht, wo es das in Kärnten gibt und worauf du achten solltest.',
+    planningMistakes: [
+      { fehler: 'Im Hochsommer eine lange Tour zur Mittagszeit buchen', besser: 'Lamas vertragen Hitze schlecht. Im Juli und August lieber einen Termin am Morgen oder Abend wählen – so hält es auch das Lamaland.' },
+      { fehler: 'Mit kleinen Kindern die Gipfeltour auf den Mirnock planen', besser: 'Die Tagestour führt auf über 2.000 m. Für Familien mit kleinen Kindern passt eher eine zweistündige Runde oder eine Schnuppertour – im Lamaland führen Kinder unter 10 Jahren ihr Tier ohnehin nur gemeinsam mit einem Erwachsenen.' },
+    ],
+    title: 'Lama-Trekking in Kärnten – mit Packtieren im Gailtal und am Mirnock',
+    excerpt: 'Lamas sind größer und kräftiger als Alpakas und tragen auf längeren Touren das Gepäck. Zwei Kärntner Anbieter im Überblick – das Lamaland bei Hermagor und Lamatour am Mirnock – mit Ablauf, Tourenlängen und Tipps.',
     date: '2026-06-06',
     category: 'Ausflug',
     region: 'kaernten',
     bestSeason: 'Mai–Oktober',
-    highlights: ['Längere Touren als mit Alpakas möglich', 'Lamas tragen Gepäck & Picknick', 'Ruhige, trittsichere Bergbegleiter'],
+    highlights: ['Zwei Anbieter: Gailtal und Mirnock', 'Von der Schnuppertour bis zur Gipfeltour', 'Auf längeren Touren tragen die Lamas den Proviant'],
     content: `
-Lamas werden oft mit Alpakas verwechselt, sind aber größer, kräftiger und eigenständiger. Genau das macht sie zu hervorragenden Trekking-Partnern: Sie tragen sogar dein Picknick oder leichtes Gepäck und sind auf schmalen Bergpfaden erstaunlich trittsicher.
+Lamas werden oft mit Alpakas verwechselt, sind aber deutlich größer: Laut Wikipedia erreichen sie eine Schulterhöhe von 110 bis 130 cm und wiegen 120 bis 150 kg, Alpakas meist nur 55 bis 65 kg. In den Anden werden Lamas seit Jahrtausenden als Lasttiere gehalten – und auch hier tragen sie auf längeren Touren Proviant und Ausrüstung. Geritten wird nicht: Man geht neben dem Tier und führt es am Strick.
 
-## Lama vs. Alpaka – was ist der Unterschied?
+## Lama oder Alpaka?
 
-- **Größe**: Lamas sind deutlich größer (bis 1,20 m Schulterhöhe) und stärker
-- **Charakter**: eigenständiger, „cooler" – Alpakas sind verschmuster und ängstlicher
-- **Touren**: Mit Lamas sind längere Wanderungen (halbtags) üblich, oft mit Packsattel
+- **Größe:** Lamas sind deutlich größer und etwa doppelt so schwer
+- **Aufgabe:** Lamas sind traditionell Lasttiere, Alpakas werden vor allem wegen ihrer Wolle gehalten
+- **Touren:** Mit Lamas sind auch Halbtages-, Tages- und Mehrtagestouren üblich, bei denen die Tiere Gepäck tragen; Alpaka-Wanderungen dauern meist ein bis zwei Stunden (siehe [Alpaka-Wanderung in Kärnten](/blog/alpaka-wanderung-kaernten))
 
-## Der Ablauf
+## Zwei Anbieter in Kärnten
 
-Nach einer Einführung führst du dein Lama am Strick. Anders als beim Reiten bleibst du auf dem Boden – das Tier ist Begleiter, nicht Transportmittel. Auf Halbtagestouren tragen die Lamas Satteltaschen mit Verpflegung, die unterwegs gemeinsam ausgepackt wird.
+### Lamaland – Hermagor-Pressegger See (Gailtal)
+Familienbetrieb in der Gemeinde Hermagor-Pressegger See mit Lamas **und** Alpakas: Auf den Touren laufen beide Arten mit, oft wird zwischendurch getauscht. Das Angebot reicht von kurzen Schnuppertouren bis zu mehrstündigem Trekking; ab etwa drei Stunden werden die Lamas mit Proviant und Ausrüstung beladen. Jede Tour beginnt und endet am Hof, ein Lamaführer ist immer dabei, die Einführung gibt es auf Deutsch oder Englisch. Schwerpunkt sind laut Betrieb Familien mit Kindern, Kindergärten und Volksschulklassen. Eine Mindestzahl an Teilnehmern gibt es nicht, und gewandert wird zu jeder Jahreszeit – nur nicht bei Gewitter, Sturm oder Hagel.
 
-## Für wen geeignet?
+Danach lockt der [Pressegger See](/wassertemperatur/pressegger-see) zum Abkühlen, für längere Touren die [Gailtaler Alpen](/blog/gailtaler-alpen-wandern-geheimtipp).
 
-Lama-Trekking ist ideal für alle, die etwas mehr Wanderung und weniger Streichelzoo wollen. Kinder sollten etwas älter sein (ca. ab 6 Jahren), weil die Tiere kräftig sind und die Touren länger. Für ältere Kinder und Erwachsene ein tolles, ruhiges Naturerlebnis.
+### Lamatour.at – am Fuß des Mirnock
+Lamawanderungen „rund um den Löscherteich am Fuße des Mirnocks“, wo die Tiere zu Hause sind. Der Mirnock (2.110 m) gehört zu den Nockbergen, von seinen Hängen blickt man über den Millstätter See. Laut Anbieter gibt es:
 
-## Wo in Kärnten?
+- eine zweistündige Wanderung rund um den Löscherteich
+- Halbtagestouren am Fuß des Mirnock mit Einkehr
+- Tagestouren bis auf den Gipfel – bei klarer Sicht reicht der Blick laut Anbieter bis zum Großglockner und zum Triglav
+- Mehrtagestouren, bei denen die Lamas das Gepäck tragen
 
-Lama-Höfe gibt es vereinzelt in den Nockbergen, im Drau- und Gailtal sowie im Lavanttal. Wie bei Alpakas gilt: **vorab buchen**, die Gruppen sind klein.
+Auch Familienwanderungen und Kindergeburtstage sind möglich. Treffpunkt und Anfahrt bei der Buchung erfragen.
 
-## Kosten
+## Für wen eignet sich Lama-Trekking?
 
-- Kurztour (1–1,5 Std.): ca. **30–40 €** p. P.
-- Halbtagestour mit Picknick: ca. **55–75 €** p. P.
+Für alle, die etwas mehr Wanderung und weniger Streichelzoo wollen. Mit Kindern geht es auch: Im Lamaland dürfen Kinder unter 10 Jahren ein Tier nur gemeinsam mit einem Erwachsenen führen (außer sie haben dort einen „Lamaführerschein“ gemacht), für Kleinkinder empfiehlt der Betrieb eine Rückentrage. Die Gipfeltour auf den Mirnock ist dagegen eine ganztägige Bergwanderung – Kondition und Trittsicherheit sind gefragt.
+
+## Was kostet Lama-Trekking?
+
+Das hängt stark von der Tourlänge ab – von der kurzen Runde bis zur Mehrtagestour liegen die Preise weit auseinander. Konkrete Beträge nennen wir bewusst nicht; die aktuellen Preise stehen bei den Anbietern (Links in der Seitenleiste).
 
 ## Tipps
 
-- **Lange Hose & feste Schuhe** – es geht ins Gelände
-- Lamas brauchen **Abstand zu Hunden** – lass deinen Hund daheim oder kläre es vorab
-- Ruhig und geduldig bleiben: Lamas spüren Hektik sofort
-- Wettercheck vorher – bei Gewitter wird abgesagt
+- **Lange Hose und feste Schuhe** – es geht ins Gelände
+- **Hitze meiden:** Lamas vertragen Hitze schlecht, im Hochsommer sind Morgen und Abend die beste Zeit
+- **Ruhig bleiben:** Lamas sind gelassen, aber selbstbewusst – wer dem Tier Zeit lässt, kommt am besten mit ihm aus
+- **Hund:** vorab mit dem Anbieter klären
+- **Termin vereinbaren** – spontan vorbeikommen funktioniert nicht
+
+Weitere Lama- und Alpakahalter in Kärnten listet das Lama und Alpaka Register Austria (Link in der Seitenleiste).
     `,
     affiliateLinks: [
       { label: 'Tagesrucksack für die Tour – Amazon', url: 'https://www.amazon.de/s?k=wanderrucksack+20l' },
       { label: 'Unterkünfte in Kärnten – booking.com', url: 'https://www.booking.com/region/at/carinthia.de.html' },
     ],
+    officialLinks: [
+      { label: 'Lamaland – Lamatrekking in Hermagor', url: 'https://lamaland.at/' },
+      { label: 'Lamatour.at – Lamawanderungen am Mirnock', url: 'https://www.lamatour.at/lamawanderung' },
+      { label: 'Lama- und Alpakahalter in Kärnten – Lama und Alpaka Register Austria', url: 'https://www.lamas-alpakas.at/mitglieder/k%C3%A4rnten/' },
+    ],
   },
   {
     slug: 'eselwanderung-kaernten',
-    title: 'Eselwanderung in Kärnten – das geduldigste Abenteuer für Kinder',
-    excerpt: 'Esel sind klug, geduldig und bei Kindern beliebt. Eine Eselwanderung ist eines der entspanntesten Familienerlebnisse in Kärnten – hier die Infos dazu.',
+    planningMistakes: [
+      { fehler: 'Mit dem Kindergartenkind zur Saualpen-Eselwanderung', besser: 'Rund fünf Stunden Gehzeit auf der Alm sind für kleine Kinder zu lang. Mit Kleinen lieber in den Eselpark Maltatal oder zu einem Alpakahof mit Hofbesuch.' },
+      { fehler: 'Außerhalb der Saison spontan zum Eselpark fahren', besser: 'Der Eselpark Maltatal hat im Winter geschlossen (laut Website bis Ende März). Vor dem Besuch die Öffnungszeiten prüfen und Bargeld mitnehmen – Kartenzahlung ist laut Park nicht möglich.' },
+    ],
+    title: 'Eselwanderung in Kärnten – die Saualpen-Eselwanderung und der Eselpark Maltatal',
+    excerpt: 'Frei buchbare Eselwanderungen sind in Kärnten selten. Wo man trotzdem mit Eseln unterwegs ist: bei der traditionellen Eselwanderung auf der Saualpe im Juli und im Eselpark Maltatal – mit ehrlichen Hinweisen, was für welches Kinderalter passt.',
     date: '2026-06-05',
     category: 'Ausflug',
     region: 'kaernten',
     bestSeason: 'Mai–September',
-    highlights: ['Perfekt für kleine Kinder', 'Esel tragen müde Kinderbeine', 'Sehr ruhiges, geduldiges Wesen'],
+    highlights: ['Saualpen-Eselwanderung: jedes Jahr im Juli, rund 5 Stunden', 'Eselpark Maltatal: über 100 Tiere auf begehbarem Gelände', 'Für kleine Kinder eher Park als Almwanderung'],
     content: `
-Esel haben zu Unrecht den Ruf, stur zu sein – tatsächlich sind sie klug, vorsichtig und extrem geduldig. Für Familien mit kleineren Kindern ist die Eselwanderung deshalb oft das beste Tiererlebnis: Wenn die Kinderbeine müde werden, dürfen die Kleinen meist sogar ein Stück auf dem Esel mitreiten.
+Esel haben den Ruf, stur zu sein – dabei sind sie vor allem vorsichtig: Was ihnen nicht geheuer ist, sehen sie sich lieber zweimal an. Für Kinder ist das ideal, weil das Tempo von selbst gemütlich bleibt. Ehrlich gesagt aber: **Frei buchbare Eselwanderungen sind in Kärnten selten.** Statt einer langen Liste nennen wir deshalb die Angebote, die wir belegen konnten.
 
-## Warum Esel?
+## Die Saualpen-Eselwanderung (Lavanttal)
 
-- **Geduldig**: Esel lassen sich von Kindern nicht aus der Ruhe bringen
-- **Sicher**: Sie gehen langsam und überlegt, stürzen praktisch nie
-- **Tragen mit**: Picknick, Jacken – und müde Kinder
+Ein Fixpunkt im Wandersommer des Lavanttals: Einmal im Jahr, im Juli, geht es gemeinsam mit Eseln über die Almen der Saualpe – 2026 fand die Eselwanderung am 15. Juli bereits zum 44. Mal statt. Die Esel kommen von Edenbauers Eselparadies, dem Eselhof der Familie Knabl in St. Andrä im Lavanttal. Gewandert wird rund **fünf Stunden** von Hütte zu Hütte, angereist wird am frühen Morgen mit Bussen aus dem Lavanttal. Termin, Programm und Anmeldung veröffentlichen die Region Lavanttal und saualpe.com jedes Jahr neu (Links in der Seitenleiste).
 
-## Der Ablauf
+**Für wen?** Fünf Stunden Gehzeit auf der Alm sind für Kindergartenkinder zu viel – die Eselwanderung passt eher für wanderfreudige Schulkinder und Erwachsene. Feste Schuhe, Regenschutz und Sonnenschutz gehören in den Rucksack.
 
-Auf dem Hof lernst du „deinen" Esel kennen, wirst eingewiesen und führst ihn dann auf gemütlichen Wegen. Die Touren sind bewusst kurz und flach gehalten (oft 1–2 Stunden), damit auch die Kleinsten mitkommen.
+Edenbauers Eselparadies selbst nennt als Angebot Eselzucht, Kutschenfahrten und Almwanderungen – für Termine außerhalb der großen Eselwanderung direkt beim Hof anfragen.
 
-## Für wen?
+## Eselpark Maltatal
 
-Klar im Fokus: **Familien mit Kindern von 3 bis 10 Jahren**. Aber auch Großeltern-Enkel-Ausflüge funktionieren super, weil das Tempo niedrig ist.
+Im Maltatal, kurz nach dem Ort Fischertratten an der Straße von Gmünd nach Malta, betreibt Familie Gollenz den Eselpark Maltatal: über 100 Tiere verschiedener Rassen – vor allem Esel, darunter Amerikanische Miniaturesel – auf einem rund 30.000 m² großen Gelände, das begehbar und laut Park auch für Rollstuhlfahrer geeignet ist. Die Tiere lassen sich streicheln, dazu gibt es einen Spielplatz sowie Getränke, Eis und Kaffee. Eine Wanderung im eigentlichen Sinn ist das nicht – für Familien mit kleinen Kindern aber oft das entspanntere Esel-Erlebnis.
 
-## Wo & was kostet es?
+- **Saison:** im Winter geschlossen (laut Website bis Ende März) – Öffnungszeiten vorab prüfen
+- **Eintritt:** Die Karte gilt laut Park für die ganze Saison bzw. den ganzen Urlaub; Kartenzahlung ist laut Website nicht möglich
+- **Hunde:** an der Leine im Gastgarten willkommen, aber nicht im Bereich der Tiere
 
-Eselhöfe gibt es im Lavanttal, Gegendtal und rund um die Nockberge. Preise meist **20–35 €** pro Person/Esel, Kinder oft günstiger. Voranmeldung nötig.
+Gut kombinierbar mit einer Fahrt über die Malta-Hochalmstraße zur Kölnbreinsperre (mautpflichtig, nur im Sommerhalbjahr geöffnet – vorab prüfen) oder einem Bummel durch die Künstlerstadt Gmünd.
 
-## Tipps
+## Weitere Esel-Erlebnisse
 
-- **Geschlossene Schuhe** für die Kinder
-- Esel mögen **klare, ruhige Ansagen** – die Höfe zeigen dir, wie's geht
-- Snacks & Trinken für die Kinder mitnehmen
-- Bei großer Hitze: Vormittagstermin wählen
+- Manche Urlaub-am-Bauernhof-Betriebe in Kärnten halten Esel, mit denen Gäste spazieren gehen – das ist dann ein Angebot für Hausgäste, kein Tagesausflug. Beim Buchen gezielt nachfragen.
+- Wer regelmäßige Eselwanderungen mit festem Programm sucht, findet in Österreich deutlich mehr Angebote etwa im Waldviertel in Niederösterreich.
+- Ähnlich gemütlich und in Kärnten häufiger: [Alpaka-Wanderungen](/blog/alpaka-wanderung-kaernten) und [Lama-Trekking](/blog/lama-trekking-kaernten). Für einen ganzen Familientag mit Tieren eignet sich auch der [Tierpark Rosegg](/blog/schloss-rosegg-tierpark-ausflug).
+
+## Tipps für den Tag mit Eseln
+
+- **Geschlossene Schuhe** für alle – auch im Park
+- Esel mögen **ruhige, klare Ansagen** und kein Gezerre am Strick
+- **Nur füttern, wenn es erlaubt ist**
+- Bei großer Hitze den Vormittag nutzen
+- Snacks und Trinken für die Kinder mitnehmen
     `,
     affiliateLinks: [
       { label: 'Kinder-Wanderschuhe – Amazon', url: 'https://www.amazon.de/s?k=kinder+wanderschuhe' },
       { label: 'Familienunterkünfte Kärnten – booking.com', url: 'https://www.booking.com/region/at/carinthia.de.html' },
+    ],
+    officialLinks: [
+      { label: 'Saualpen-Eselwanderung – saualpe.com', url: 'https://saualpe.com/eselwanderung/' },
+      { label: 'Eselwanderung auf der Saualpe – Region Lavanttal', url: 'https://www.region-lavanttal.at/wandern/saualpe/eselwanderung/' },
+      { label: 'Edenbauers Eselparadies – St. Andrä', url: 'https://www.esel-edenbauer.at/' },
+      { label: 'Eselpark Maltatal', url: 'http://www.eselpark.at/' },
     ],
   },
   {
@@ -529,7 +586,7 @@ Der rund 100 m hohe Holz-Aussichtsturm über dem Südufer hat einen Panoramalift
 Südlich von Velden, zwischen Wörthersee und Faaker See, liegt [Schloss Rosegg mit Tierpark](/blog/schloss-rosegg-tierpark-ausflug): Wildtiere rund um eine Burgruine und ein großes Heckenlabyrinth – gut für einen halben Tag mit Kindern.
 
 ## Tiere erleben in ganz Kärnten
-Nicht direkt am See, aber gut mit einem Wörthersee-Urlaub kombinierbar: [Alpaka-Wanderungen](/blog/alpaka-wanderung-kaernten), [Eselwanderungen](/blog/eselwanderung-kaernten) und [Greifvogelschauen](/blog/greifvogelschau-adler-kaernten). Wo es sie gibt, steht in den jeweiligen Artikeln.
+Nicht direkt am See, aber gut mit einem Wörthersee-Urlaub kombinierbar: [Alpaka-Wanderungen](/blog/alpaka-wanderung-kaernten) – ein Alpakahof liegt in Techelsberg über dem Nordufer – und [Greifvogelschauen](/blog/greifvogelschau-adler-kaernten). Weiter weg, aber für Tierfans einen Ausflug wert: der Eselpark im Maltatal (siehe [Eselwanderung in Kärnten](/blog/eselwanderung-kaernten)).
 
 ## Wenn es regnet
 - **Minimundus:** 1.500 m² Indoor-Fläche

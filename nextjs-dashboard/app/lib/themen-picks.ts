@@ -356,8 +356,8 @@ export const FAMILIEN_GROUPS: { title: string; note: string; picks: { slug: stri
     title: 'Tiere hautnah',
     note: 'Füttern, streicheln, mitwandern: Tiererlebnisse funktionieren schon mit ganz Kleinen – und bleiben lange in Erinnerung.',
     picks: [
-      { slug: 'eselwanderung-kaernten', tipp: 'Das geduldigste Tier für kleine Kinder – werden die Beine müde, darf man meist ein Stück mitreiten.' },
-      { slug: 'alpaka-wanderung-kaernten', tipp: 'Gemütliches, kindgerechtes Tempo; Mindestalter je Hof vorab erfragen.' },
+      { slug: 'eselwanderung-kaernten', tipp: 'Mit Kleinen in den Eselpark Maltatal (über 100 Tiere, Spielplatz); die Saualpen-Eselwanderung im Juli dauert rund fünf Stunden – eher etwas für ausdauernde Schulkinder.' },
+      { slug: 'alpaka-wanderung-kaernten', tipp: 'Gemütliches Tempo, aber nur mit Anmeldung; das Mindestalter ist je Hof verschieden – für ganz Kleine bieten manche Höfe einen Hofbesuch statt der Wanderung.' },
       { slug: 'schloss-rosegg-tierpark-ausflug', tipp: 'Tierpark rund um eine Burgruine, Kleintierzoo zum Füttern, Spielplatz und Heckenlabyrinth – ein entspannter halber Tag.' },
       { slug: 'steppentierpark-pamhagen', tipp: 'Weitläufiges Freigelände mit Streichelbereich, gut mit einem Badetag kombinierbar.' },
       { slug: 'greifvogelschau-adler-kaernten', tipp: 'Moderierte, kindgerechte Flugvorführungen – Vorführzeiten vorab prüfen.' },
