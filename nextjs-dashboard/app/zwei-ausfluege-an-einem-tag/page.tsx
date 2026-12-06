@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { combosByRegion } from '@/app/lib/tagescombo';
 import { BASE, regionName, breadcrumbSchema } from '@/app/lib/seo';
+import { karteHref } from '@/app/lib/karte-regionen';
 import { CATEGORY_STYLE, CATEGORY_LABEL } from '@/app/lib/blog-utils';
 
 // Volle Klassennamen literal im Quelltext, damit Tailwinds JIT sie erkennt
@@ -65,6 +66,13 @@ export default function ZweiAusfluegeAnEinemTagPage() {
             {regionName(g.region)}
             <Link href={`/regionen/${g.region}`} className="ml-3 text-caption font-sans font-normal text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark">
               Alle Artikel →
+            </Link>
+            {/* Filter auf die Kategorien, die in den Paaren dieser Region vorkommen (Unterkünfte nie). */}
+            <Link
+              href={karteHref(g.region, [...new Set(g.combos.flatMap((c) => [c.first.category, c.second.category]))])}
+              className="ml-3 text-caption font-sans font-normal text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark"
+            >
+              Auf der Karte →
             </Link>
           </h2>
           <div className="grid md:grid-cols-2 gap-5">

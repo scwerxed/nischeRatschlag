@@ -14,6 +14,7 @@ import { CATEGORY_STYLE } from '@/app/lib/blog-utils';
 import { isOeffiErreichbar } from '@/app/lib/themenseiten';
 import { seasonStatus, SEASON_LABEL } from '@/app/lib/season';
 import { coordsOf } from '@/app/lib/wochenendtrip';
+import { karteHref } from '@/app/lib/karte-regionen';
 
 type Props = { params: Promise<{ bundesland: string }> };
 
@@ -228,7 +229,7 @@ export default async function RegionPage({ params }: Props) {
                   </h2>
                   {onMap && (
                     <Link
-                      href={`/karte?region=${bundesland}&kat=${cat.toLowerCase()}`}
+                      href={karteHref(bundesland, [cat])}
                       className="text-caption font-medium text-ink underline decoration-signal underline-offset-[3px] hover:text-signal"
                     >
                       Auf der Karte zeigen →

@@ -57,3 +57,15 @@ export function karteKategorienParam(aktiv: string[]): string | null {
   if (!aktiv.length || aktiv.length >= KARTE_KATEGORIEN.length) return null;
   return KARTE_KATEGORIEN.filter((k) => aktiv.includes(k.name)).map((k) => k.slug).join(',');
 }
+
+/** Deep-Link auf /karte mit Bundesland-Ausschnitt und Kategorie-Filter (Post-Kategorien wie
+ *  'Baden'), in derselben Form, die das Bedienfeld selbst in die URL schreibt. Genutzt von den
+ *  Regionsseiten und den Themenseiten (/badeseen/[bundesland], /wandern-baden,
+ *  /zwei-ausfluege-an-einem-tag). Ohne Kategorien bzw. mit allen entfällt `kat`. */
+export function karteHref(region?: string, kategorien?: string[]): string {
+  const params: string[] = [];
+  if (karteRegion(region)) params.push(`region=${region}`);
+  const kat = kategorien ? karteKategorienParam(kategorien) : null;
+  if (kat) params.push(`kat=${kat}`);
+  return params.length ? `/karte?${params.join('&')}` : '/karte';
+}

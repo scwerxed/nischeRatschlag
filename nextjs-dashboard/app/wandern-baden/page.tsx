@@ -2,6 +2,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { combosByRegion } from '@/app/lib/wandern-baden';
 import { BASE, regionName, breadcrumbSchema } from '@/app/lib/seo';
+import { karteHref } from '@/app/lib/karte-regionen';
 import Seewetter from '@/app/ui/seewetter';
 
 export const metadata: Metadata = {
@@ -59,6 +60,10 @@ export default function WandernBadenPage() {
             {regionName(g.region)}
             <Link href={`/regionen/${g.region}`} className="ml-3 text-caption font-sans font-normal text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark">
               Alle Artikel →
+            </Link>
+            {/* Jede Kombi hat zwei Startpunkte, die Karte zeigt also immer Pins. */}
+            <Link href={karteHref(g.region, ['Wandern', 'Baden'])} className="ml-3 text-caption font-sans font-normal text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark">
+              Auf der Karte →
             </Link>
           </h2>
           <div className="grid md:grid-cols-2 gap-5">

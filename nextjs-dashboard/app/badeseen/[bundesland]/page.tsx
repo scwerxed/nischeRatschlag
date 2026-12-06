@@ -5,6 +5,8 @@ import { posts } from '@/app/lib/posts';
 import { AGES_EINSTUFUNG, badestellenImBundesland, steckbriefFuerBadestelle } from '@/app/lib/gewaesser';
 import { BADESEEN_LAENDER, nachGewaesser, stellenName } from '@/app/lib/badeseen';
 import { BASE, breadcrumbSchema } from '@/app/lib/seo';
+import { coordsOf } from '@/app/lib/wochenendtrip';
+import { karteHref } from '@/app/lib/karte-regionen';
 
 // Einstufung, letzte Probe und Sperren kommen aus dem AGES-Feed – täglich neu erzeugen.
 export const revalidate = 86400;
@@ -48,6 +50,8 @@ export default async function BadeseenLandPage({ params }: Props) {
   const jahr = stellen.reduce((max, s) => Math.max(max, s.einstufung?.jahr ?? 0), 0);
 
   const badeArtikel = posts.filter((p) => p.region === land.slug && p.category === 'Baden');
+  // Karten-Link nur, wenn dort auch Pins landen (Artikel ohne Startpunkt stehen nicht auf der Karte).
+  const badeArtikelAufKarte = badeArtikel.some((p) => coordsOf(p));
 
   const jsonLd = [
     breadcrumbSchema([
@@ -183,7 +187,17 @@ export default async function BadeseenLandPage({ params }: Props) {
       {badeArtikel.length > 0 && (
         <section className="mt-14">
           <p className="eyebrow mb-3">Aus dem Magazin</p>
-          <h2 className="font-serif text-lead font-bold text-ink mb-4">Bade-Artikel {land.wo}</h2>
+          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-4">
+            <h2 className="font-serif text-lead font-bold text-ink">Bade-Artikel {land.wo}</h2>
+            {badeArtikelAufKarte && (
+              <Link
+                href={karteHref(land.slug, ['Baden'])}
+                className="text-caption font-medium text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark"
+              >
+                Auf der Karte zeigen →
+              </Link>
+            )}
+          </div>
           <ul className="grid sm:grid-cols-2 gap-x-10 border-t-2 border-ink">
             {badeArtikel.map((p) => (
               <li key={p.slug} className="border-b border-hairline">
