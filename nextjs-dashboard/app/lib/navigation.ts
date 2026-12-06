@@ -50,6 +50,7 @@ export const NAV_GROUPS: NavGroup[] = [
       { href: '/badeseen', label: 'Badeseen nach Bundesland', note: 'Alle EU-Badestellen' },
       { href: '/seen-vergleich', label: 'Seen-Vergleich' },
       { href: '/wandern-baden', label: 'Wandern + Baden' },
+      { href: '/baden-mit-hund', label: 'Baden mit Hund', note: 'Hundestrände in Kärnten' },
       { href: '/unterkuenfte/am-see', label: 'Unterkünfte am See' },
     ],
   },

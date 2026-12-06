@@ -10,7 +10,7 @@ import { STECKBRIEF_SEEN } from '@/app/lib/seen-messstellen';
 const BASE = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.bergseen-guide.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const staticPages = ['', '/blog', '/karte', '/routenplaner', '/ausflugsplaner', '/seen-vergleich', '/wochenendtrip', '/wandern-baden', '/hitzefreundliche-ausfluege', '/regentaugliche-ausfluege', '/aussicht-ohne-anstrengung', '/beste-ausfluege', '/ausfluege-nach-dauer', '/bahnhofsausfluege', '/feierabend-ausfluege', '/sonnenuntergang-spots', '/zwei-ausfluege-an-einem-tag', '/familienausfluege', '/badeplaetze', '/badeseen', '/wassertemperatur', '/unterkuenfte/am-see', '/unterkuenfte/basislager', '/reiseinfos', '/ueber-uns', '/kontakt', '/impressum', '/datenschutz'].map((p) => ({
+  const staticPages = ['', '/blog', '/karte', '/routenplaner', '/ausflugsplaner', '/seen-vergleich', '/wochenendtrip', '/wandern-baden', '/hitzefreundliche-ausfluege', '/regentaugliche-ausfluege', '/aussicht-ohne-anstrengung', '/beste-ausfluege', '/ausfluege-nach-dauer', '/bahnhofsausfluege', '/feierabend-ausfluege', '/sonnenuntergang-spots', '/zwei-ausfluege-an-einem-tag', '/familienausfluege', '/baden-mit-hund', '/badeplaetze', '/badeseen', '/wassertemperatur', '/unterkuenfte/am-see', '/unterkuenfte/basislager', '/reiseinfos', '/ueber-uns', '/kontakt', '/impressum', '/datenschutz'].map((p) => ({
     url: `${BASE}${p}`,
     lastModified: new Date(),
     changeFrequency: 'weekly' as const,

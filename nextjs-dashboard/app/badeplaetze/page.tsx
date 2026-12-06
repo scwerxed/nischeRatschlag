@@ -86,6 +86,9 @@ export default async function BadeplaetzePage() {
         <Link href="/wandern-baden" className="btn btn-secondary btn-sm">
           Wandern + Baden
         </Link>
+        <Link href="/baden-mit-hund" className="btn btn-secondary btn-sm">
+          Baden mit Hund
+        </Link>
         <Link href="/hitzefreundliche-ausfluege" className="inline-block border border-amber-500 text-amber-700 text-caption font-semibold px-5 py-2.5 hover:bg-amber-50 transition-colors rounded-sm">
           Kühle Ziele für Hitzetage
         </Link>

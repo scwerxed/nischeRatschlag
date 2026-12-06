@@ -14,6 +14,8 @@ import {
   FEIERABEND_CITIES,
   SONNENUNTERGANG_GROUPS,
   FAMILIEN_GROUPS,
+  HUNDE_GROUPS,
+  HUNDE_VERBOTE,
 } from '@/app/lib/themen-picks';
 
 // Rückwärts-Index: zu welchen Themenseiten gehört ein Artikel?
@@ -137,6 +139,19 @@ for (const c of FEIERABEND_CITIES) {
 
 addGroups(SONNENUNTERGANG_GROUPS, '/sonnenuntergang-spots', 'Sonnenuntergang-Spots', 'Die besten Golden-Hour-Ziele', 13);
 addGroups(FAMILIEN_GROUPS, '/familienausfluege', 'Familienausflüge', 'Ausflugsziele mit Kindern', 16);
+
+// Baden mit Hund: nicht jeder Eintrag hat einen Artikel (`slug` optional). Auch die
+// Seen mit Hundebadeverbot verlinken – dort steht, wohin man stattdessen ausweicht.
+for (const p of [...HUNDE_GROUPS.flatMap((g) => g.picks), ...HUNDE_VERBOTE]) {
+  if (p.slug) {
+    add(p.slug, {
+      href: '/baden-mit-hund',
+      label: 'Baden mit Hund in Kärnten',
+      note: 'Hundestrände, freie Zugänge und Verbote',
+      rank: 17,
+    });
+  }
+}
 
 for (const g of tagesCombosByRegion()) {
   for (const c of g.combos) {

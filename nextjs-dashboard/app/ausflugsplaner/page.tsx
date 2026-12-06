@@ -40,6 +40,7 @@ const GROUPS: Group[] = [
     items: [
       { href: '/seen-vergleich', title: 'Seen-Vergleich', desc: 'Wassertemperatur, Größe & Charakter der beliebtesten Seen im direkten Vergleich.' },
       { href: '/badeplaetze', title: 'Badeplatz-Check', desc: 'Konkrete Badeplätze, filterbar nach gratis, Schatten, flach, WC, Hund.' },
+      { href: '/baden-mit-hund', title: 'Baden mit Hund in Kärnten', desc: 'Hundestrände, Naturbadeplätze und Flusszugänge, an denen der Hund ins Wasser darf – und die Seen mit Hundebadeverbot.' },
       { href: '/wassertemperatur', title: 'Wassertemperatur live', desc: 'Aktuelle Messwerte von 33 offiziellen Messstellen an 28 Seen in Kärnten, Salzburg & OÖ, jeder See mit eigenem Steckbrief (Badestellen, Badewasser-Qualität, Artikel) – für alle übrigen EU-Badestellen Österreichs die Wassertemperatur der letzten offiziellen Probe, dazu Steckbriefe für 18 bekannte Seen ohne Live-Messstelle vom Achensee bis zum Neusiedler See.' },
       { href: '/badeseen', title: 'Badeseen nach Bundesland', desc: 'Alle offiziellen EU-Badestellen je Bundesland, nach See geordnet – mit amtlicher Wasserqualität, letzter Probe und Sperren.' },
       { href: '/wandern-baden', title: 'Wandern + Baden', desc: 'Wanderung und Badesee kombiniert – erst der Gipfel, dann die Abkühlung.' },

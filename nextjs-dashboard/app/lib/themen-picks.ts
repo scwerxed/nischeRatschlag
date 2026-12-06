@@ -405,3 +405,98 @@ export const FAMILIEN_GROUPS: { title: string; note: string; picks: { slug: stri
     ],
   },
 ];
+
+// ── Baden mit Hund (Kärnten) ─────────────────────────────────────────────────
+// Quelle aller Regeln: Kärnten Werbung, „Baden mit Hund an Kärntner Seen“
+// (kaernten.at, abgerufen am 2026-12-06), Lage des Strandbads Reßnig laut Stadt Ferlach.
+// Bewusst nur, was dort konkret steht: Seen, zu denen die Quelle nur allgemein
+// „hundefreundlich“ sagt (Weissensee, Falkertsee), fehlen. `see` = Gewässername,
+// über den die Seite den passenden Seen-Steckbrief findet; `slug` = Artikel, der den
+// Ort behandelt (speist auch die Rückverlinkung in `themenseiten.ts`).
+
+export type HundeArt = 'hundestrand' | 'baden' | 'natur' | 'abkuehlung';
+
+export const HUNDE_ART: Record<HundeArt, { label: string; text: string }> = {
+  hundestrand: { label: 'Hundestrand', text: 'Eigene Badezone für Hunde mit direktem Zugang zum Wasser.' },
+  baden:       { label: 'Baden erlaubt', text: 'Hunde dürfen ins Wasser, aber nur in ausgewiesenen Bereichen oder Uferabschnitten.' },
+  natur:       { label: 'Naturbadeplatz', text: 'Kein offizieller Hundestrand, Baden mit Hund ist aber erlaubt.' },
+  abkuehlung:  { label: 'Abkühlung unterwegs', text: 'Kein Badeplatz, aber kühles Wasser am Weg – Klammen und Wasserfälle.' },
+};
+
+export type HundePlatz = {
+  name: string;
+  ort: string;
+  see?: string;
+  art: HundeArt;
+  regel: string;
+  tipp?: string;
+  slug?: string;
+};
+
+export const HUNDE_GROUPS: { title: string; note: string; picks: HundePlatz[] }[] = [
+  {
+    title: 'Wörthersee, Klagenfurt & Rosental',
+    note: 'In den öffentlichen Strandbädern am Wörthersee dürfen Hunde grundsätzlich nicht baden. Ein offizieller Hundebadeplatz liegt am Ostende des Sees in Klagenfurt, die übrigen Möglichkeiten an kleinen Seen, Teichen und Flüssen rundherum.',
+    picks: [
+      { name: 'Hundewiese beim Strandbad Klagenfurt', ort: 'Klagenfurt, zwischen Strandbad und Maria Loretto', see: 'Wörthersee', art: 'hundestrand', regel: 'Einer der wenigen offiziellen Badeplätze für Hunde direkt am Wörthersee; der Zugang ist kostenlos.', slug: 'beste-badestellen-woerthersee' },
+      { name: 'Forstsee', ort: 'Techelsberg, oberhalb des Nordufers', art: 'natur', regel: 'Hunde dürfen an großen Teilen des Ufers ins Wasser, einzelne Bereiche sind eigens beschildert. Zugang kostenlos, der Parkplatz kostet.', tipp: 'Vom Parkplatz geht es durch ein kurzes, steiles Waldstück hinunter; die Waldwege rund um den See taugen als Gassirunde.', slug: 'die-10-besten-wanderwege-am-woerthersee' },
+      { name: 'Saissersee', ort: 'oberhalb von Velden', art: 'natur', regel: 'Naturbelassener Moorsee zwischen Wald und Wiesen, in dem sich Hunde abkühlen dürfen.' },
+      { name: 'Trattnigteich', ort: 'Schiefling am Wörthersee', art: 'baden', regel: 'Waldteich, an dem Hunde in ausgewiesenen Bereichen ins Wasser dürfen – auf die Schilder vor Ort achten.', tipp: 'Ein Rundweg über Wald- und Wiesenwege führt um den Teich.' },
+      { name: 'Sattnitz', ort: 'Klagenfurt, u. a. beim Kalmusbad und bei der Freizeitanlage St. Ruprecht', art: 'natur', regel: 'Mehrere naturbelassene Zugänge zum Fluss, an denen Hunde ins Wasser dürfen.' },
+      { name: 'Strandbad Reßnig', ort: 'Ferlach, an der Drau', art: 'hundestrand', regel: 'Kleiner Badesee mit eigener Hundebadezone und einer großen Freilaufzone für Hunde direkt am Wasser.' },
+    ],
+  },
+  {
+    title: 'Keutschacher Seental',
+    note: 'Laut Kärnten Werbung eine der hundefreundlichsten Gegenden des Landes: Gleich mehrere Campingplätze am Keutschacher See und am Hafnersee haben eigene Hundebereiche.',
+    picks: [
+      { name: 'Hundebucht beim Strandcamping Süd', ort: 'Keutschacher See, Südufer', see: 'Keutschacher See', art: 'hundestrand', regel: 'Öffentlich zugängliche Hundebucht direkt neben dem Campingplatz. Auf dem Campingplatz selbst sind Hunde willkommen, baden können sie aber nur in der Bucht.', slug: 'keutschacher-seental-radtour' },
+      { name: 'Camping Brückler Nord', ort: 'Keutschacher See', see: 'Keutschacher See', art: 'hundestrand', regel: 'Campingplatz mit eigenem Badebereich für Hunde, den auch Tagesgäste nutzen dürfen; dazu gibt es eine Tierarztpraxis und einen Hundeshop.' },
+      { name: 'FKK-Camping Sabotnik', ort: 'Keutschacher See', see: 'Keutschacher See', art: 'baden', regel: 'Hunde sind auf dem Platz willkommen und dürfen in einem eigenen Bereich am See ins Wasser. Auch Tagesgäste sind erlaubt – es gelten die FKK-Regeln.' },
+      { name: 'Hafnersee', ort: 'Keutschach', art: 'hundestrand', regel: 'Eigener Hundestrand hinter dem Family-Camping Hafnersee; auch an den frei zugänglichen Stellen rund um den See sind Hunde willkommen. Leinen- und Maulkorbpflicht beachten.' },
+    ],
+  },
+  {
+    title: 'Villach & Ossiacher See',
+    note: 'In den meisten Strandbädern am Ossiacher See gilt Leinenpflicht oder Hunde sind gar nicht erlaubt. Dafür gibt es einen Hundestrand, einen freien Uferabschnitt und rund um Villach einige Fluss- und Bachzugänge.',
+    picks: [
+      { name: 'Hundebadestrand beim ZIS Lauritsch', ort: 'Ossiacher See', see: 'Ossiacher See', art: 'hundestrand', regel: 'Eigener Teil des Strandbads mit Seezugang für Gäste mit Hund. Auf den Liegeflächen gilt Leinenpflicht, baden darf der Hund im gekennzeichneten Bereich.', slug: 'ossiacher-see-badeurlaub' },
+      { name: 'Seeausfluss am Slatinweg', ort: 'Landskron, Westende des Ossiacher Sees', see: 'Ossiacher See', art: 'natur', regel: 'Frei zugänglicher Uferabschnitt dort, wo der See in den Seebach übergeht; auf der Wiese und am Ufer gilt Leinenpflicht.', tipp: 'Am Ende des Slatinwegs gibt es wenige kostenlose Parkplätze, von dort sind es nur ein paar Schritte zum Wasser.', slug: 'ossiacher-see-badeurlaub' },
+      { name: 'Silbersee', ort: 'Villach', art: 'baden', regel: 'Ausgewiesener Hundebereich am westlichen Ufer, zum Parkplatz hin eingezäunt; die übrigen Zonen sind beschildert.', tipp: 'Früh am Morgen und am Abend ist es dort am ruhigsten.', slug: 'gratis-badestellen-kaernten-insider' },
+      { name: 'Gail beim Gailspitz', ort: 'Villach, Gailauen', art: 'natur', regel: 'Entlang des Spazierwegs gibt es immer wieder flache Einstiege in den Fluss.', tipp: 'Die Kärnten Werbung empfiehlt, an der Bruno-Kreisky-Straße zu parken und zum Gailspitz zu spazieren.' },
+      { name: 'Zillerbach', ort: 'Villach-Warmbad', art: 'natur', regel: 'Flacher Bach mit meist schwacher Strömung unter dichtem Laub – auch für kleine oder wasserscheue Hunde. Auf den Wegen rundherum gilt Leinenpflicht.', tipp: 'Vom Straßenrand sind es rund fünf Minuten zu Fuß durch den Wald.' },
+    ],
+  },
+  {
+    title: 'Oberkärnten: Gailtal, Millstätter See & Gegendtal',
+    note: 'Offizielle Hundestrände sind hier rar – mit einer großen Ausnahme am Pressegger See. Sonst helfen Naturzugänge abseits der Strandbäder.',
+    picks: [
+      { name: 'Schluga-Strand', ort: 'Pressegger See, Hermagor', see: 'Pressegger See', art: 'hundestrand', regel: 'Eigene Hundebadezone direkt am See mit Agility-Parcours und schattigen Plätzen – laut Kärnten Werbung eine der bekanntesten Adressen für Urlaub mit Hund im Land.', slug: 'gailtaler-alpen-wandern-geheimtipp' },
+      { name: 'Gail bei Rattendorf', ort: 'Hermagor, bei der Gailbrücke', art: 'natur', regel: 'Weites Kiesbett mit kaltem Flusswasser und Schotterinseln.', tipp: 'An den Zufahrten zu den Wegen entlang der Gail gibt es Stellplätze am Wegrand.' },
+      { name: 'Südufer des Millstätter Sees', ort: 'Millstätter See, Südufer', see: 'Millstätter See', art: 'natur', regel: 'Kleine Naturzugänge und flache Buchten abseits der Strandbäder, meist nur zu Fuß erreichbar, etwa am Slow Trail. Nicht jeder Abschnitt ist offiziell freigegeben – Schilder beachten.', slug: 'millstaetter-see-wandern-und-schwimmen' },
+      { name: 'Strandbad Friessner', ort: 'Afritzer See', see: 'Afritzer See', art: 'baden', regel: 'Im Strandbad gibt es einen eigenen Zugang zum Wasser für Hunde.' },
+    ],
+  },
+  {
+    title: 'Mittel- & Südkärnten, Lavanttal',
+    note: 'Am Klopeiner See und am Turnersee dürfen Hunde nicht ins Wasser (siehe unten). Ausweichen kann man auf Stauseen, Bergseen und kühle Schluchten.',
+    picks: [
+      { name: 'Hundebadestrand im Feriendorf', ort: 'Maltschacher See', see: 'Maltschacher See', art: 'hundestrand', regel: 'Eingezäunter Hundebadestrand im Strandbad Feriendorf mit viel Schatten.' },
+      { name: 'Freibacher Stausee', ort: 'Zell, Südkärnten', art: 'natur', regel: 'Kein eigener Hundestrand, aber viele frei zugängliche Uferstellen, an denen Hunde ins Wasser dürfen.' },
+      { name: 'Stausee Soboth', ort: 'Soboth, Lavanttal', art: 'baden', regel: 'Hunde dürfen baden – hier gilt die Leinenpflicht aber auch im Wasser.', tipp: 'Uferstraße und Spazierwege liegen zwischen bewaldeten Hügeln und bieten auch an heißen Tagen Schatten.' },
+      { name: 'Hebalmsee', ort: 'Hebalm, Lavanttal', art: 'baden', regel: 'Kleiner See im Naturschutzgebiet, frei zugänglich – baden dürfen hier nur Hunde, Menschen nicht.', tipp: 'Gut nach einer Runde auf dem Seerundweg.' },
+      { name: 'Trögerner Klamm & Kupitzklamm', ort: 'Südkärnten', art: 'abkuehlung', regel: 'Schattige Schluchten mit kühlem Gebirgswasser. Festes Schuhwerk; Hinweise zur Leinenpflicht vor Ort beachten.' },
+      { name: 'Pomswasserfall & Fluderwasserfall', ort: 'Koralpe', art: 'abkuehlung', regel: 'Zum Pomswasserfall rund 30 Minuten vom Koralpenparkplatz, zum Fluderwasserfall auf der Goding rund 45 Minuten vom Alpengasthaus Sonnhof. Unebene Wege, Leinenpflicht.' },
+    ],
+  },
+];
+
+/** Seen, an denen Hunde laut Kärnten Werbung nicht ins Wasser dürfen. */
+export const HUNDE_VERBOTE: { see: string; regel: string; slug?: string }[] = [
+  { see: 'Wörthersee', regel: 'In den öffentlichen Strandbädern gilt grundsätzlich ein Badeverbot für Hunde. Ausnahme: die Hundewiese beim Strandbad Klagenfurt.', slug: 'beste-badestellen-woerthersee' },
+  { see: 'Faaker See', regel: 'Grundsätzlich Hundebadeverbot. Als Alternativen nennt die Kärnten Werbung die Worounitza und die Gail.', slug: 'faaker-see-badestellen' },
+  { see: 'Klopeiner See', regel: 'In einigen Strandbädern (Sportstrandbad Süd, Strandbad Unterburg, Zanzibeach) dürfen Hunde an der Leine mit auf die Liegewiese – ins Wasser aber nicht.', slug: 'klopeiner-see-badeurlaub' },
+  { see: 'Turnersee', regel: 'Der See ist Natura-2000-Schutzgebiet. Im Familienstrandbad Ilsenhof und im Strandbad Hribernig sind angeleinte Hunde auf dem Gelände erlaubt, im Wasser nicht.' },
+  { see: 'Pirkdorfer See & Sonnegger See', regel: 'Angeleinte Hunde nur in ausgewählten Bereichen, am Sonnegger See nur beim öffentlichen Seezugang. Baden ist für Hunde an beiden Seen nicht gestattet.' },
+  { see: 'Goggausee & St. Urbaner See', regel: 'In den öffentlichen Bädern sind Hunde verboten; an den Wegen rund um die Seen gibt es aber Stellen zum Abkühlen.' },
+];

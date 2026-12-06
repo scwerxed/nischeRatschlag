@@ -247,6 +247,15 @@ export default async function RegionPage({ params }: Props) {
                     <Link href={`/badeseen/${bundesland}`} className="text-sky-700 font-medium hover:underline">
                       Alle Badestellen mit Wasserqualität →
                     </Link>
+                    {/* Hunde-Badeplätze gibt es bisher nur für Kärnten (/baden-mit-hund). */}
+                    {bundesland === 'kaernten' && (
+                      <>
+                        {' · '}
+                        <Link href="/baden-mit-hund" className="text-sky-700 font-medium hover:underline">
+                          Baden mit Hund →
+                        </Link>
+                      </>
+                    )}
                   </p>
                 )}
                 <div className="grid md:grid-cols-2 gap-5">
