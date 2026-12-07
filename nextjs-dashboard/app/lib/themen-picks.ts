@@ -360,7 +360,7 @@ export const FAMILIEN_GROUPS: { title: string; note: string; picks: { slug: stri
       { slug: 'alpaka-wanderung-kaernten', tipp: 'Gemütliches Tempo, aber nur mit Anmeldung; das Mindestalter ist je Hof verschieden – für ganz Kleine bieten manche Höfe einen Hofbesuch statt der Wanderung.' },
       { slug: 'schloss-rosegg-tierpark-ausflug', tipp: 'Tierpark rund um eine Burgruine, Kleintierzoo zum Füttern, Spielplatz und Heckenlabyrinth – ein entspannter halber Tag.' },
       { slug: 'steppentierpark-pamhagen', tipp: 'Weitläufiges Freigelände mit Streichelbereich, gut mit einem Badetag kombinierbar.' },
-      { slug: 'greifvogelschau-adler-kaernten', tipp: 'Moderierte, kindgerechte Flugvorführungen – Vorführzeiten vorab prüfen.' },
+      { slug: 'greifvogelschau-adler-kaernten', tipp: 'Rund 40 Minuten Flugschau im Sitzen, die Vögel kommen nah heran; Hunde an der Leine erlaubt. Saison etwa Ende März bis Ende Oktober – Vorführzeiten vorab prüfen.' },
       { slug: 'lainzer-tiergarten-wien', tipp: 'Freilaufendes Wild in Wien, breite Forstwege – einzelne Runden sind kinderwagentauglich.' },
       { slug: 'rust-stoerche-altstadt', tipp: 'Von Frühling bis Spätsommer brüten die Störche direkt auf den Kaminen – Fernglas mitnehmen.' },
       { slug: 'haus-des-meeres-wien', tipp: 'Haie, Krokodile und Fütterungen mit Erklärung – wetterfest, aber Ferien und Wochenenden meiden, dann wird es in den Gängen eng.' },

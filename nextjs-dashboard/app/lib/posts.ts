@@ -99,7 +99,7 @@ Konkrete Preise nennen wir bewusst nicht – sie ändern sich, und die Höfe rec
 
 ## Kombi-Tipps
 
-Die Höfe am Millstätter See passen gut zu einem Tag am Wasser oder einer Wanderung (siehe [Millstätter See: Wandern und Schwimmen](/blog/millstaetter-see-wandern-und-schwimmen)). Weitere Tiererlebnisse: [Lama-Trekking](/blog/lama-trekking-kaernten), [Eselwanderung](/blog/eselwanderung-kaernten) und [Greifvogelschau](/blog/greifvogelschau-adler-kaernten).
+Die Höfe am Millstätter See passen gut zu einem Tag am Wasser oder einer Wanderung (siehe [Millstätter See: Wandern und Schwimmen](/blog/millstaetter-see-wandern-und-schwimmen)). Weitere Tiererlebnisse: [Lama-Trekking](/blog/lama-trekking-kaernten), [Eselwanderung](/blog/eselwanderung-kaernten) und die [Greifvogelschau auf Burg Landskron](/blog/greifvogelschau-adler-kaernten) – alle im Überblick: [Tiererlebnisse in Kärnten](/blog/tiererlebnisse-kaernten-familien).
     `,
     affiliateLinks: [
       { label: 'Outdoor-Schuhe für die Tour – Amazon', url: 'https://www.amazon.de/s?k=wanderschuhe+leicht' },
@@ -241,173 +241,252 @@ Gut kombinierbar mit einer Fahrt über die Malta-Hochalmstraße zur Kölnbreinsp
   },
   {
     slug: 'reiten-pferdetrekking-kaernten',
-    title: 'Reiten & Pferdetrekking in Kärnten – vom Ponyhof bis zum Almritt',
-    excerpt: 'Ob erster Ponyritt für Kinder oder mehrstündiger Ausritt über die Almen: Kärnten bietet Reiterlebnisse für jedes Level. Überblick, Reviere und Tipps.',
+    planningMistakes: [
+      { fehler: 'Als Tagesgast spontan zum Reiterhof fahren', besser: 'Viele Kärntner Reiterhöfe sind Urlaubsbetriebe, deren Reitstunden und Ausritte vor allem für Hausgäste gedacht sind. Vorher anrufen und fragen, ob auch Tagesgäste reiten können.' },
+      { fehler: 'Die eigene Reiterfahrung schönreden', besser: 'Ehrlich sagen, wie sicher man im Sattel sitzt – danach richten sich Pferd und Gruppe. Wer lange nicht geritten ist, fängt besser mit einer Stunde am Platz an als mit einem Ausritt ins Gelände.' },
+      { fehler: 'Mit dem eigenen Pferd ohne Quartier losreiten', besser: 'Raststationen für Wanderreiter und Betriebe mit Gastpferdeboxen gibt es laut Kärnten Werbung viele, aber nicht an jedem Ort. Übernachtungen für Pferd und Reiter vorab reservieren.' },
+    ],
+    title: 'Reiten in Kärnten – Reiterhöfe, Ausritte und Wanderreiten',
+    excerpt: 'Ponyreiten für Kinder, Reitstunden, geführte Ausritte oder Wanderritt mit dem eigenen Pferd: was Kärnten Reitern bietet, wie man den passenden Hof findet und was man vor der Buchung klären sollte.',
     date: '2026-06-04',
     category: 'Ausflug',
     region: 'kaernten',
     bestSeason: 'Mai–Oktober',
-    highlights: ['Vom Ponyführen bis zum Wanderritt', 'Islandpferde-Höfe mit ruhigem Gang', 'Almritte mit Panoramablick'],
+    highlights: ['Laut Kärnten Werbung über 70 Reiter- und Ponyhöfe, Reiterhotels und Reitställe', 'Rund 1.500 km markierte Reitwege', 'Viele Angebote vor allem für Hausgäste – vorher anfragen'],
     content: `
-Kärnten ist Pferdeland – sanfte Hügel, weite Almen und ruhige Seitentäler bieten ideale Reitreviere. Vom geführten Ponyführen für die Kleinsten bis zum mehrstündigen Wanderritt über die Almen ist alles dabei.
+Reiten in Kärnten heißt meistens: Reiterhof, Bauernhof mit Pferden oder Reiterhotel. Laut Kärnten Werbung gibt es im Land **über 70 Reiter- und Ponyhöfe, Reiterhotels und Reitställe** und ein Netz aus **rund 1.500 Kilometern markierten Reitwegen**. Einen einzelnen „Reit-Hotspot“ gibt es nicht – die Höfe liegen verstreut, vom Seengebiet bis in die Bergtäler.
 
-## Für Einsteiger & Kinder
+## Was angeboten wird
 
-Viele Höfe bieten **Ponyführen** und Reitstunden auf dem Platz an – ideal für den ersten Kontakt. Kinder werden geführt, Sicherheit steht an erster Stelle (Helmpflicht). Perfekt, um zu testen, ob der Funke überspringt.
+Laut Urlaub am Bauernhof Kärnten, das eine eigene Auswahl zertifizierter Reiterhöfe führt, reicht das Angebot von **Reitunterricht** und **geführten Ausritten** über **Voltigieren** bis zu **Kutschenfahrten**. Kinder lernen spielerisch den Umgang mit Ponys, Erwachsene reiten aus oder steigen nach langer Pause wieder ein. Die Kärnten Werbung nennt außerdem **geführte Wanderritte in den Bergen**, Training für Fortgeschrittene und Westernreiten zum Ausprobieren. Für Kinder und Jugendliche gibt es in den Ferien eigene Camps rund ums Pferd.
 
-## Für Fortgeschrittene: Almritte & Wanderritte
+## Für Einsteiger und Kinder
 
-Wer sicher im Sattel sitzt, kann geführte **Ausritte über die Almen** machen – teils halbtags mit Einkehr. Besonders beliebt sind **Islandpferde-Höfe**: Die Tiere sind klein, trittsicher und haben mit dem „Tölt" einen besonders ruhigen, bequemen Gang – auch für weniger Geübte angenehm.
+Der übliche Einstieg ist eine Reitstunde am Platz oder geführtes Ponyreiten, bei dem jemand das Pferd am Strick hält. Reitausrüstung gibt es laut Urlaub am Bauernhof direkt auf den Höfen – einen eigenen Helm braucht man also meist nicht, fragen lohnt sich trotzdem. Wie viel Erfahrung ein Hof für Ausritte ins Gelände verlangt, ist unterschiedlich.
 
-## Wo in Kärnten?
+## Mit dem eigenen Pferd
 
-Reiterhöfe verteilen sich über das ganze Land – Schwerpunkte im Lavanttal, Gailtal, Gegendtal und in den Nockbergen. Almritte gibt's vor allem in den höher gelegenen Regionen.
+Kärnten wirbt ausdrücklich auch um Wanderreiter: Laut Kärnten Werbung gibt es viele Raststationen für Wanderreiter und pferdefreundliche Betriebe mit **Gastpferdeboxen**. Auf manchen Reiterhöfen von Urlaub am Bauernhof kann man das eigene Pferd mitbringen. Etappen und Quartiere sollte man trotzdem im Voraus planen – spontan findet man nicht überall eine freie Box.
 
-## Kosten (Richtwerte)
+## Wie man den passenden Hof findet
 
-- Ponyführen / Reitstunde: ca. **20–35 €**
-- Geführter Ausritt (1–2 Std.): ca. **35–60 €**
-- Halbtags-Almritt mit Einkehr: ca. **80–120 €**
+- **Urlaub am Bauernhof Kärnten** listet zertifizierte Reiterhöfe mit Schulpferden und Reitlehrern (Link in der Seitenleiste).
+- Die **Kärnten Werbung** sammelt Reiterlebnisse und Reiterhöfe auf ihrer Seite zum Reiturlaub.
+- Wer nicht auf einem Reiterhof wohnt: direkt beim Hof anfragen, ob auch Tagesgäste Stunden oder Ausritte buchen können – viele Angebote sind für Hausgäste gedacht.
+
+## Was kostet Reiten in Kärnten?
+
+Konkrete Preise nennen wir bewusst nicht. Sie hängen davon ab, ob es eine Reitstunde, ein Ausritt oder ein ganzer Reiturlaub ist, und manche Höfe rechnen das Reiten im Paket mit der Unterkunft ab. Die aktuellen Tarife stehen bei den Höfen.
 
 ## Tipps
 
-- **Lange Hose** und Schuhe mit kleinem Absatz mitbringen
-- Helm wird gestellt, eigener ist aber hygienischer
-- Reiterfahrung **ehrlich angeben** – die Höfe teilen passende Pferde zu
-- Frühzeitig buchen, gute Höfe sind im Sommer schnell ausgebucht
+- **Lange Hose** und feste Schuhe mit kleinem Absatz – Turnschuhe rutschen leicht durch den Steigbügel
+- **Reithelm** gehört dazu; wer einen eigenen hat, nimmt ihn mit
+- Reiterfahrung **ehrlich angeben** – danach wird das Pferd ausgewählt
+- Für die Sommerferien früh anfragen, vor allem bei Ferien-Camps
+- Für Kinder, die lieber Tiere streicheln als reiten: [Alpaka-Wanderung](/blog/alpaka-wanderung-kaernten), [Eselpark Maltatal](/blog/eselwanderung-kaernten) oder [Tierpark Rosegg](/blog/schloss-rosegg-tierpark-ausflug). Alle Tiererlebnisse im Überblick: [Tiererlebnisse in Kärnten](/blog/tiererlebnisse-kaernten-familien)
     `,
     affiliateLinks: [
       { label: 'Reithelm & Zubehör – Amazon', url: 'https://www.amazon.de/s?k=reithelm' },
       { label: 'Unterkünfte in Kärnten – booking.com', url: 'https://www.booking.com/region/at/carinthia.de.html' },
     ],
+    officialLinks: [
+      { label: 'Reiturlaub in Kärnten – Kärnten Werbung', url: 'https://www.kaernten.at/content/reiturlaub-fuer-erwachsene/' },
+      { label: 'Reiterhöfe in Kärnten – Urlaub am Bauernhof', url: 'https://www.urlaubambauernhof.at/de/kaernten/hofarten/betriebe/reiterhof' },
+    ],
   },
   {
     slug: 'husky-schlittenhunde-kaernten',
-    title: 'Husky-Touren in Kärnten – Schlittenhunde im Winter erleben',
-    excerpt: 'Ein Gespann begeisterter Huskys durch den Schnee: Husky-Touren sind das winterliche Tier-Highlight. Wo es das in Kärnten gibt und was dich erwartet.',
+    startCoords: [46.9692, 13.7267],
+    planningMistakes: [
+      { fehler: 'Eine Husky-Fahrt in der Innerkrems für Februar einplanen', besser: 'Die Schlittenfahrten dort finden laut Anbieter jedes Jahr vom 26. Dezember bis 5. Jänner statt – und auch dann nur bei ausreichend Schnee. Wer zu einer anderen Zeit fahren will, sucht besser in anderen Bundesländern.' },
+      { fehler: 'Ohne Vorkenntnisse selbst den Schlitten lenken wollen', besser: 'Selbst fahren darf man laut Anbieter nur nach einem Musher-Grundkurs. Für den ersten Eindruck reicht die Mitfahrt im Schlittensack.' },
+      { fehler: 'Bei Schneemangel fest mit der Schlittenfahrt rechnen', besser: 'Vorab klären, was bei zu wenig Schnee passiert: ob verschoben, auf einen Trainingswagen umgestellt oder abgesagt wird.' },
+    ],
+    title: 'Husky-Touren in Kärnten – Schlittenhundefahrten in der Innerkrems',
+    excerpt: 'Schlittenhunde-Angebote sind in Kärnten rar. Bestätigen konnten wir eines: die Schlittenfahrten mit Siberian Huskys in der Innerkrems rund um den Jahreswechsel – mit Mitfahrt im Schlittensack oder, nach einem Kurs, selbst am Gespann.',
     date: '2026-06-03',
     category: 'Ausflug',
     region: 'kaernten',
-    bestSeason: 'Dezember–März',
-    highlights: ['Echtes Winter-Abenteuer mit Schlittenhunden', 'Auch Schnuppern & Hunde-Kennenlernen', 'Unvergesslich für Tierliebhaber'],
+    bestSeason: 'Dezember–Januar',
+    highlights: ['Innerkrems: Schlittenfahrten jedes Jahr vom 26. Dezember bis 5. Jänner', 'Mitfahren im Schlittensack oder selbst lenken nach Musher-Grundkurs', 'Nur bei ausreichend Schnee'],
     content: `
-Wenn im Winter der Schnee liegt, wird in Kärnten ein ganz besonderes Tiererlebnis möglich: Touren mit **Schlittenhunden**. Die Energie und Begeisterung eines Husky-Gespanns, das losziehen will, ist schwer zu beschreiben – das muss man erlebt haben.
+Ein Husky-Gespann, das am Start ungeduldig in den Leinen hängt, vergisst man nicht so schnell. Ehrlich gesagt aber: **Feste Husky-Angebote sind in Kärnten rar.** In älteren Berichten tauchen mehrere Kärntner Schlittenhunde-Betriebe auf – ein aktuelles Angebot konnten wir aber nur bei einem bestätigen, und das gibt es nur an wenigen Tagen rund um den Jahreswechsel.
 
-## Was wird angeboten?
+## Schlittenfahrten in der Innerkrems
 
-- **Schnupper-/Kennenlern-Termine**: Hunde streicheln, Rudel verstehen, kurze Runde – ideal für Familien und Einsteiger
-- **Mitfahrten im Schlitten**: Du sitzt, der Musher lenkt
-- **Selbst lenken (für Erwachsene)**: nach Einweisung das Gespann selbst führen – das intensivste Erlebnis
+Die Innerkrems liegt in den Nockbergen; im Sommer beginnt hier die [Nockalmstraße](/blog/nockalmstrasse-panoramastrasse). Dort finden laut Musher Gerald Schinzel und seinem Siberian-Husky-Kennel „Von Wulfshill“ **jedes Jahr vom 26. Dezember bis 5. Jänner** Schlittenfahrten beim Gasthof Raufner statt. Durchgeführt werden die Fahrten und die Musher-Grundkurse vom BSSC-Austria, dem Burgenländischen Schlittenhunde Sportclub.
 
-## Wichtig zu wissen
+So läuft es laut Anbieter ab:
 
-Husky-Touren sind **stark wetter- und schneeabhängig**. Liegt zu wenig Schnee, werden Touren auf Wagen (Trockenland-Training) umgestellt oder abgesagt. Die Anzahl der Anbieter in Kärnten ist begrenzt – früh informieren und buchen.
+- **Mitfahren:** Man sitzt im Schlittensack, der Musher steht hinten und lenkt das Gespann.
+- **Selbst lenken:** Wer mutig ist, kann den Schlitten selbst durch die Landschaft steuern – dafür ist aber ein **Musher-Grundkurs** nötig.
+- **Nur bei Schneelage:** Ohne genug Schnee gibt es keine Schlittenfahrt.
 
-## Für wen?
+Ablauf, Dauer und Anmeldung beim Anbieter erfragen (Link in der Seitenleiste). Außerhalb dieser Tage nennt der Kennel auf seiner Website auch Trainingsfahrten ab September und Wanderungen mit den Huskys im Sommer – wo diese stattfinden, steht dort nicht, also nachfragen.
 
-Tierliebhaber, Familien (Schnuppertermine), Abenteuerlustige. Kleine Kinder dürfen meist nur mitfahren, nicht selbst lenken. Hunde-Allergiker sollten verzichten.
+## Mehr Husky-Höfe in anderen Bundesländern
 
-## Kosten
+Wer zu einer anderen Zeit im Winter mit Schlittenhunden unterwegs sein will, findet in anderen Bundesländern deutlich mehr Anbieter, etwa im Mühlviertel, im Salzkammergut, im Waldviertel und in der Obersteiermark. Die Tourismusverbände der Länder listen sie auf ihren Websites.
 
-Sehr unterschiedlich je nach Format – von ca. **40 €** (Schnuppern) bis zu mehreren Hundert Euro für längere, selbst gelenkte Touren mit Einschulung.
+## Was man vorher klären sollte
+
+- **Schnee:** Husky-Fahrten sind stark wetterabhängig – fragen, was bei Schneemangel passiert.
+- **Was genau gebucht wird:** Mitfahrt, Kurs oder selbst lenken – und wie lange man tatsächlich auf dem Schlitten sitzt.
+- **Die Hunde:** Seriöse Musher erzählen gern, wie ihre Hunde leben und trainiert werden. Wer dabei ein ungutes Gefühl hat, bucht woanders.
+- **Kinder:** Ob und ab welchem Alter Kinder mitfahren dürfen, beim Anbieter erfragen.
+
+## Was kostet eine Husky-Fahrt?
+
+Konkrete Preise nennen wir bewusst nicht – sie hängen stark davon ab, ob man mitfährt, einen Kurs macht oder selbst lenkt. Die aktuellen Tarife stehen beim Anbieter.
 
 ## Tipps
 
-- **Warm anziehen** in Schichten – es ist kalt und windig auf dem Schlitten
-- Respekt vor den Tieren: Den Anweisungen des Mushers genau folgen
-- Kamera mit vollem Akku (Kälte entlädt schnell)
-- Als Winter-Kombi: danach in eine der Kärntner Thermen (z. B. Bad Kleinkirchheim) zum Aufwärmen
+- **Warm anziehen** in Schichten, dazu Mütze, Handschuhe und Winterschuhe – auf dem Schlitten bewegt man sich kaum, der Fahrtwind ist kalt
+- Den Anweisungen des Mushers genau folgen – auch beim Streicheln der Hunde
+- Handy oder Kamera warm halten, Kälte leert den Akku schneller
+- Winterkombi in den Nockbergen: Skifahren und Therme in [Bad Kleinkirchheim](/blog/bad-kleinkirchheim-therme-ski)
+- Alle Tiererlebnisse in Kärnten im Überblick: [Tiererlebnisse in Kärnten](/blog/tiererlebnisse-kaernten-familien)
     `,
     affiliateLinks: [
       { label: 'Warme Winterbekleidung – Amazon', url: 'https://www.amazon.de/s?k=thermo+winterjacke' },
       { label: 'Winterunterkünfte Kärnten – booking.com', url: 'https://www.booking.com/region/at/carinthia.de.html' },
     ],
+    officialLinks: [
+      { label: 'Schlittenhunde-Erlebnisse – Gerald Schinzel („Von Wulfshill“)', url: 'https://www.hundesport.at/erlebnisse' },
+      { label: 'Gasthof Raufner – Innerkrems', url: 'https://www.raufner.at/' },
+    ],
   },
   {
     slug: 'greifvogelschau-adler-kaernten',
-    title: 'Adlerflugschau & Greifvögel in Kärnten – Falknerei hautnah',
-    excerpt: 'Adler, Geier und Falken im freien Flug erleben: Die Greifvogelschauen in Kärnten sind ein eindrucksvolles Erlebnis für die ganze Familie. Wo, wann und worauf achten.',
+    startCoords: [46.6425, 13.8961],
+    startPoint: {
+      name: 'Adlerarena Burg Landskron (Villach)',
+      parking: 'Parkplätze auf mehreren Ebenen; vom Busparkplatz beim Burgteich rund 10 Minuten zu Fuß zum Eingang',
+      arrival: 'etwa eine halbe Stunde vor der Vorführung – die Sitzplätze sind nicht nummeriert',
+      note: 'Shuttle vom Parkplatz für gehbehinderte Personen nur für Gäste der Burg-Gastronomie und nach Vorbestellung.',
+    },
+    planningMistakes: [
+      { fehler: 'Im Winter zur Adlerarena fahren', besser: 'Die Adlerarena hat laut Website nur von etwa Ende März bis Ende Oktober geöffnet. Außerhalb der Saison gibt es keine Flugschau.' },
+      { fehler: 'Knapp vor Beginn der Vorführung ankommen', besser: 'Die Sitzplätze sind nicht nummeriert und lassen sich nicht reservieren. Die Kassa öffnet laut Adlerarena eine halbe Stunde vor jeder Vorführung – dann sucht man sich selbst einen Platz.' },
+      { fehler: 'Bei Regen fest mit der Flugschau rechnen', besser: 'Die Vögel fliegen im Freien. Bei Schlechtwetter gibt es laut Adlerarena ermäßigte Tickets nur für den Greifvogelpark – vorher das Wetter prüfen oder vor Ort fragen.' },
+    ],
+    title: 'Adlerarena Burg Landskron – Greifvogel-Flugschau bei Villach',
+    excerpt: 'Die bekannteste Greifvogelschau Kärntens: In der Adlerarena auf Burg Landskron über dem Ossiacher See fliegen Greifvögel und Eulen frei vor dem Publikum. Saison, Ablauf, Hunde-Regel und Tipps für den Besuch.',
     date: '2026-06-02',
     category: 'Ausflug',
     region: 'kaernten',
-    bestSeason: 'April–Oktober',
-    highlights: ['Adler & Geier im freien Flug', 'Lehrreich & spektakulär zugleich', 'Überdacht – auch bei wechselhaftem Wetter'],
+    bestSeason: 'März–Oktober',
+    highlights: ['Rund 40 Minuten Flugschau, die Vögel fliegen frei', 'Saison etwa Ende März bis Ende Oktober', 'Hunde an der Leine erlaubt, mit der Kärnten Card freier Eintritt'],
     content: `
-Wenn ein Steinadler mit über zwei Metern Spannweite knapp über die Köpfe der Zuschauer gleitet, hält das ganze Publikum den Atem an. Greifvogel- und Adlerflugschauen gehören zu den eindrucksvollsten Tiererlebnissen Kärntens – und sind dabei lehrreich und absolut familientauglich.
+Die bekannteste Greifvogelschau Kärntens findet auf der **Burg Landskron** statt, einer Burgruine auf einem Felskegel nordöstlich von Villach, über dem Westende des [Ossiacher Sees](/blog/ossiacher-see-badeurlaub). Die **Adlerarena** dort ist ein privat geführter Betrieb mit Flugschau und Greifvogelpark.
 
-## Was dich erwartet
+## Die Flugschau
 
-Erfahrene Falkner zeigen Adler, Geier, Falken, Bussarde und Eulen im **freien Flug**. Du erfährst viel über die Tiere, ihre Jagdtechniken und den Artenschutz. Viele Vorführungen sind moderiert und kindgerecht aufbereitet.
+In einer **rund 40-minütigen Vorführung** fliegen Greifvögel und Eulen frei im Aufwind der Burg und kehren danach zum Falkner zurück, der direkt vor dem Publikum steht. Dazu erklärt er, wie die zum Teil bedrohten Tiere leben. Die Vögel der Flugschau stammen laut Adlerarena aus **Nachzucht**. Daneben nimmt sie verletzte oder verwaiste Wildvögel in ihrer Pflegestation auf – 2022 etwa vier Sperberküken, deren Baum bei Forstarbeiten gefällt worden war.
 
-## Wo in Kärnten?
+## Greifvogelpark und Burg
 
-Bekannte Anlaufstellen sind Adlerarena/Greifvogelwarten, die oft an **Burgen oder in Bergregionen** angesiedelt sind – die Kulisse macht das Erlebnis komplett. Vorführungszeiten sind fix (meist 1–2 mal täglich), also vorher die Zeiten checken.
+Zum Eintritt gehört der **Greifvogelpark** mit den Volieren, den man laut Adlerarena direkt vor und nach einer Vorführung besichtigen kann, dazu ein Aussichtsturm mit Rundumblick. Für Flugschau, Park und eine Einkehr in der Burg-Gastronomie rechnet die Adlerarena mit **etwa drei Stunden**. 2023 gewann die Burg Landskron zusammen mit dem benachbarten Affenberg die ORF-Show „9 Plätze – 9 Schätze“.
+
+## Saison und Vorführungen
+
+- **Saison:** täglich geöffnet von etwa Ende März bis Ende Oktober (für 2027 nennt die Website den 20. März bis 31. Oktober)
+- **Vorführungen:** mehrmals am Tag, in der Hauptsaison auch am späten Nachmittag – die genauen Zeiten stehen auf der Website
+- **Plätze:** nicht nummeriert, keine Reservierung – die Kassa öffnet eine halbe Stunde vor jeder Vorführung
+- **Schlechtwetter:** Bei Schlechtwetter gibt es ermäßigte Tickets nur für den Greifvogelpark
+
+## Hunde, Barrierefreiheit, Kärnten Card
+
+- **Hunde** dürfen laut Adlerarena mit – ausschließlich an der Leine.
+- Die Adlerarena hat laut eigener Angabe eine **behindertengerechte Ausstattung**. Für gehbehinderte Gäste der Burg-Gastronomie gibt es nach Vorbestellung einen Shuttle vom Parkplatz zum Eingang.
+- Mit der **Kärnten Card** ist der Eintritt frei (Lichtbildausweis mitnehmen). Bezahlen geht auch mit Karte.
 
 ## Für wen?
 
-Für **alle Altersgruppen** – besonders eindrucksvoll für Kinder, die Tiere lieben. Da man sitzt und zuschaut, ist es auch für weniger Mobile gut geeignet.
+Für **alle Altersgruppen**: Man sitzt und schaut zu, die Vögel kommen nah heran, und der Falkner erklärt, was man sieht. Kinder sollten aber rund 40 Minuten sitzen bleiben können – für ganz Kleine ist ein Rundgang durch den Greifvogelpark oft der bessere Teil.
 
-## Kosten
+## Kombi-Tipps
 
-Eintritt meist **12–18 €** für Erwachsene, Kinder ermäßigt, Familienkarten verfügbar.
+- Am Hang unterhalb liegt der **Affenberg Landskron** mit Japanmakaken im Freigehege, Besuch nur mit Führung (mehr im Artikel [Ossiacher See](/blog/ossiacher-see-badeurlaub))
+- Danach Baden am Ossiacher See
+- Weitere Tiererlebnisse: [Alpaka-Wanderung](/blog/alpaka-wanderung-kaernten), [Lama-Trekking](/blog/lama-trekking-kaernten), [Tierpark Rosegg](/blog/schloss-rosegg-tierpark-ausflug) – oder alle im Überblick: [Tiererlebnisse in Kärnten](/blog/tiererlebnisse-kaernten-familien)
+
+## Greifvogelschauen außerhalb Kärntens
+
+Weitere bekannte Flugschauen auf Burgen gibt es etwa auf der [Burg Hohenwerfen](/blog/burg-hohenwerfen) im Salzburger Land und auf der [Riegersburg](/blog/riegersburg-burg-ausflug) in der Steiermark.
 
 ## Tipps
 
-- **Vorführungszeiten** vorab prüfen – außerhalb der Show sieht man die Tiere nur in Volieren
-- **Hut/Kappe** kann praktisch sein – die Vögel fliegen tief
-- Frühzeitig kommen für gute Sitzplätze
-- Oft mit Burgbesichtigung kombinierbar – ein toller Halbtagesausflug
+- Etwa eine halbe Stunde vor der Vorführung da sein
+- Sonnenschutz und bei Wind eine Jacke mitnehmen – die Arena liegt im Freien
+- Ein Fernglas lohnt sich für den Greifvogelpark und den Blick vom Aussichtsturm
+- Saison und Vorführungszeiten vor der Fahrt auf der Website prüfen
     `,
     affiliateLinks: [
       { label: 'Fernglas für Tierbeobachtung – Amazon', url: 'https://www.amazon.de/s?k=fernglas+10x42' },
       { label: 'Ausflüge & Tickets – GetYourGuide', url: 'https://www.getyourguide.de/-l158762/' },
     ],
+    officialLinks: [
+      { label: 'Adlerarena Burg Landskron – Öffnungszeiten', url: 'https://adlerarena.com/oeffnungszeiten/' },
+      { label: 'Adlerarena – Infos zu Hunden, Parken und Barrierefreiheit', url: 'https://adlerarena.com/informationen/' },
+    ],
   },
   {
     slug: 'tiererlebnisse-kaernten-familien',
-    title: 'Tiererlebnisse in Kärnten – die schönsten Touren mit Tieren für Familien',
-    excerpt: 'Alpaka, Lama, Esel, Pferd, Husky oder Greifvogel? Der große Überblick über alle Tiertouren in Kärnten – mit Empfehlungen nach Alter, Saison und Budget.',
+    planningMistakes: [
+      { fehler: 'Am Wochenende spontan zur Tiertour fahren', besser: 'Alpaka-, Lama- und Eselwanderungen gehen in Kärnten fast nur nach Anmeldung oder zu festen Terminen. Ohne Anmeldung klappen nur Ziele mit Öffnungszeiten wie die Adlerarena, der Eselpark Maltatal oder der Tierpark Rosegg.' },
+      { fehler: 'Die Tour nach dem Lieblingstier statt nach dem Kinderalter aussuchen', besser: 'Das Mindestalter ist je Anbieter verschieden – ein Alpakahof nimmt erst Schulkinder mit, die Saualpen-Eselwanderung dauert rund fünf Stunden. Für Kleinkinder passen Tierparks und die Flugschau besser.' },
+      { fehler: 'Im Winter mit Husky-Touren in ganz Kärnten rechnen', besser: 'Bestätigen konnten wir nur die Schlittenfahrten in der Innerkrems vom 26. Dezember bis 5. Jänner. Im Winter sind die ganzjährig buchbaren Alpakahöfe die sicherere Wahl.' },
+    ],
+    title: 'Tiererlebnisse in Kärnten – welche Tiertour zu welchem Kinderalter passt',
+    excerpt: 'Alpaka, Lama, Esel, Pferd, Husky oder Greifvogel? Der Überblick über die Tiererlebnisse in Kärnten, die wir geprüft haben – mit Mindestalter, Saison und den wichtigsten Regeln der Anbieter.',
     date: '2026-06-07',
     category: 'Ausflug',
     region: 'kaernten',
     bestSeason: 'Ganzjährig',
-    highlights: ['Alle Tiertouren auf einen Blick', 'Empfehlungen nach Kinderalter', 'Sommer- und Winter-Erlebnisse'],
+    highlights: ['Sechs Tiererlebnisse im Überblick, jedes mit eigenem Artikel', 'Welche Tour zu welchem Kinderalter passt', 'Fast überall nur mit Anmeldung'],
     content: `
-Kärnten ist ein Paradies für Tierfreunde – und gerade Familien finden hier Erlebnisse, die Kindern jahrelang in Erinnerung bleiben. Dieser Überblick hilft dir, das passende Tierabenteuer zu finden.
+Mit Tieren unterwegs zu sein, bleibt Kindern oft länger in Erinnerung als jede Sehenswürdigkeit. In Kärnten reicht das Angebot von der kurzen Alpaka-Runde bis zur Almwanderung mit Eseln. Dieser Überblick fasst zusammen, was wir in den Einzelartikeln geprüft haben – mit dem, worauf es mit Kindern ankommt: Alter, Dauer und Anmeldung.
 
-## Welche Tour passt zu welchem Alter?
+## Welches Tiererlebnis passt zu welchem Alter?
 
-- **Ab 3 Jahren**: Eselwanderung (geduldig, langsam, Kinder dürfen mitreiten)
-- **Ab 4 Jahren**: Alpaka-Wanderung (flauschig, ruhig, kurz)
-- **Ab 6 Jahren**: Lama-Trekking, Ponyführen
-- **Ab 8 Jahren**: längere Ausritte, Husky-Schnuppern
-- **Jedes Alter**: Greifvogelschau (man sitzt und schaut zu)
+- **Für jedes Alter:** die [Greifvogel-Flugschau auf Burg Landskron](/blog/greifvogelschau-adler-kaernten) – man sitzt rund 40 Minuten und schaut zu. Ebenso der [Tierpark Rosegg](/blog/schloss-rosegg-tierpark-ausflug) und der Eselpark Maltatal (siehe [Eselwanderung](/blog/eselwanderung-kaernten)), wo man im eigenen Tempo zwischen den Tieren unterwegs ist.
+- **Kleinere Kinder mit Begleitung:** [Alpaka-Wanderungen](/blog/alpaka-wanderung-kaernten) dauern meist 1 bis 2 Stunden. Das Mindestalter ist je Hof verschieden: Beim Bergbauernhof Stauder gehen Kinder unter 7 Jahren nur mit einem Erwachsenen mit, der Alpakahof Carinthia in Griffen nimmt erst Schulkinder mit.
+- **Kinder mit etwas Ausdauer:** [Lama-Trekking](/blog/lama-trekking-kaernten) – im Lamaland bei Hermagor führen Kinder unter 10 Jahren ihr Tier gemeinsam mit einem Erwachsenen, für Kleinkinder empfiehlt der Betrieb eine Rückentrage. Die Gipfeltour auf den Mirnock ist dagegen eine ganztägige Bergwanderung.
+- **Wanderfreudige Schulkinder:** die Saualpen-Eselwanderung im Juli, rund fünf Stunden von Hütte zu Hütte.
+- **Reiten:** Für Kinder ist geführtes Ponyreiten oder eine Stunde am Platz der übliche Einstieg; Ausritte ins Gelände setzen Reiterfahrung voraus (siehe [Reiten in Kärnten](/blog/reiten-pferdetrekking-kaernten)).
+- **Husky-Fahrten:** In der Innerkrems fährt man im Schlittensack mit, selbst lenken geht nur nach einem Musher-Grundkurs. Ob und ab welchem Alter Kinder mitfahren, beim Anbieter erfragen (siehe [Husky-Touren in Kärnten](/blog/husky-schlittenhunde-kaernten)).
 
 ## Sommer oder Winter?
 
-- **Frühling–Herbst**: Alpaka, Lama, Esel, Reiten, Greifvögel
-- **Winter**: Husky-/Schlittenhundetouren – das einzige saisonale Highlight, das nur bei Schnee geht
+- **Frühling bis Herbst:** Die Adlerarena hat etwa von Ende März bis Ende Oktober geöffnet, der Eselpark Maltatal ist im Winter geschlossen, die Saualpen-Eselwanderung gibt es einmal im Jahr im Juli. Ausritte ins Gelände sind vor allem von Frühling bis Herbst ein Thema.
+- **Ganzjährig nach Anmeldung:** Einige Alpakahöfe sind laut eigener Angabe das ganze Jahr buchbar (etwa in Techelsberg und der Bergbauernhof Stauder), der Alpakahof Carinthia geht auch im Winter, solange die Wege eisfrei sind. Das Lamaland wandert zu jeder Jahreszeit – nur nicht bei Gewitter, Sturm oder Hagel.
+- **Nur rund um den Jahreswechsel:** die Husky-Schlittenfahrten in der Innerkrems, laut Anbieter vom 26. Dezember bis 5. Jänner und nur bei Schnee.
 
 ## Was kostet ein Tierausflug?
 
-Die meisten geführten Touren liegen zwischen **20 und 60 €** pro Person. Greifvogelschauen sind mit ~12–18 € am günstigsten, selbst gelenkte Husky-Touren am teuersten.
+Konkrete Preise nennen wir bewusst nicht. Die Anbieter rechnen sehr unterschiedlich ab – pro Person, pro Tier oder pro Gruppe, mit eigenen Tarifen für Begleitpersonen und Kinder. Zwei Hinweise: Mit der **Kärnten Card** ist der Eintritt in die Adlerarena frei, und bei den zwei Alpakahöfen am Millstätter See gibt es mit der Gästekarte der Region Rabatt.
 
 ## Unsere Detail-Artikel
 
-- **Alpaka-Wanderung** – der entspannte Klassiker
-- **Lama-Trekking** – für etwas längere Touren
-- **Eselwanderung** – das geduldigste Tier für kleine Kinder
-- **Reiten & Pferdetrekking** – vom Ponyhof bis zum Almritt
-- **Husky-Touren** – das Winter-Abenteuer
-- **Adlerflugschau** – Greifvögel hautnah
+- [Alpaka-Wanderung in Kärnten](/blog/alpaka-wanderung-kaernten) – fünf Höfe vom Wörthersee bis Griffen
+- [Lama-Trekking in Kärnten](/blog/lama-trekking-kaernten) – Lamaland im Gailtal und Lamatour am Mirnock
+- [Eselwanderung in Kärnten](/blog/eselwanderung-kaernten) – Saualpen-Eselwanderung und Eselpark Maltatal
+- [Reiten in Kärnten](/blog/reiten-pferdetrekking-kaernten) – Reiterhöfe, Ausritte und Wanderreiten
+- [Husky-Touren in Kärnten](/blog/husky-schlittenhunde-kaernten) – Schlittenfahrten in der Innerkrems
+- [Adlerarena Burg Landskron](/blog/greifvogelschau-adler-kaernten) – Greifvogel-Flugschau bei Villach
+- [Tierpark Rosegg](/blog/schloss-rosegg-tierpark-ausflug) – Tierpark rund um eine Burgruine
+
+Weitere Ausflugsziele mit Kindern in ganz Österreich: [Familienausflüge](/familienausfluege).
 
 ## Goldene Regeln für Tiertouren
 
-- **Immer vorab buchen** – die Gruppen sind klein, spontan klappt selten
+- **Vorab anmelden** – die Gruppen sind klein, spontan klappt selten
 - **Festes Schuhwerk** und wetterfeste Kleidung
-- **Ruhe bewahren** – Tiere spüren Hektik sofort
-- **Regeln der Höfe respektieren** (Füttern, Abstand, Hunde)
-- Bei schlechtem Wetter flexibel bleiben – manche Touren werden abgesagt
+- **Ruhig bleiben** – Hektik mögen weder Alpakas noch Esel oder Pferde
+- **Regeln der Anbieter respektieren** – beim Füttern, beim Abstand und bei Hunden: Bei manchen Höfen sind Hunde gar nicht erlaubt, in der Adlerarena nur an der Leine
+- Bei Gewitter oder Sturm werden Touren verschoben oder abgesagt
     `,
     affiliateLinks: [
       { label: 'Familienunterkünfte Kärnten – booking.com', url: 'https://www.booking.com/region/at/carinthia.de.html' },
@@ -586,7 +665,7 @@ Der rund 100 m hohe Holz-Aussichtsturm über dem Südufer hat einen Panoramalift
 Südlich von Velden, zwischen Wörthersee und Faaker See, liegt [Schloss Rosegg mit Tierpark](/blog/schloss-rosegg-tierpark-ausflug): Wildtiere rund um eine Burgruine und ein großes Heckenlabyrinth – gut für einen halben Tag mit Kindern.
 
 ## Tiere erleben in ganz Kärnten
-Nicht direkt am See, aber gut mit einem Wörthersee-Urlaub kombinierbar: [Alpaka-Wanderungen](/blog/alpaka-wanderung-kaernten) – ein Alpakahof liegt in Techelsberg über dem Nordufer – und [Greifvogelschauen](/blog/greifvogelschau-adler-kaernten). Weiter weg, aber für Tierfans einen Ausflug wert: der Eselpark im Maltatal (siehe [Eselwanderung in Kärnten](/blog/eselwanderung-kaernten)).
+Nicht direkt am See, aber gut mit einem Wörthersee-Urlaub kombinierbar: [Alpaka-Wanderungen](/blog/alpaka-wanderung-kaernten) – ein Alpakahof liegt in Techelsberg über dem Nordufer – und die [Greifvogel-Flugschau auf Burg Landskron](/blog/greifvogelschau-adler-kaernten) bei Villach. Weiter weg, aber für Tierfans einen Ausflug wert: der Eselpark im Maltatal (siehe [Eselwanderung in Kärnten](/blog/eselwanderung-kaernten)).
 
 ## Wenn es regnet
 - **Minimundus:** 1.500 m² Indoor-Fläche
@@ -811,7 +890,7 @@ Seit 1969 sind Stiftskirche und Säle Spielort des Musikfestivals **Carinthische
 Über dem Nordufer erhebt sich die **Gerlitzen** (1.909 m) mit weitem Rundblick über große Teile Kärntens. Von **Annenheim** fährt seit 1928 die **Kanzelbahn** – die älteste Bergbahn Kärntens – auf die Kanzelhöhe (1.524 m), wo auch das Sonnenobservatorium der Universität Graz steht. Mit dem Auto geht es ab Bodensdorf über die mautpflichtige Gerlitzen Alpenstraße bis auf rund 1.800 m. Im Winter ist die Gerlitzen ein Skigebiet. Betriebszeiten der Bahn vorab prüfen.
 
 ## Burgruine Landskron
-Am Westende, auf einem Hügel über Villach-Landskron, steht die **Burgruine Landskron**. Dort gibt es die **Adler Arena** mit Flugvorführungen von Greifvögeln und Eulen (mehr dazu im Artikel [Adlerflugschau & Greifvögel in Kärnten](/blog/greifvogelschau-adler-kaernten)) und am Hang darunter den **Affenberg Landskron**, ein Freigehege mit Japanmakaken, das man nur mit Führung besucht. Saison und Vorführungszeiten vorab prüfen.
+Am Westende, auf einem Hügel über Villach-Landskron, steht die **Burgruine Landskron**. Dort gibt es die **Adler Arena** mit Flugvorführungen von Greifvögeln und Eulen (mehr dazu im Artikel [Adlerarena Burg Landskron](/blog/greifvogelschau-adler-kaernten)) und am Hang darunter den **Affenberg Landskron**, ein Freigehege mit Japanmakaken, das man nur mit Führung besucht. Saison und Vorführungszeiten vorab prüfen.
 
 ## Mit Hund am See
 In den Strandbädern sind Hunde meist nicht oder nur an der Leine erlaubt. Laut Kärnten Werbung gibt es am Ossiacher See aber eigene Möglichkeiten: den **Hundebadestrand beim ZIS Lauritsch**, einen eigenen Bereich mit Seezugang für Gäste mit Hund (auf den Liegeflächen an der Leine, ins Wasser nur in der markierten Zone) und einen frei zugänglichen Uferabschnitt am **Seeabfluss beim Slatinweg**, wo auf Wiese und Ufer Leinenpflicht gilt.
