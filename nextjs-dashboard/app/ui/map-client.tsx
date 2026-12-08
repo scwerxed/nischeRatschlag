@@ -35,6 +35,26 @@ const LISTE_START = 12;
 /** Dasselbe für die Unterkünfte im Ausschnitt (kürzer: es sind Sammel-Suchen je Ort, keine Einzelhäuser). */
 const UNTERKUNFT_START = 6;
 
+/** Luftlinie in km (Haversine). Eigene Kopie statt distKm() aus wochenendtrip.ts – die Datei
+ *  importiert posts.ts, und das soll nicht ins Client-Bundle. */
+function kmZwischen(a: { lat: number; lng: number }, b: { lat: number; lng: number }): number {
+  const rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad;
+  const dLng = (b.lng - a.lng) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+
+/** Abstand zum Deep-Link-Startpunkt in den Listen: „am Startpunkt“, „unter 1 km“, „≈ 2,4 km“, „≈ 37 km“. */
+function abstandText(km: number): string {
+  if (km < 0.05) return 'am Startpunkt';
+  if (km < 1) return 'unter 1 km';
+  return `≈ ${km < 10 ? km.toFixed(1).replace('.', ',') : Math.round(km)} km`;
+}
+
+/** Startpunkt eines Deep-Links (?lat=&lng=&name=) – Bezugspunkt für die Abstände in den Listen. */
+type StartPunkt = { lat: number; lng: number; name: string };
+
 /** Steht der Artikel im aktuellen Kategorie-Filter? Kategorien, die der Filter (noch) nicht
  *  kennt, bleiben immer sichtbar – eine neue Post-Kategorie soll nicht still von der Karte fallen. */
 function inFilter(category: string, aktiv: string[]): boolean {
@@ -137,6 +157,8 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
   const articleMarkersRef = useRef<Map<string, any>>(new Map());
   // Dasselbe für die Unterkünfte, je Unterkunft-id.
   const stayMarkersRef = useRef<Map<string, any>>(new Map());
+  // Marker des Deep-Link-Startpunkts (?lat=&lng=), damit er beim Wechsel auf ein Bundesland wieder verschwindet.
+  const startMarkerRef = useRef<any>(null);
 
   const [baseLayer,     setBaseLayer]     = useState<'osm' | 'topo'>('osm');
   const [showTrails,    setShowTrails]    = useState(true);
@@ -155,6 +177,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
   const [viewBox,       setViewBox]       = useState<ViewBox | null>(null);
   const [listAll,       setListAll]       = useState(false);
   const [staysAll,      setStaysAll]      = useState(false);
+  const [startPunkt,    setStartPunkt]    = useState<StartPunkt | null>(null);
 
   // Ausflugsziele (Artikel-Startpunkte) – ein Pin je Ort, mehrere Artikel → Zahl im Pin. Wird bei
   // jedem Wechsel des Kategorie-Filters neu aufgebaut: Ein Sammel-Pin zählt und listet dann nur die
@@ -327,10 +350,12 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
         map.on('moveend', updateViewBox);
 
         // Deep-Link: /karte?lat=..&lng=..&zoom=..&name=.. → Ausschnitt ist oben schon gesetzt,
-        // hier nur noch der Startpunkt-Marker.
+        // hier nur noch der Startpunkt-Marker. Der Punkt ist außerdem Bezug für die Abstände in
+        // den Listen unter der Karte (Name dort per JSX, also ohne escapeHtml).
         if (hasDeepLink) {
+          const nameRoh = (sp.get('name') ?? '').slice(0, 80);
           // Der Name stammt aus der URL, landet also in fremd steuerbarem HTML.
-          const nm = escapeHtml((sp.get('name') ?? 'Startpunkt').slice(0, 80));
+          const nm = escapeHtml(nameRoh || 'Startpunkt');
           const startIcon = L.divIcon({
             className: '',
             html: `<div style="width:22px;height:22px;background:#15803d;border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 1px 5px rgba(0,0,0,.45)"></div>`,
@@ -338,10 +363,11 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
             iconAnchor: [11, 22],
             popupAnchor: [0, -20],
           });
-          L.marker([dlLat, dlLng], { icon: startIcon, zIndexOffset: 1000 })
+          startMarkerRef.current = L.marker([dlLat, dlLng], { icon: startIcon, zIndexOffset: 1000 })
             .addTo(map)
             .bindPopup(`<strong style="font-size:13px">${nm}</strong><br/><span style="color:#6b7280;font-size:12px">Startpunkt</span>`)
             .openPopup();
+          setStartPunkt({ lat: dlLat, lng: dlLng, name: nameRoh });
         }
 
         // Ausschnitt exakt einpassen – aber nur, wenn der Container eine Größe hat. Wird die Seite
@@ -468,7 +494,17 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
     setCategories(activeCats.includes(name) ? activeCats.filter((c) => c !== name) : [...activeCats, name]);
   }
 
+  /** Beim Wechsel auf ein Bundesland oder ganz Österreich fällt der Deep-Link-Punkt aus der URL
+   *  (DEEP_LINK_AUS) – dann auch Marker und Abstände weg, sonst zeigte die Karte etwas, das ein
+   *  geteilter Link nicht mehr hätte. Die Listen sortieren danach wieder nach der Kartenmitte. */
+  function clearStartPunkt() {
+    startMarkerRef.current?.remove();
+    startMarkerRef.current = null;
+    setStartPunkt(null);
+  }
+
   function showAustria() {
+    clearStartPunkt();
     setRegion('');
     mapRef.current?.fitBounds(AUSTRIA_BOUNDS);
     updateUrl({ region: null, ...DEEP_LINK_AUS });
@@ -477,6 +513,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
   function showRegion(slug: string) {
     const r = karteRegion(slug);
     if (!r) return showAustria();
+    clearStartPunkt();
     setRegion(r.slug);
     mapRef.current?.fitBounds(r.bounds);
     updateUrl({ region: r.slug, ...DEEP_LINK_AUS });
@@ -505,34 +542,38 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
   }
   const allCatsActive = activeCats.length >= KARTE_KATEGORIEN.length;
 
-  // Ausflugsziele im aktuellen Ausschnitt (aktive Kategorien), das der Kartenmitte nächste zuerst.
-  // Abstand nur zum Sortieren: Längengrade mit cos(Breite) gestaucht, sonst wiegt Ost-West zu schwer.
-  type InView = MapSpot['articles'][number] & { lat: number; lng: number; key: string; d: number };
+  // Bezugspunkt der beiden Listen: beim Deep-Link (?lat=&lng=, z. B. „Startpunkt auf Karte öffnen“
+  // im Artikel) der Startpunkt – dann steht der Abstand in km Luftlinie an jedem Eintrag –, sonst
+  // die Kartenmitte (dann nur zum Sortieren, ein Abstand zur zufälligen Mitte sagt nichts).
+  const bezug = startPunkt ?? viewBox;
+
+  // Ausflugsziele im aktuellen Ausschnitt (aktive Kategorien), das dem Bezugspunkt nächste zuerst.
+  type InView = MapSpot['articles'][number] & { lat: number; lng: number; key: string; km: number };
   const inView: InView[] = [];
-  if (viewBox && showArticles) {
-    const cosLat = Math.cos((viewBox.lat * Math.PI) / 180);
+  if (viewBox && bezug && showArticles) {
     for (const s of spots) {
       if (s.lat < viewBox.s || s.lat > viewBox.n || s.lng < viewBox.w || s.lng > viewBox.e) continue;
-      const d = (s.lat - viewBox.lat) ** 2 + ((s.lng - viewBox.lng) * cosLat) ** 2;
+      const km = kmZwischen(bezug, s);
       for (const a of s.articles) {
-        if (inFilter(a.category, activeCats)) inView.push({ ...a, lat: s.lat, lng: s.lng, key: spotKey(s), d });
+        if (inFilter(a.category, activeCats)) inView.push({ ...a, lat: s.lat, lng: s.lng, key: spotKey(s), km });
       }
     }
-    inView.sort((x, y) => x.d - y.d || x.title.localeCompare(y.title, 'de'));
+    inView.sort((x, y) => x.km - y.km || x.title.localeCompare(y.title, 'de'));
   }
   const listed = listAll ? inView : inView.slice(0, LISTE_START);
 
   // Unterkünfte im aktuellen Ausschnitt, genauso sortiert (nur wenn die Ebene an ist).
-  type StayInView = (typeof unterkuenfte)[number] & { d: number };
+  type StayInView = (typeof unterkuenfte)[number] & { km: number };
   const staysInView: StayInView[] = [];
-  if (viewBox && showStays) {
-    const cosLat = Math.cos((viewBox.lat * Math.PI) / 180);
+  if (viewBox && bezug && showStays) {
     for (const u of unterkuenfte) {
       if (u.lat < viewBox.s || u.lat > viewBox.n || u.lng < viewBox.w || u.lng > viewBox.e) continue;
-      staysInView.push({ ...u, d: (u.lat - viewBox.lat) ** 2 + ((u.lng - viewBox.lng) * cosLat) ** 2 });
+      staysInView.push({ ...u, km: kmZwischen(bezug, u) });
     }
-    staysInView.sort((x, y) => x.d - y.d || x.name.localeCompare(y.name, 'de'));
+    staysInView.sort((x, y) => x.km - y.km || x.name.localeCompare(y.name, 'de'));
   }
+  // Satzteil für die Zählzeilen: wonach die Listen sortiert sind.
+  const bezugText = startPunkt ? 'dem Startpunkt' : 'der Kartenmitte';
   const staysListed = staysAll ? staysInView : staysInView.slice(0, UNTERKUNFT_START);
 
   return (
@@ -802,8 +843,14 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
         <p className="text-caption text-ink-soft mt-1" aria-live="polite">
           {inView.length === 0
             ? `Im Ausschnitt liegt gerade kein Ausflugsziel${allCatsActive ? '' : ' der gewählten Kategorien'} – herauszoomen oder oben rechts ein Bundesland wählen.`
-            : `${inView.length === 1 ? '1 Ziel' : `${inView.length} Ziele`} im Ausschnitt${allCatsActive ? '' : ' (gefiltert)'}${inView.length > 1 ? ', das der Kartenmitte nächste zuerst' : ''}. Karte verschieben oder zoomen ändert die Liste.`}
+            : `${inView.length === 1 ? '1 Ziel' : `${inView.length} Ziele`} im Ausschnitt${allCatsActive ? '' : ' (gefiltert)'}${inView.length > 1 ? `, das ${bezugText} nächste zuerst` : ''}. Karte verschieben oder zoomen ändert die Liste.`}
         </p>
+        {startPunkt && (
+          <p className="text-fine text-ink-soft mt-1">
+            Abstände in Luftlinie zum Startpunkt{startPunkt.name ? <> „{startPunkt.name}“</> : null} – im Gebirge ist der Weg oft deutlich länger.
+            Wählst du oben rechts ein Bundesland oder ganz Österreich, gilt wieder die Kartenmitte.
+          </p>
+        )}
         {listed.length > 0 && (
           <ul className="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
             {listed.map((a) => (
@@ -816,7 +863,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
                   {a.title}
                 </Link>
                 <span className="mt-auto pt-2 flex items-center justify-between gap-3 text-fine text-ink-soft">
-                  <span>{a.region}</span>
+                  <span>{a.region}{startPunkt ? ` · ${abstandText(a.km)}` : null}</span>
                   <button
                     type="button"
                     onClick={() => showOnMap(a.lat, a.lng, articleMarkersRef.current.get(a.key))}
@@ -854,7 +901,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
         <p className="text-caption text-ink-soft mt-1" aria-live="polite">
           {staysInView.length === 0
             ? 'Im Ausschnitt liegt gerade keiner unserer Unterkunft-Orte – herauszoomen oder oben rechts ein Bundesland wählen.'
-            : `${staysInView.length === 1 ? '1 Ort' : `${staysInView.length} Orte`} zum Übernachten im Ausschnitt${staysInView.length > 1 ? ', der Kartenmitte nächster zuerst' : ''}. Der Link öffnet die Unterkunftssuche für diesen Ort – Preise und freie Zimmer dort prüfen.`}
+            : `${staysInView.length === 1 ? '1 Ort' : `${staysInView.length} Orte`} zum Übernachten im Ausschnitt${staysInView.length > 1 ? `, ${bezugText} nächster zuerst` : ''}${startPunkt ? ' (Abstand in Luftlinie)' : ''}. Der Link öffnet die Unterkunftssuche für diesen Ort – Preise und freie Zimmer dort prüfen.`}
         </p>
         {staysListed.length > 0 && (
           <ul className="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
@@ -865,7 +912,7 @@ export default function MapClient({ spots }: { spots: MapSpot[] }) {
                   {u.typ} · {u.see}
                 </span>
                 <span className="mt-1.5 text-caption font-semibold text-ink leading-snug">{u.name}</span>
-                <span className="text-fine text-ink-soft">{u.ort}</span>
+                <span className="text-fine text-ink-soft">{u.ort}{startPunkt ? ` · ${abstandText(u.km)}${u.km < 0.05 ? '' : ' vom Startpunkt'}` : null}</span>
                 <span className="mt-auto pt-2 flex items-center justify-between gap-3 text-fine">
                   <a
                     href={cloak(u.bookingUrl)}
