@@ -1094,46 +1094,60 @@ Juni bis September. Im Juni ist es am See noch ruhiger und das Wasser oft schon 
   },
   {
     slug: 'gratis-badestellen-kaernten-insider',
-    title: 'Gratis Baden in Kärnten – 8 geheime Badestellen abseits der Touristenströme',
-    excerpt: 'Während die großen Strandbäder im Sommer Eintritt kosten und überlaufen sind, gibt es in Kärnten Alternativen: freie Uferstellen an kleinen Seen und die Gratis-Badeplätze der Stadt Villach – ruhiger und kaum bekannt bei Touristen.',
+    title: 'Gratis Baden in Kärnten – 6 freie Badestellen abseits der Strandbäder',
+    excerpt: 'Die großen Strandbäder kosten im Sommer Eintritt und sind oft voll. Es gibt Alternativen ohne Eintritt: einen Waldsee über dem Wörthersee, frei zugängliche Ufer am Keutschacher See und die vier Gratis-„Beaches“ der Stadt Villach.',
     date: '2026-05-26',
     category: 'Baden',
     region: 'kaernten',
     bestSeason: 'Juli–August',
-    highlights: ['8 Badestellen abseits der großen Strandbäder', 'Naturbelassen, ruhig und ohne Gedränge', 'Vom Waldsee über dem Wörthersee bis zu den Gratis-„Beaches“ der Stadt Villach'],
+    highlights: ['6 Badestellen ohne Eintritt, alle mit Quelle geprüft', 'Vier Gratis-„Beaches“ der Stadt Villach, einer davon am Ossiacher See', 'Dazu: ruhige Seen, an denen das Strandbad Eintritt kostet'],
+    planningMistakes: [
+      { fehler: 'Gratis-Badeplatz heißt auch gratis parken', besser: 'Der Eintritt ist frei, das Parken oft nicht: Am Silbersee und beim bikebeach St. Andrä sind die Parkplätze laut Stadt Villach kostenpflichtig. Mit dem Rad anreisen ist dort die entspanntere Lösung.' },
+      { fehler: 'An einem schönen Sommer-Sonntag am Nachmittag kommen', besser: 'Gerade die freien Plätze sind bei Einheimischen beliebt. Früh am Vormittag oder am späten Nachmittag ist es deutlich ruhiger.' },
+      { fehler: 'Am Forstsee mit vollem Wasserstand rechnen', besser: 'Der Forstsee ist ein Kraftwerksspeicher – der Wasserstand schwankt, und der See wurde auch schon abgelassen. Bei einer längeren Anfahrt vorher bei der Gemeinde Techelsberg nachfragen.' },
+    ],
+    officialLinks: [
+      { label: 'Stadt Villach – Bäder & Badeseen', url: 'https://villach.at/stadt-erleben/freizeit/baeder-badeseen' },
+      { label: 'Gratis-Seezugänge der Region Villach', url: 'https://www.visitvillach.at/en/free-of-charge-lake-access-points.html' },
+      { label: 'Kärnten Werbung – Strandbäder in Kärnten', url: 'https://www.kaernten.at/seen/strandbaeder-in-kaernten/' },
+    ],
     content: `
-Kärntens bekannteste Strandbäder kosten Eintritt und sind im Hochsommer überlaufen. Aber das Bundesland hat über 1.270 Seen – und viele davon haben freie, wenig bekannte Zugänge, an denen es deutlich ruhiger zugeht.
+Kärntens bekannte Strandbäder kosten Eintritt und sind im Hochsommer oft voll. Es gibt aber Plätze, an denen man ohne Eintritt ins Wasser kommt – die meisten davon kennt eher die Bevölkerung vor Ort als die Urlaubsgäste.
 
-Wichtig vorab: Ob Eintritt oder Parkgebühr anfällt, kann sich ändern und ist nicht an jedem Ufer gleich – an manchen Seen gibt es neben freien Uferstellen auch ein kostenpflichtiges Strandbad. Vor Ort auf die Beschilderung achten.
+Wichtig vorab: Ob Eintritt oder Parkgebühr anfällt, kann sich ändern. Wir nehmen hier nur Stellen auf, die laut Gemeinde, Stadt oder Tourismusverband frei zugänglich sind – trotzdem vor Ort auf die Beschilderung achten.
 
-## 8 Badestellen abseits der Strandbäder
+## 6 Badestellen ohne Eintritt
 
 ### 1. Forstsee bei Techelsberg
-Kleiner Waldsee auf dem Hügel über dem Nordufer des Wörthersees (Gemeinde Techelsberg, zwischen Pörtschach und Velden). Er ist ein Speichersee für ein Kraftwerk der Kelag, frei zugänglich und mit einem großen Parkplatz für Wanderer – ein Strandbad gibt es nicht. Weil der See ein Kraftwerksspeicher ist, kann der Wasserstand schwanken; der See wurde in der Vergangenheit auch schon abgelassen.
+Kleiner Waldsee auf dem Hügel über dem Nordufer des Wörthersees (Gemeinde Techelsberg, zwischen Pörtschach und Velden). Der See ist künstlich aufgestaut: Seit 1925 fließt sein Wasser durch eine Druckleitung hinunter zum Forstsee-Kraftwerk am Nordufer des Wörthersees. Ein Strandbad gibt es nicht – der See ist naturbelassen und darf frei zum Baden genutzt werden. Weil er ein Kraftwerksspeicher ist, schwankt der Wasserstand; der See wurde auch schon abgelassen.
 
-### 2. Brennsee bei Feld am See
-Kleiner Badesee im Gegendtal nördlich von Villach, nahe dem Afritzer See – auch als Feldsee bekannt und offizielle EU-Badestelle. Wie warm er gerade ist, zeigt unsere Seite [Wassertemperatur der Seen in Österreich](/wassertemperatur).
+### 2. Keutschacher See – frei zugängliche Ufer
+Der Keutschacher See im Seental südlich des Wörthersees ist einer der wärmeren Badeseen Kärntens. Laut Tourismusverband liegen die Badebereiche vor allem am Nordufer, das Westufer ist Flachmoor. Neben Strandbädern und Campingplätzen mit Eintritt gibt es frei zugängliche Stellen; Hunde sind dort laut Tourismusverband erlaubt. Mehr zum Tal mit seinen vier Seen im Artikel zum [Keutschacher Seental](/blog/keutschacher-seental-radtour).
 
-### 3. Keutschacher See – Nordufer
-Am bekannten Keutschacher See gibt es am Nordufer einen ruhigeren Uferabschnitt – Liegewiese, Schilf, gut für Frühschwimmer ohne Gedränge. Mehr zum Tal mit seinen vier Seen im Artikel zum [Keutschacher Seental](/blog/keutschacher-seental-radtour).
+### 3. actionbeach Silbersee in Villach
+Kleiner See am Stadtrand von Villach. Die Stadt betreibt hier den „actionbeach“ ohne Eintritt, mit Tennis, Tischtennis, Boccia, Beachvolleyball und Fitnessbereich. Die Parkplätze rundherum sind laut Stadt kostenpflichtig. Am Westufer gibt es einen eingezäunten Hundebereich – mehr dazu unter [Baden mit Hund in Kärnten](/baden-mit-hund).
 
-### 4. Rauschelesee im Keutschacher Seental
-Der östlichste der vier Seen im Keutschacher Tal, auf gut 500 m Seehöhe – ruhiger als der Keutschacher See nebenan, als Bade- und Angelgewässer genutzt und offizielle EU-Badestelle.
+### 4. naturebeach Vassacher See in Villach
+Ebenfalls ein Badeplatz der Stadt Villach: der „naturebeach“ am Vassacher See, laut Stadt ohne Eintritt und mit einer Rutsche für Kinder.
 
-### 5. Silbersee in Villach
-Kleiner See am Stadtrand von Villach, an dessen Ufer der Drauradweg vorbeiführt. Die Stadt Villach betreibt hier den „actionbeach Silbersee“ – laut Stadt mit kostenlosem Zugang.
+### 5. relaxbeach Magdalenensee in Villach-St. Magdalen
+Das ehemalige Zellstoffbad ist heute der „relaxbeach“ der Stadt Villach – laut Tourismusverband das ganze Jahr ohne Eintritt zugänglich. Weil er stadtnah liegt, gibt es nur wenige Parkplätze; am einfachsten kommt man mit dem Rad.
 
-### 6. Vassacher See in Villach
-Ebenfalls ein Badeplatz der Stadt Villach: der „naturebeach Vassacher See“, laut Stadt bei freiem Eintritt und mit einer Rutsche für Kinder.
+### 6. bikebeach St. Andrä am Ossiacher See
+Der vierte Gratis-Badeplatz der Stadt Villach liegt am Südufer des Ossiacher Sees in St. Andrä (Landskron): große Liegewiese mit schattigen Bäumen, zwei Stege und ein Strandbuffet, der Eintritt ist frei. Der Platz liegt am Seeradweg – wer mit dem Auto kommt, parkt laut Tourismusverband südlich der Straße gegen Gebühr. Mehr zum See im Artikel [Ossiacher See](/blog/ossiacher-see-badeurlaub).
 
-### 7. Magdalenensee in Villach-St. Magdalen
-Das ehemalige Zellstoffbad ist heute der „relaxbeach“ der Stadt Villach – laut Stadt ganzjährig frei zugänglich.
+## Ruhig, aber mit Eintritt
 
-### 8. Längsee bei St. Georgen
-Kleiner See in der Hügellandschaft nahe St. Veit an der Glan, überragt vom ehemaligen Kloster St. Georgen am Längsee. Offizielle EU-Badestelle.
+Nicht gratis, aber deutlich ruhiger als die großen Strandbäder am Wörthersee:
+
+- **Rauschelesee** im Keutschacher Seental – das Strandbad ist ein Familienbad, in der Badesaison braucht man ein Ticket. Gleich daneben liegt ein Naturerlebnis-Spielplatz.
+- **Längsee** bei St. Georgen am Längsee, nahe St. Veit an der Glan – Strandbad mit Eintritt, mit der Kärnten Card einmal am Tag frei.
+- **Brennsee (Feldsee)** bei Feld am See im Gegendtal – offizielle EU-Badestelle; ob am gewählten Platz Eintritt anfällt, vorab prüfen.
+
+Wie warm die Seen gerade sind, zeigt unsere Seite [Wassertemperatur der Seen in Österreich](/wassertemperatur).
 
 ## Verhaltenstipps
-Müll immer mitnehmen – nur so bleiben diese Stellen erhalten. Früh morgens kommen, da Einheimische früh starten. Manche Stellen sind nicht offiziell ausgewiesen – Baden auf eigene Verantwortung. Die Badewasser-Qualität der offiziellen EU-Badestellen veröffentlicht die AGES; einen Überblick über konkrete Badeplätze mit Ausstattung gibt unser [Badeplatz-Check](/badeplaetze).
+Müll immer mitnehmen – nur so bleiben diese Stellen frei. Früh kommen, an heißen Wochenenden sind auch die Gratis-Plätze voll. An Stellen ohne Badeaufsicht badet man auf eigene Verantwortung. Die Badewasser-Qualität der offiziellen EU-Badestellen veröffentlicht die AGES; einen Überblick über konkrete Badeplätze mit Ausstattung gibt unser [Badeplatz-Check](/badeplaetze).
     `,
     affiliateLinks: [
       { label: 'Wasserdichte Tasche für Ausflüge – Amazon', url: 'https://www.amazon.de/s?k=wasserdichte+tasche+strand' },
@@ -1930,28 +1944,36 @@ Rosegg liegt am Drauradweg zwischen Villach und Feistritz im Rosental. Wer die E
     region: 'kaernten',
     bestSeason: 'Mai–Oktober',
     highlights: ['Vier Seen in einem Tal, seit 1970 Landschaftsschutzgebiet', 'Pfahlbau-Insel im Keutschacher See – UNESCO-Welterbe seit 2011', 'Radwege und ruhige Nebenstraßen direkt hinter dem Wörthersee'],
+    planningMistakes: [
+      { fehler: 'Vom Wörthersee aus eine flache Seenrunde erwarten', besser: 'Der Talboden ist flach, aber ins Tal geht es von jeder Seite erst bergauf – von Viktring, Reifnitz oder Maria Wörth. Mit Kindern oder ungeübt lieber ein E-Bike leihen oder im Tal starten.' },
+      { fehler: 'Fest mit einem Gratis-Bad am Rauschelesee planen', besser: 'Das Strandbad am Rauschelesee ist ein Familienbad mit Ticket in der Badesaison. Frei zugängliche Ufer gibt es am Keutschacher See (siehe unseren Artikel „Gratis Baden in Kärnten“).' },
+    ],
+    officialLinks: [
+      { label: 'BMLUK – Ramsar-Gebiet Moor- und Seenlandschaft Keutschach-Schiefling', url: 'https://www.bmluk.gv.at/themen/wasser/wasser-eu-international/europaeische-und-internationale-wasserwirtschaft/feuchtgebiete/ramsar/keutschach.html' },
+      { label: 'Kärnten Werbung – Keutschacher Seental', url: 'https://www.kaernten.at/seen/keutschacher-seen-tal/' },
+    ],
     content: `
-Wer am Wörthersee urlaubt, übersieht meist das Seental direkt dahinter. Zwischen dem Pyramidenkogel im Norden und dem bewaldeten Sattnitzzug im Süden reihen sich im Keutschacher Tal vier Seen aneinander – von West nach Ost der **Hafnersee**, der **Keutschacher See**, der winzige **Baßgeigensee** und der **Rauschelesee**. Alle sind deutlich ruhiger als die großen Kärntner Seen, und große Teile des Tals stehen seit 1970 als Landschaftsschutzgebiet (rund 2.500 Hektar) unter Schutz.
+Wer am Wörthersee urlaubt, übersieht meist das Seental direkt dahinter. Zwischen dem Pyramidenkogel im Norden und dem bewaldeten Sattnitzzug im Süden reihen sich im Keutschacher Tal vier Seen aneinander – von West nach Ost der **Hafnersee**, der **Keutschacher See**, der winzige **Baßgeigensee** und der **Rauschelesee**. Alle sind deutlich ruhiger als die großen Kärntner Seen. Das Tal steht seit 1970 als Landschaftsschutzgebiet (rund 2.530 Hektar) unter Schutz, und die Moor- und Seenlandschaft Keutschach-Schiefling ist zudem ein Ramsar-Gebiet – ein international geschütztes Feuchtgebiet.
 
 ## Mit dem Rad durchs Seental
 
 Eine einzige, offiziell beschilderte „Seental-Runde“ mit fester Länge gibt es nicht – die Seen lassen sich aber gut auf Radwegen und ruhigen Nebenstraßen verbinden. Von Klagenfurt-Viktring geht es zunächst bergauf am Treimischer Teich vorbei zum Rauschelesee, dann durchs Tal nach Keutschach und weiter am Hafnersee vorbei Richtung Schiefling. Der Talboden selbst ist flach, die Steigungen liegen an den Zufahrten – vom Wörthersee aus geht es in jedem Fall erst einmal bergauf. Räder gibt es in Klagenfurt und in den Orten am Wörthersee zu leihen.
 
 ### Keutschacher See
-Der größte der vier Seen und einer der wärmsten Badeseen Kärntens – die aktuelle Wassertemperatur zeigt die Live-Karte in diesem Artikel. Am Ostufer bei Keutschach liegt ein Strandbad. Unter der Wasseroberfläche liegt Geschichte: Eine Insel im See ist die Fundstelle einer jungsteinzeitlichen **Pfahlbausiedlung** und gehört seit 2011 zum UNESCO-Welterbe „Prähistorische Pfahlbauten um die Alpen“ – gemeinsam mit Fundstellen am Attersee und Mondsee. Ein Rundweg um den See ist rund 7 km lang, zu Fuß gut zwei Stunden.
+Der größte der vier Seen, gut 1,3 km² groß und bis knapp 16 m tief, und einer der wärmeren Badeseen Kärntens – die aktuelle Wassertemperatur zeigt die Live-Karte in diesem Artikel. Die Badebereiche liegen vor allem am Nordufer – Strandbäder und Campingplätze, dazu frei zugängliche Stellen –, das Westufer ist Flachmoor. Unter der Wasseroberfläche liegt Geschichte: Eine Insel im See ist die Fundstelle einer jungsteinzeitlichen **Pfahlbausiedlung** und gehört seit 2011 zum UNESCO-Welterbe „Prähistorische Pfahlbauten um die Alpen“ – gemeinsam mit Fundstellen am Attersee und Mondsee.
 
 ### Hafnersee
-Der westlichste See, rund 15 Hektar groß, sein Abfluss mündet nach wenigen hundert Metern in den Keutschacher See. Nördlich davon führt der Weg durch eine Moorlandschaft mit Infotafeln; zum Baden gibt es eine ausgewiesene Badestelle.
+Der westlichste See, knapp 16 Hektar groß, sein Abfluss mündet nach wenigen hundert Metern in den Keutschacher See. Rund um den See liegen Moorwiesen; am Hafnersee gibt es Campingplätze mit Badebereich.
 
 ### Baßgeigensee
-Mit knapp 2 Hektar der Zwerg im Tal – von oben sieht er aus wie eine Bassgeige, daher der Name. Gespeist wird er von einer kräftigen Quelle am Fuß der Sattnitz, der Müllnerquelle, weshalb er auch Müllnersee heißt.
+Der Zwerg im Tal – seine Form erinnert an eine Bassgeige, daher der Name. Gespeist wird er von einer kräftigen Quelle am Nordfuß der Sattnitz, der Müllnerquelle.
 
 ### Rauschelesee
-Der östlichste See, auf gut 500 m Seehöhe, rund 19 Hektar groß und bis zu 12 m tief. Er wird zum Baden und Angeln genutzt und ist ruhiger als sein großer Nachbar. Sein Abfluss, der Viktringer Bach, fließt Richtung Klagenfurt.
+Der östlichste See, auf gut 500 m Seehöhe, und ruhiger als sein großer Nachbar. Er wird zum Baden und Angeln genutzt; das Strandbad ist ein Familienbad, für das man in der Badesaison ein Ticket braucht. Daneben liegt ein Naturerlebnis-Spielplatz.
 
 ## Kombinationsmöglichkeiten
 
-Wer eine Tagestour sucht, verbindet Seental und Wörthersee zu einer großen Runde – etwa von Pörtschach auf dem Radweg nach Klagenfurt, über Viktring ins Seental und über Schiefling zurück an den See: knapp 50 km auf Radwegen und ruhigen Nebenstraßen. Kürzer ist der Abstecher von [Maria Wörth](/blog/maria-woerth-woerthersee) hinauf ins Tal; mit dem Auto lohnt dazu der Aussichtsturm am [Pyramidenkogel](/blog/pyramidenkogel-woerthersee) direkt über dem Tal.
+Wer eine Tagestour sucht, verbindet Seental und Wörthersee zu einer großen Runde – etwa von Pörtschach auf dem Radweg nach Klagenfurt, über Viktring ins Seental und über Schiefling zurück an den See, auf Radwegen und ruhigen Nebenstraßen. Das ist eine lange Tagestour; die Länge hängt von der gewählten Route ab. Kürzer ist der Abstecher von [Maria Wörth](/blog/maria-woerth-woerthersee) hinauf ins Tal; mit dem Auto lohnt dazu der Aussichtsturm am [Pyramidenkogel](/blog/pyramidenkogel-woerthersee) direkt über dem Tal.
 
 ## Naturbeobachtung
 
