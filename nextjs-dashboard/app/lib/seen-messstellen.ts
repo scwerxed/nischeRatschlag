@@ -123,9 +123,12 @@ export type SeeMesswert = { wasser: number; stand: string; vorher?: { wasser: nu
 // ── Seen ohne Live-Messstelle, aber mit offiziellen Proben (AGES) ───────────
 // Bekannte Badeseen ohne offenes Live-Messnetz (v. a. Tirol, Steiermark, Burgenland, Wien, Vorarlberg) bekommen
 // ebenfalls einen Steckbrief – Wassertemperatur und Qualität dann nur aus den AGES-Proben der EU-Badestellen.
-// Aufgenommen sind Seen mit eigenem Artikel oder mehreren EU-Badestellen. `match` wie oben: Regex (klein, Umlaute
+// Aufgenommen sind Seen mit eigenem Artikel oder mehreren EU-Badestellen, seit 2026-12-17 auch bekannte Badeseen mit
+// einer einzigen EU-Badestelle (Hechtsee, Piburger See, Erlaufsee …). `match` wie oben: Regex (klein, Umlaute
 // ausgeschrieben) auf die AGES-Badestellennamen und auf Slug/Titel/Excerpt der Artikel; jede AGES-Badestelle darf
 // nur zu einem See passen (z. B. „stausee… ottenstein“ statt „ottenstein“, sonst träfe es das Waldbad Rappottenstein).
+// Mehrdeutige Seenamen bekommen den Ort in Klammern („Hintersee (Salzburg)“ ≠ Hintersee bei Ramsau in Bayern,
+// „Schwarzsee (Kitzbühel)“); der Wildsee heißt bei der AGES „Seefelder See“, daher `seefelder ?see|wildsee`.
 // `punkt` = eine Badestelle am See laut AGES (für Abstände zwischen den Seen, auch wenn der Feed ausfällt).
 // `dativ` nur bei weiblichen Gewässern („an der Alten Donau“), `schemaTyp` nur, wo es kein natürlicher See ist.
 
@@ -147,20 +150,36 @@ const PROBEN_SEEN_DATEN: Omit<ProbenSee, 'slug'>[] = [
   { see: 'Alte Donau',         regionen: ['wien'],              match: 'alte donau',            punkt: [48.2434, 16.417999], dativ: 'Alten Donau' },
   { see: 'Altausseer See',     regionen: ['steiermark'],        match: 'altausseer ?see',       punkt: [47.634799, 13.7782] },
   { see: 'Bodensee',           regionen: ['vorarlberg'],        match: 'bodensee',              punkt: [47.506599, 9.73427] },
+  { see: 'Erlaufsee',          regionen: ['steiermark'],        match: 'erlaufsee',             punkt: [47.790199, 15.279] },
   { see: 'Gleinkersee',        regionen: ['oberoesterreich'],   match: 'gleinker ?see',         punkt: [47.689498, 14.295399] },
+  { see: 'Goldegger See',      regionen: ['salzburg'],          match: 'goldegger ?see',        punkt: [47.317501, 13.103599] },
   { see: 'Grundlsee',          regionen: ['steiermark'],        match: 'grundlsee',             punkt: [47.6217, 13.838399] },
+  { see: 'Haldensee',          regionen: ['tirol'],             match: 'haldensee',             punkt: [47.4906, 10.5697] },
+  { see: 'Hechtsee',           regionen: ['tirol'],             match: 'hechtsee',              punkt: [47.6081, 12.1686] },
   { see: 'Heiterwanger See',   regionen: ['tirol'],             match: 'heiterwang',            punkt: [47.456001, 10.7606] },
+  { see: 'Hintersee (Salzburg)', regionen: ['salzburg'],        match: 'hintersee',             punkt: [47.749198, 13.2517] },
   { see: 'Hintersteiner See',  regionen: ['tirol'],             match: 'hintersteiner ?see',    punkt: [47.541999, 12.222299] },
+  { see: 'Lanser See',         regionen: ['tirol'],             match: 'lanser ?see',           punkt: [47.240501, 11.417099] },
+  { see: 'Leopoldsteiner See', regionen: ['steiermark'],        match: 'leopoldsteiner ?see',   punkt: [47.574798, 14.852899] },
   { see: 'Lunzer See',         regionen: ['niederoesterreich'], match: 'lunzer ?see',           punkt: [47.853401, 15.0444] },
+  { see: 'Natterer See',       regionen: ['tirol'],             match: 'natterer ?see',         punkt: [47.2373, 11.341799] },
   { see: 'Neue Donau',         regionen: ['wien'],              match: 'neue donau',            punkt: [48.2262, 16.416599], dativ: 'Neuen Donau', schemaTyp: 'Canal' },
   { see: 'Neusiedler See',     regionen: ['burgenland'],        match: 'neusiedler ?see',       punkt: [47.859699, 16.824499] },
   { see: 'Offensee',           regionen: ['oberoesterreich'],   match: 'offensee',              punkt: [47.750801, 13.8385] },
+  { see: 'Piburger See',       regionen: ['tirol'],             match: 'piburger ?see',         punkt: [47.194499, 10.8928] },
+  { see: 'Pichlinger See',     regionen: ['oberoesterreich'],   match: 'pichlinger ?see',       punkt: [48.239398, 14.3837] },
   { see: 'Plansee',            regionen: ['tirol'],             match: 'plansee',               punkt: [47.4855, 10.841899] },
+  { see: 'Prebersee',          regionen: ['salzburg'],          match: 'prebersee',             punkt: [47.184898, 13.855799] },
   { see: 'Reintaler See',      regionen: ['tirol'],             match: 'reintaler ?see',        punkt: [47.4622, 11.8956] },
+  { see: 'Ritzensee',          regionen: ['salzburg'],          match: 'ritzensee',             punkt: [47.418701, 12.846899] },
+  { see: 'Schwarzsee (Kitzbühel)', regionen: ['tirol'],         match: 'schwarzsee',            punkt: [47.456901, 12.367899] },
+  { see: 'Seewaldsee',         regionen: ['salzburg'],          match: 'seewaldsee',            punkt: [47.627601, 13.2749] },
   { see: 'Stausee Ottenstein', regionen: ['niederoesterreich'], match: 'stausee[ ,-]*ottenstein', punkt: [48.590301, 15.322299], schemaTyp: 'Reservoir' },
   { see: 'Stubenbergsee',      regionen: ['steiermark'],        match: 'stubenberg',            punkt: [47.229801, 15.8027] },
   { see: 'Thiersee',           regionen: ['tirol'],             match: 'thiersee',              punkt: [47.5923, 12.1201] },
+  { see: 'Tristacher See',     regionen: ['tirol'],             match: 'tristacher ?see',       punkt: [46.807498, 12.799099] },
   { see: 'Walchsee',           regionen: ['tirol'],             match: 'walchsee',              punkt: [47.650798, 12.326299] },
+  { see: 'Wildsee (Seefeld)',  regionen: ['tirol'],             match: 'seefelder ?see|wildsee', punkt: [47.322399, 11.1919] },
 ];
 
 export const PROBEN_SEEN: ProbenSee[] = PROBEN_SEEN_DATEN.map((s) => ({ ...s, slug: seeSlug(s.see) }));
