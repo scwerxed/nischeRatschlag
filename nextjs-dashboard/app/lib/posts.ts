@@ -3703,31 +3703,63 @@ Der barocke Schlossgarten mit Blick auf die Festung – bekannt aus „The Sound
   },
   {
     slug: 'zell-am-see-zeller-see',
-    startCoords: [47.3230, 12.7960],
+    startCoords: [47.3269, 12.7999],
     title: 'Zell am See & Zeller See – Baden mit Gletscherblick',
-    excerpt: 'Türkiser Bergsee, die Schmittenhöhe und der Kitzsteinhorn-Gletscher in Reichweite: Zell am See ist eine der vielseitigsten Urlaubsregionen Salzburgs – Sommer wie Winter.',
+    excerpt: 'Ein Bergsee mit großteils öffentlichem Ufer, drei Strandbädern und kostenlosen Badestellen, dazu Schmittenhöhe und Kitzsteinhorn in Reichweite: Zell am See ist eine der vielseitigsten Urlaubsregionen Salzburgs – Sommer wie Winter.',
     date: '2026-06-11',
     category: 'Baden',
     region: 'salzburg',
-    bestSeason: 'Mai–September',
-    highlights: ['Badesee mit Bergpanorama', 'Schmittenhöhe-Bergbahn', 'Kitzsteinhorn-Gletscher ganzjährig'],
+    bestSeason: 'Juni–September',
+    highlights: ['Ufer großteils öffentlich, mehrere Gratis-Badestellen', 'Alle fünf EU-Badestellen „ausgezeichnet“', 'Kitzsteinhorn: Aussicht auf 3.029 m ganzjährig'],
+    planningMistakes: [
+      { fehler: 'Schon im Juni mit warmem Badewasser rechnen', besser: 'Der Zeller See ist ein Gebirgssee: Bei den offiziellen Proben Anfang Juni 2026 hatte er rund 18–19 °C, den Höchstwert von 24 °C gab es erst Mitte August. Wer vor allem baden will, plant Juli oder August ein.' },
+      { fehler: 'Die Sommerkarte an der Kassa kaufen wollen', besser: 'Die Zell am See-Kaprun Sommerkarte gibt es nicht zu kaufen: Man bekommt sie bei Partnerbetrieben ab einer Übernachtung. Ob das Quartier mitmacht und was heuer inkludiert ist, vor der Buchung nachfragen.' },
+      { fehler: 'Zu den Gratis-Badestellen Erlberg oder Maishofen mit gratis Parken rechnen', besser: 'Der Eintritt ist dort frei, das Parken nicht. Wer im Ort wohnt, kommt besser zu Fuß oder mit dem Rad – auch der Bahnhof liegt direkt am See.' },
+    ],
+    officialLinks: [
+      { label: 'Zell am See-Kaprun – Sommerkarte (Leistungen)', url: 'https://www.zellamsee-kaprun.com/en/experience/summer-card' },
+      { label: 'Kitzsteinhorn – Gletscher & Gipfelwelt 3000', url: 'https://www.kitzsteinhorn.at/' },
+      { label: 'Land Salzburg – EU-Badestellen am Zeller See (Karte)', url: 'https://www.salzburg.gv.at/umweltnaturwasser_/Documents/badestellen_zellersee.pdf' },
+    ],
     content: `
-Zell am See liegt malerisch zwischen dem türkisen Zeller See und den Gipfeln der Hohen Tauern – eine der schönsten Kombinationen aus Wasser und Bergen in Österreich.
+Zell am See liegt am Westufer des Zeller Sees, zwischen Schmittenhöhe und Hundstein, mit Blick nach Süden auf die Gipfel der Hohen Tauern und das Kitzsteinhorn. See und Hochgebirge liegen hier so nah beieinander wie kaum anderswo in Österreich.
 
 ## Der Zeller See
-Trinkwasserqualität, im Sommer bis ~23 °C, mit Strandbädern und einer Seepromenade. Rundherum führt ein flacher Rad- und Spazierweg (rund 11 km).
+Laut SalzburgerLand Tourismus hat der See Trinkwasserqualität. Offiziell belegt ist die Badewasserqualität: Alle fünf EU-Badestellen am See – Zell am See, Thumersbach, Prielau, Schüttdorf und Erlberg – waren bei den Proben der AGES von 2022 bis 2025 durchgehend „ausgezeichnet“.
+
+Warm wird er nur im Hochsommer: Die höchste offizielle Probe 2026 lag bei 24 °C (Mitte August), Anfang Juni waren es noch rund 18–19 °C. Die aktuellen Werte der Messstelle des Landes Salzburg stehen im Steckbrief [Wassertemperatur Zeller See](/wassertemperatur/zeller-see).
+
+## Baden: Strandbäder und Gratis-Stellen
+Beim Zugang zum Wasser ist der Zeller See laut einem [Preis-Check von SALZBURG24](https://www.salzburg24.at/news/salzburg/von-gratis-bis-ueber-10-euro-das-kostet-das-badevergnuegen-an-den-salzburger-seen-heuer-art-329824) (Juni 2026) das Vorzeigemodell im Land: Das Ufer ist großteils öffentlich.
+
+- **Strandbad Zell am See** an der Esplanade im Ort
+- **Strandbad Seespitz** am Südufer, direkt am Tauernradweg und gut mit dem Rad erreichbar
+- **Strandbad Thumersbach** am Ostufer, gegenüber der Stadt
+- **Ohne Eintritt:** die Badestellen an der westlichen Seepromenade sowie die Bäder in Erlberg am Südende und in Maishofen am Nordende – dort ist nur das Parken kostenpflichtig
+
+Die drei großen Strandbäder kosten Eintritt und gehören laut SALZBURG24 zu den teureren im Land; mit der Sommerkarte (siehe unten) war der Eintritt zuletzt inkludiert.
+
+## Rund um den See
+Um den See führen Spazier- und Radwege, die Runde ist je nach Variante rund 11 bis 13 km lang und fast eben. Wer etwas höher hinaus will, geht am Ostufer die Thumersbacher Höhenpromenade mit Blick über den See auf Zell und die Schmittenhöhe.
 
 ## Berge ringsum
-- **Schmittenhöhe:** Hausberg mit Bergbahn, Panoramaweg und Aussicht über die Tauern
-- **Kitzsteinhorn (Kaprun):** Gletscher mit Schnee das ganze Jahr – Bergbahn bis 3.000 m
+- **Schmittenhöhe (1.965 m):** der Hausberg, mit der Seilbahn direkt aus Zell am See erreichbar – oben Wanderwege und Blick auf die Hohen Tauern
+- **Kitzsteinhorn (Kaprun):** das Gletscher-Skigebiet ist laut Betreiber von Ende September bis in den Juli in Betrieb. Die Bergstation mit der Gipfelwelt 3000 liegt auf 3.029 m und ist ganzjährig ohne alpinistisches Können erreichbar – mehr im Artikel [Kitzsteinhorn & Kaprun](/blog/kitzsteinhorn-kaprun)
+
+## Die Sommerkarte
+Wer bei einem Partnerbetrieb in Zell am See-Kaprun mindestens eine Nacht bucht, bekommt die Zell am See-Kaprun Sommerkarte. 2025 waren damit unter anderem die Schmittenhöhebahn, die Bergbahnen am Kitzsteinhorn (ohne Skilifte), eine Schiffsrundfahrt auf dem Zeller See und die drei Strandbäder inkludiert. Die Leistungen ändern sich jedes Jahr – vor der Buchung auf der offiziellen Seite nachlesen.
 
 ## Für wen?
-Familien (flacher See, viele Aktivitäten), Aktive (Wandern, Radfahren, Wassersport) und alle, die See + Hochgebirge an einem Ort wollen.
+Familien (Strandbäder und viele freie Plätze am Ufer), Aktive (Wandern, Radfahren, Wassersport) und alle, die See und Hochgebirge an einem Ort wollen. Wer vor allem warmes Wasser sucht, ist im [Salzburger Seenland](/blog/salzburger-seenland-baden) besser aufgehoben: Der Wallersee kam 2026 bei den Proben auf 28,5 °C, also gut vier Grad mehr.
 
-## Praktische Infos
-- Anfahrt: Von Salzburg ca. 1 Stunde
-- Sommercard mit Übernachtung: Bergbahnen & Schifffahrt oft inkludiert
-- Kombi-Tipp: Großglockner Hochalpenstraße ist nicht weit
+## Anreise
+- **Bahn:** Zell am See liegt an der Bahnstrecke Salzburg – Innsbruck, der Bahnhof liegt direkt am See
+- **Auto:** von Salzburg je nach Route gut eine Stunde
+- **Kombi-Tipp:** Von Bruck an der Großglocknerstraße, wenige Kilometer südlich, geht es durchs Fuscher Tal zur [Großglockner Hochalpenstraße](/blog/grossglockner-tagesausflug)
+
+---
+
+**Kurz gesagt:** Klarer Bergsee mit viel öffentlichem Ufer und dem Gletscher vor der Tür – zum Baden aber eher Juli und August als Juni.
     `,
     affiliateLinks: [
       { label: 'Hotels in Zell am See – booking.com', url: 'https://www.booking.com/city/at/zell-am-see.de.html' },
@@ -3841,29 +3873,67 @@ Murmeltiere, Steinböcke, Gämsen und der Steinadler – die Hohen Tauern sind e
   },
   {
     slug: 'salzburger-seenland-baden',
-    startCoords: [47.9700, 13.1100],
+    startCoords: [47.9741, 13.1077],
     title: 'Salzburger Seenland – Badeseen vor den Toren der Stadt',
-    excerpt: 'Wallersee, Mattsee, Obertrumer See und Fuschlsee: Das Salzburger Seenland bietet warme Badeseen in idyllischer Landschaft – ruhiger und günstiger als die großen Touristenseen.',
+    excerpt: 'Wallersee, Mattsee, Obertrumer See und Grabensee: Die vier Seen nördlich der Stadt Salzburg zählen zu den wärmsten Badeseen des Landes – bei den offiziellen Proben 2026 bis 28,5 °C. Dazu, wo das Baden Eintritt kostet und wo nicht.',
     date: '2026-06-11',
     category: 'Baden',
     region: 'salzburg',
     bestSeason: 'Juni–September',
-    highlights: ['Mehrere warme Badeseen', 'Nur 20–40 Min. von Salzburg Stadt', 'Ruhiger als die großen Seen'],
+    highlights: ['Vier Seen, alle EU-Badestellen „ausgezeichnet“', 'Offizielle Proben 2026: bis 28,5 °C am Wallersee', 'Keine Motorboote auf den drei Trumer Seen'],
+    planningMistakes: [
+      { fehler: 'Am Mattsee oder Obertrumer See einfach irgendwo ans Ufer wollen', besser: 'Am Obertrumer See sind laut SALZBURG24 fast neun von zehn Ufermetern privat, am Mattsee kommt man fast nur über die Strandbäder ans Wasser. Wer ohne Eintritt baden will, fährt an den Wallersee (Seekirchen, Zell am Wallersee) oder zur kleinen Stelle am Ende des Naturerlebniswegs in Obertrum.' },
+      { fehler: 'Am Wallersee im Schilf einen Platz suchen', besser: 'Große Teile des Ufers sind Schilf und Naturschutzgebiet. Gebadet wird an den Badestellen in Seekirchen, Zell am Wallersee, Henndorf und Neumarkt.' },
+      { fehler: 'Im Juni schon August-Temperaturen erwarten', besser: 'Die Seen erwärmen sich schnell, hatten bei den Proben Anfang Juni 2026 aber erst rund 20 °C. Die Höchstwerte gab es Ende Juni und Anfang August – aktuelle Werte zeigen die Messstellen des Landes (Links im Artikel).' },
+    ],
+    officialLinks: [
+      { label: 'Salzburger Seenland – Unsere Seen', url: 'https://www.salzburger-seenland.at/unsere-seen/' },
+      { label: 'Land Salzburg – EU-Badestellen am Wallersee (Karte)', url: 'https://www.salzburg.gv.at/umweltnaturwasser_/Documents/badestellen_wallersee.pdf' },
+    ],
     content: `
-Nördlich und östlich der Stadt Salzburg liegt das Salzburger Seenland – eine sanfte Hügellandschaft mit mehreren angenehm warmen Badeseen, ideal für entspannte Sommertage.
+Nördlich der Stadt Salzburg, im Flachgau, liegt das Salzburger Seenland: eine sanfte Hügellandschaft mit vier Seen – dem Wallersee und den drei „Trumer Seen“ Mattsee, Obertrumer See und Grabensee. Sie liegen im Alpenvorland statt zwischen hohen Bergen und werden im Sommer deutlich wärmer als die Seen im Gebirge.
 
-## Die Seen
-- **Wallersee:** der größte, mit Strandbädern und Naturschutzgebiet
-- **Mattsee & Obertrumer See:** warm, familienfreundlich, mit Segel- und SUP-Möglichkeiten
-- **Fuschlsee:** kristallklar, im Salzkammergut-Stil, vor Bergkulisse
+Nicht zum Seenland gehört der [Fuschlsee](/blog/fuschlsee-baden): Er liegt östlich der Stadt an der Straße zum Wolfgangsee und zählt zum Salzkammergut.
 
-## Warum hierher?
-Die Seen sind weniger überlaufen als die berühmten Salzkammergut-Seen, das Wasser ist warm, und Salzburg Stadt ist in 20–40 Minuten erreichbar – perfekt für Stadt + Badeurlaub.
+## Die vier Seen
+- **Wallersee:** mit rund 6 km² der größte, Badestellen in Seekirchen, Zell am Wallersee, Henndorf und Neumarkt. Ein großer Teil des Ufers ist Schilf und steht unter Schutz – das Wenger Moor am Wallersee ist seit 1996 Natura-2000-Gebiet, knapp 300 Hektar groß und Lebensraum für Wasservögel wie Graureiher, Kiebitz und Brachvogel
+- **Mattsee:** rund 3,6 km², mit zwei Strandbädern – dem historischen Bad im Ort Mattsee aus den 1920er-Jahren (Jugendstil, denkmalgeschützt) und dem Strandbad am Nordufer in Gebertsham (Lochen am See, schon Oberösterreich)
+- **Obertrumer See:** knapp 5 km², mit Strandbädern in Obertrum und Seeham
+- **Grabensee:** der kleinste der vier (rund 1,3 km²), mit dem Strandbad in Perwang
 
-## Praktische Infos
-- Mit dem Rad gut verbindbar (Seenland-Radwege)
-- Strandbäder meist mit kleinem Eintritt, einige Gratis-Stellen
-- Anfahrt: Von Salzburg je nach See 20–40 Minuten
+## Wie warm wird es?
+Die höchsten offiziellen Proben der AGES in der Badesaison 2026:
+
+- **Wallersee:** 28,5 °C (Neumarkt, Anfang August)
+- **Mattsee:** 27,0 °C (Gebertsham, Anfang August)
+- **Grabensee:** 26,6 °C (Perwang, Anfang August)
+- **Obertrumer See:** 25,3 °C (Obertrum, Ende Juni)
+
+Zum Vergleich: Der Fuschlsee kam 2026 auf höchstens 24,2 °C, der Zeller See auf 24,0 °C – unter den großen Seen Salzburgs war der Wallersee der wärmste. Alle neun EU-Badestellen im Seenland waren von 2022 bis 2025 durchgehend „ausgezeichnet“. Live-Werte der Messstellen des Landes: [Wallersee](/wassertemperatur/wallersee), [Mattsee](/wassertemperatur/mattsee), [Obertrumer See](/wassertemperatur/obertrumer-see) und [Grabensee](/wassertemperatur/grabensee).
+
+## Eintritt oder gratis?
+Der freie Zugang zum Wasser ist sehr ungleich verteilt. Laut einem [Preis-Check von SALZBURG24](https://www.salzburg24.at/news/salzburg/von-gratis-bis-ueber-10-euro-das-kostet-das-badevergnuegen-an-den-salzburger-seen-heuer-art-329824) (Juni 2026):
+
+- **Wallersee:** Im Strandbad Seekirchen und am Naturbadestrand Zell am Wallersee zahlt man nur fürs Parken; die Bäder in Henndorf und Neumarkt kosten Eintritt
+- **Obertrumer See:** Fast neun von zehn Ufermetern sind privat, ins Wasser kommt man fast nur in den Strandbädern Obertrum und Seeham – gratis nur an einer kleinen Stelle am Ende des Naturerlebniswegs in Obertrum
+- **Mattsee:** Der öffentliche Zugang beschränkt sich fast ganz auf die kostenpflichtigen Bäder in Mattsee und Lochen
+
+Mehrere Bäder haben günstige oder freie Abendtarife. Preise und Uhrzeiten ändern sich – vorab beim jeweiligen Bad nachsehen.
+
+## Auf dem Wasser
+Auf den drei Trumer Seen sind laut Tourismusverband keine Motorboote zugelassen. Ausleihen kann man Tret-, Ruder- und Elektroboote, Surfbretter und SUP. Die Seenland-Schifffahrt, ein elektrisch betriebenes Ausflugsboot, fährt auf dem Mattsee und dem Obertrumer See – laut Tourismusverband das einzige Schiff Österreichs auf zwei Seen.
+
+## Anreise
+Seekirchen am Wallersee liegt rund 15 km nördlich der Stadt Salzburg und hat einen Bahnhof an der Westbahn, mit der S-Bahn ab Salzburg Hauptbahnhof. Obertrum und Mattsee liegen rund 20 bis 25 km nördlich, dorthin fahren Regionalbusse. Mit dem Auto ist man je nach See in etwa 20 bis 40 Minuten da.
+
+## Gut kombinierbar
+- [Salzburger Altstadt](/blog/salzburg-stadt-altstadt) – Stadt am Vormittag, See am Nachmittag
+- [Fuschlsee](/blog/fuschlsee-baden) – klarer und kühler, östlich der Stadt
+- [Gaisberg](/blog/gaisberg-salzburg-aussicht) – Salzburgs Aussichtsberg, gleich östlich der Stadt
+
+---
+
+**Kurz gesagt:** Die wärmsten großen Badeseen bei Salzburg – gratis baden geht vor allem am Wallersee, an den Trumer Seen führt fast jeder Weg ins Strandbad.
     `,
     affiliateLinks: [
       { label: 'Unterkünfte im Salzburger Seenland – booking.com', url: 'https://www.booking.com/searchresults.de.html?ss=Mattsee' },
@@ -6148,60 +6218,69 @@ Das Ufer ist außerdem größtenteils verbaut oder privat; frei zugängliche Ste
   },
   {
     slug: 'fuschlsee-baden',
-    startCoords: [47.8000, 13.2700],
+    startCoords: [47.7943, 13.2984],
     title: 'Fuschlsee – kristallklarer Badesee bei Salzburg',
-    excerpt: 'Trinkwasserqualität, smaragdgrünes Wasser und ein Schloss am Ufer: Der Fuschlsee ist einer der saubersten und schönsten Badeseen im Salzburger Seengebiet.',
+    excerpt: 'Klares, dunkelgrünes Wasser, Motorbootverbot und ein Schloss auf einer Halbinsel: Der Fuschlsee östlich von Salzburg ist klein und eher kühl – mit vier Bädern, zwei Gratis-Stellen und einem 11 km langen Rundweg.',
     date: '2026-06-15', category: 'Baden', region: 'salzburg', bestSeason: 'Juni–September',
-    highlights: ['Trinkwasserqualität, smaragdgrün', 'Naturbelassenes Ufer', 'Nur 20 Min. von Salzburg'],
+    highlights: ['Beide EU-Badestellen „ausgezeichnet“ (AGES)', 'Motorbootverbot, 11 km Rundweg', 'Gratis baden im Ortskern von Fuschl'],
+    planningMistakes: [
+      { fehler: 'Davon ausgehen, dass man rundum ans Ufer kommt', besser: 'Abseits der Bäder erschweren Naturschutzgebiete und steile Hänge den Zugang. Ohne Eintritt baden kann man laut SALZBURG24 am öffentlichen Strand im Ortskern von Fuschl und am FKK-Strand am Nordufer – an heißen Tagen früh kommen.' },
+      { fehler: 'Seenland-Temperaturen erwarten', besser: 'Der Fuschlsee bleibt kühler: Die höchste offizielle Probe 2026 lag bei 24,2 °C, am Wallersee waren es 28,5 °C. Wer warmes Wasser sucht, fährt ins Salzburger Seenland.' },
+      { fehler: 'An einem heißen Wochenende am Nachmittag mit dem Auto kommen', besser: 'Die Parkplätze an den Bädern sind kostenpflichtig und dann schnell voll. Der Bus 150 Salzburg – Bad Ischl hält in Hof und in Fuschl am See – an heißen Tagen die entspanntere Variante.' },
+    ],
+    officialLinks: [
+      { label: 'Fuschlsee Tourismus – Region Fuschlsee', url: 'https://fuschlsee.salzkammergut.at/' },
+      { label: 'Fuschlsee-Rundwanderweg (Weg Nr. 30)', url: 'https://www.salzkammergut.at/oesterreich-tour/detail/100236/fuschlseerundwanderweg.html' },
+      { label: 'Fuschlseebad – Preise & Öffnungszeiten', url: 'https://www.fuschlseebad.at/' },
+    ],
     content: `
-Der **Fuschlsee** liegt nur rund 20 Autominuten östlich von Salzburg und ist damit der nächstgelegene richtige Badesee der Stadt. Er ist klein, tiefgrün und von bewaldeten Hängen umschlossen – ein See, der eher an einen Bergsee erinnert als an einen Ferienort.
+Der **Fuschlsee** liegt rund 20 bis 25 km östlich der Stadt Salzburg an der Straße zum Wolfgangsee. Er ist gut vier Kilometer lang, höchstens knapp einen Kilometer breit, tiefgrün und von bewaldeten Hängen umgeben – eher Bergsee als Ferienort. Am Westende liegt Hof bei Salzburg, am Ostende Fuschl am See.
 
 ## Wasserqualität und Temperatur
-Der Fuschlsee hat Trinkwasserqualität – motorisierte Boote sind nicht erlaubt, und das merkt man an Klarheit und Ruhe. Im Hochsommer erreicht das Wasser in flachen Uferzonen angenehme Badetemperaturen; in der Seemitte bleibt es deutlich kühler, weil der See recht tief ist.
+Laut SalzburgerLand Tourismus hat der See Trinkwasserqualität. Offiziell belegt ist die Badewasserqualität: Beide EU-Badestellen, in Fuschl und in Hof, waren bei den Proben der AGES von 2022 bis 2025 durchgehend „ausgezeichnet“. Motorboote sind auf dem See verboten; ausleihen kann man Elektro-, Ruder- und Tretboote, Kajaks und SUP.
 
-Die aktuellen Messwerte veröffentlicht der Hydrographische Dienst Salzburg laufend – wir zeigen sie, wo verfügbar, direkt im Artikel an.
+Warm wird der See nur mäßig: Die höchste offizielle Probe 2026 lag bei 24,2 °C (Fuschl, Anfang August), in Hof waren es höchstens 23,1 °C. Die Seen im [Salzburger Seenland](/blog/salzburger-seenland-baden) kamen im selben Sommer auf bis zu 28,5 °C. Die aktuellen Werte der Messstelle des Landes Salzburg in Fuschl stehen im Steckbrief [Wassertemperatur Fuschlsee](/wassertemperatur/fuschlsee).
 
-## Baden am Fuschlsee
-Es gibt mehrere Zugänge: das Strandbad in Fuschl am See mit Liegewiese und Infrastruktur sowie kleinere, öffentliche Uferstellen. Ein durchgehend frei zugängliches Ufer hat der See nicht – Teile sind privat oder gehören zu Hotels.
+## Wo baden?
+Die meisten Badeplätze kosten Eintritt, und abseits davon erschweren Naturschutzgebiete und steile Hänge den Zugang zum Ufer. Laut einem [Preis-Check von SALZBURG24](https://www.salzburg24.at/news/salzburg/von-gratis-bis-ueber-10-euro-das-kostet-das-badevergnuegen-an-den-salzburger-seen-heuer-art-329824) (Juni 2026):
 
-Das Strandbad ist die entspannteste Variante, wenn du mit Kindern kommst: flacher Einstieg, Wiese, Gastronomie in der Nähe.
+- **Fuschlseebad** in Fuschl am See: Seebad mit Liegewiese und zusätzlich einem beheizten Freibecken, Badesaison laut Betreiber Mai bis Ende September – mit Eintritt
+- **Badeplatz Wesenauer** am Südufer: Naturbadeplatz mit Spielplatz, Beachvolleyball und Buffet – mit Eintritt
+- **Badeplatz Stöllinger:** Naturbadeplatz mit Steg, Kiosk und Spielplatz, Hunde nicht erlaubt – mit Eintritt
+- **Naturbadestrand Hof** am Westende: Badesteg und Beachvolleyball – mit Eintritt, für Gäste mit Unterkunft in Hof laut Tourismusverband frei
+- **Ohne Eintritt:** der öffentliche Strand im Ortskern von Fuschl und der FKK-Strand am Nordufer
+
+Mit Kindern sind das Fuschlseebad (beheiztes Becken, laut Tourismusverband kinderwagentauglich) und der Wesenauer mit Spielplatz die entspanntesten Varianten. Mehrere Bäder haben Abendtarife – Preise und Zeiten vorab beim jeweiligen Bad prüfen.
 
 ## Der Rundweg
-Rund um den See führt ein Wanderweg von etwa elf Kilometern. Er ist überwiegend flach, verläuft phasenweise direkt am Wasser und lässt sich in gut drei Stunden gehen. Am Südufer geht es ruhiger zu als am Nordufer, wo die Straße näher liegt.
+Der Fuschlsee-Rundwanderweg (Nr. 30) führt laut Tourismusverband auf 11 km in rund drei Stunden um den See, mit nur gut 100 Höhenmetern. Er verläuft großteils am Ufer, durch Wald und Wiesen und zum Teil durch ein Naturschutzgebiet. Am Nordufer verläuft die Wolfgangseestraße, am Südufer geht es ruhiger zu.
 
-Der Weg ist ein guter Kompromiss für Tage, an denen es zum Bergsteigen zu heiß ist: viel Schatten, immer wieder Gelegenheit zum Hineinspringen.
+Der Weg ist ein guter Kompromiss für Tage, an denen es zum Bergsteigen zu heiß ist: viel Wald und am Ende ein Sprung ins Wasser.
 
 ## Schloss Fuschl
-Am Nordufer liegt Schloss Fuschl, ein ehemaliges Jagdschloss in prominenter Lage über dem Wasser. Der Zugang zum Gelände ist als Hotelgast oder Gast der Gastronomie möglich – von außen und vom Rundweg aus sieht man es ohnehin am besten.
+Auf einer Halbinsel am Westende des Sees, in der Gemeinde Hof, steht Schloss Fuschl. Die Salzburger Fürsterzbischöfe ließen es um 1450 als Jagdschloss errichten, heute ist es ein Hotel. Vom Rundweg aus sieht man es am besten.
 
 ## Beste Zeit
-**Juni bis September** zum Baden, wobei Juli und August die verlässlichsten Monate sind. Für den Rundweg ist auch der Oktober ideal: Laubfärbung, klare Luft, leere Wege.
+**Juli und August** zum Baden – Anfang Juni 2026 hatte der See bei den Proben erst 18 bis 19 °C. Für den Rundweg sind auch Frühling und Herbst ideal: klare Luft, leere Wege.
 
 An heißen Wochenenden ist der See ein Ziel für halb Salzburg – dann früh kommen oder auf einen Wochentag ausweichen.
 
 ## Anreise & Parken
-Von Salzburg über die Wolfgangseestraße rund 20 bis 25 Minuten. Parkplätze gibt es in Fuschl am See, an Sommerwochenenden sind sie am Nachmittag knapp und kostenpflichtig.
+Mit dem Auto von Salzburg über die Wolfgangseestraße (B 158) in rund 20 bis 25 Minuten. An den Bädern wird fürs Parken bezahlt, an Sommerwochenenden sind die Plätze am Nachmittag knapp.
 
-Mit dem Bus ist der Fuschlsee von Salzburg aus gut erreichbar – die Linie Richtung St. Gilgen hält in Fuschl. Das ist an heißen Tagen die stressfreiere Variante.
-
-## Was du mitnehmen solltest
-- Badeschuhe: das Ufer ist stellenweise steinig
-- Ein Handtuch mehr, der See kühlt schnell
-- Für den Rundweg Wasser – unterwegs gibt es nicht überall Versorgung
+Mit dem Bus: Die Linie 150 Salzburg – Bad Ischl hält in Hof und in Fuschl am See, bis Fuschl sind es laut Tourismusverband rund 40 Minuten. Nicht jeder Kurs hält überall – den Fahrplan vorab beim Salzburger Verkehrsverbund prüfen.
 
 ## Ehrlich gesagt
-Der Fuschlsee ist schön, aber klein – und genau das wird an heißen Wochenenden zum Problem. Die öffentlichen Uferstellen sind begrenzt, und wer spät kommt, sucht lange nach einem Platz.
-
-Wer viel Platz und lange Liegewiesen sucht, fährt besser weiter an den Wallersee oder in den Salzburger Seenlandbereich. Der Fuschlsee ist das kompakte, schnelle Ziel – nicht das großzügige.
+Der Fuschlsee ist schön, aber klein und eher kühl – und an heißen Wochenenden wird es eng, weil man abseits der Bäder kaum ans Ufer kommt. Wer viel Platz, Gratis-Ufer und warmes Wasser sucht, fährt besser an den Wallersee im [Salzburger Seenland](/blog/salzburger-seenland-baden). Der Fuschlsee ist das klare, kompakte Ziel – nicht das großzügige.
 
 ## Gut kombinierbar
-- [Wolfgangsee & St. Gilgen](/blog/wolfgangsee-st-gilgen) – zehn Minuten weiter, deutlich größer
-- [Salzburger Seenland](/blog/salzburger-seenland-baden) – flachere, wärmere Seen im Flachgau
+- [Wolfgangsee & St. Gilgen](/blog/wolfgangsee-st-gilgen) – rund zehn Minuten weiter, deutlich größer
+- [Salzburger Seenland](/blog/salzburger-seenland-baden) – wärmere Seen nördlich der Stadt
 - [Salzburger Altstadt](/blog/salzburg-stadt-altstadt) – der Stadttag davor oder danach
 
 ---
 
-**Kurz gesagt:** Der beste Badesee für alle, die von Salzburg aus schnell ins Wasser wollen – aber komm früh.
+**Kurz gesagt:** Klarer, kühler Badesee mit Motorbootverbot und schönem Rundweg – gratis baden nur im Ortskern von Fuschl und am FKK-Strand, an heißen Tagen früh kommen.
 `,
     affiliateLinks: [
       { label: 'Unterkünfte am Fuschlsee – booking.com', url: 'https://www.booking.com/searchresults.de.html?ss=Fuschl+am+See' },

@@ -50,7 +50,7 @@ export const BADEPLAETZE: Badeplatz[] = [
   { name: 'Seeuferweg Altaussee', see: 'Altausseer See', region: 'Steiermark', slug: 'altausseer-see-baden', features: ['gratis', 'wandern'], agesId: 'AT2220000400010010', hinweis: 'Flacher Rundweg mit freien Einstiegen; Motorboote sind am See verboten.' },
   { name: 'Strandbad Stubenberg', see: 'Stubenbergsee', region: 'Steiermark', slug: 'stubenbergsee-baden', features: ['flach', 'wc', 'gastro'], agesId: 'AT2240011200340010', hinweis: 'Einer der wärmsten Badeseen der Oststeiermark – beliebtes Ziel ab Graz.' },
   // Salzburg
-  { name: 'Badeplätze am Fuschlsee', see: 'Fuschlsee', region: 'Salzburg', slug: 'fuschlsee-baden', features: ['gratis', 'schatten', 'wandern'], agesId: 'AT3230002600100010', hinweis: 'Kombiniere den Seerundweg (ca. 3 Std.) mit einem Sprung ins smaragdgrüne Wasser.' },
+  { name: 'Badeplätze am Fuschlsee', see: 'Fuschlsee', region: 'Salzburg', slug: 'fuschlsee-baden', features: ['gratis', 'schatten', 'wandern'], agesId: 'AT3230002600100010', hinweis: 'Gratis am öffentlichen Strand im Ortskern von Fuschl, die Bäder rundum kosten Eintritt. Dazu passt der Seerundweg (11 km, ca. 3 Std.).' },
   { name: 'Strandbad Zell am See', see: 'Zeller See', region: 'Salzburg', slug: 'zell-am-see-zeller-see', features: ['flach', 'wc', 'gastro'], agesId: 'AT3220005300250050', hinweis: 'Baden mit Blick auf die Hohen Tauern.' },
   { name: 'Strandbad St. Gilgen', see: 'Wolfgangsee', region: 'Salzburg', slug: 'wolfgangsee-st-gilgen', features: ['flach', 'wc', 'gastro', 'schatten'], agesId: 'AT3230004400240030', hinweis: 'Familienfreundlich, direkt im Ort.' },
   // Oberösterreich
