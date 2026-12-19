@@ -8,6 +8,7 @@ import {
   HUNDE_VERBOTE,
   HUNDE_ART,
   type HundeArt,
+  type HundePlatz,
 } from '@/app/lib/themen-picks';
 
 // Alle Regeln stammen aus der Übersicht der Kärnten Werbung (siehe themen-picks.ts).
@@ -35,13 +36,32 @@ function ArtBadge({ art }: { art: HundeArt }) {
   );
 }
 
-/** Links unter einem Eintrag: Artikel (falls vorhanden) und Seen-Steckbrief (falls vorhanden). */
-function Weiter({ slug, see }: { slug?: string; see?: string }) {
+/** Deep-Links auf /karte (Startpunkt-Marker + Listen mit Abstand), ein Link je Punkt aus `lage`. */
+function karteLinks(p: HundePlatz): { href: string; label: string }[] {
+  return (p.lage ?? []).map((l) => ({
+    href: `/karte?lat=${l.coords[0]}&lng=${l.coords[1]}&zoom=15&name=${encodeURIComponent(l.name ?? p.name)}`,
+    label: l.name ? `${l.name} auf der Karte` : 'Auf der Karte',
+  }));
+}
+
+/** `geo` fürs JSON-LD nur, wenn der Punkt die Stelle selbst ist (siehe Kommentar in themen-picks.ts). */
+function geoFuer(p: HundePlatz) {
+  const l = p.lage && p.lage.length === 1 && !p.lage[0].name ? p.lage[0] : undefined;
+  return l ? { '@type': 'GeoCoordinates', latitude: l.coords[0], longitude: l.coords[1] } : undefined;
+}
+
+/** Links unter einem Eintrag: Karte, Artikel und Seen-Steckbrief (jeweils falls vorhanden). */
+function Weiter({ slug, see, karte = [] }: { slug?: string; see?: string; karte?: { href: string; label: string }[] }) {
   const post = slug ? getPostBySlug(slug) : undefined;
   const steckbrief = see ? steckbriefFuer(see) : undefined;
-  if (!post && !steckbrief) return null;
+  if (!post && !steckbrief && karte.length === 0) return null;
   return (
     <div className="mt-3 flex flex-col gap-1 text-fine">
+      {karte.map((k) => (
+        <Link key={k.href} href={k.href} className="text-ink underline decoration-signal decoration-1 underline-offset-[3px] hover:text-signal-dark">
+          {k.label}
+        </Link>
+      ))}
       {post && (
         <Link href={`/blog/${post.slug}`} className="text-ink underline decoration-signal decoration-1 underline-offset-[3px] hover:text-signal-dark">
           Artikel: {post.title}
@@ -77,6 +97,7 @@ export default function BadenMitHundPage() {
           '@type': 'Place',
           name: p.see && !p.name.includes(p.see) ? `${p.name} (${p.see})` : p.name,
           description: p.regel,
+          geo: geoFuer(p),
           containedInPlace: { '@type': 'AdministrativeArea', name: 'Kärnten' },
         },
       })),
@@ -102,6 +123,9 @@ export default function BadenMitHundPage() {
           Kärnten Werbung
         </a>{' '}
         (abgerufen im Dezember 2026). Regeln können sich von Saison zu Saison ändern – vor Ort gilt die Beschilderung.
+        Jede Stelle lässt sich auf unserer Karte öffnen, und zwar dort, wohin auch die Quelle verlinkt (bei einigen ist
+        das der Parkplatz oder Ausgangspunkt). Unter der Karte stehen dann Ausflugsziele und Unterkünfte
+        in der Nähe, sortiert nach Luftlinie.
       </p>
 
       {/* Begriffe */}
@@ -137,7 +161,7 @@ export default function BadenMitHundPage() {
                     <span className="label-mono mr-1.5">Tipp</span>{p.tipp}
                   </p>
                 )}
-                <Weiter slug={p.slug} see={p.see} />
+                <Weiter slug={p.slug} see={p.see} karte={karteLinks(p)} />
               </div>
             ))}
           </div>
