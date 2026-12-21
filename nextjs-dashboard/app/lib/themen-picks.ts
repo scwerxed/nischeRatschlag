@@ -12,7 +12,7 @@ export const HITZE_GROUPS: { title: string; note: string; picks: { slug: string;
       { slug: 'liechtensteinklamm', warum: 'Enge Schlucht, Sprühnebel und Schatten – angenehm kühl selbst an Hitzetagen.' },
       { slug: 'wasserlochklamm-palfau', warum: 'Wasserfälle und schattiger Steig durch die Klamm.' },
       { slug: 'lurgrotte-tropfsteinhoehle-steiermark', warum: 'Konstant um 10 °C in der größten Tropfsteinhöhle Österreichs.' },
-      { slug: 'krimmler-wasserfaelle', warum: 'Der Sprühnebel der 380-m-Fälle kühlt die Umgebung messbar ab.' },
+      { slug: 'krimmler-wasserfaelle', warum: 'Der Sprühnebel der 380-m-Fälle kühlt die Luft am Wasserfallweg spürbar ab.' },
       { slug: 'salzwelten-hallein-duerrnberg', warum: 'Tief im Berg bleibt es kühl – Ausflug und Abkühlung in einem.' },
     ],
   },
@@ -180,7 +180,7 @@ export const DAUER_GROUPS: { title: string; note: string; picks: { slug: string;
       { slug: 'liechtensteinklamm', zeit: 'ca. 1,5 Std. inkl. Klammweg' },
       { slug: 'gaisberg-salzburg-aussicht', zeit: 'mit dem Bus hinauf: Gipfelrunde in 1 Std.' },
       { slug: 'alte-donau-baden-wien', zeit: 'Abendbad ab 1 Std.' },
-      { slug: 'krimmler-wasserfaelle', zeit: 'Unterster Fall: ca. 1 Std.' },
+      { slug: 'krimmler-wasserfaelle', zeit: 'Unterer Fall: ca. 1 Std. hin und zurück' },
     ],
   },
   {
@@ -399,7 +399,7 @@ export const FAMILIEN_GROUPS: { title: string; note: string; picks: { slug: stri
     picks: [
       { slug: 'gosausee-dachstein-spiegelung', tipp: 'Fast ebener Uferrundweg von gut einer Stunde – kinderwagentauglich.' },
       { slug: 'gruener-see-tragoess', tipp: 'Leichter Spazierweg rund um den See, knapp eine Stunde.' },
-      { slug: 'krimmler-wasserfaelle', tipp: 'Bis zum untersten Fall sind es nur rund 30 Minuten – Regenjacke gegen den Sprühnebel.' },
+      { slug: 'krimmler-wasserfaelle', tipp: 'Bis zum unteren Fall sind es ab Krimml nur rund 20 Minuten auf ebenem Weg – Regenjacke gegen den Sprühnebel.' },
       { slug: 'rax-seilbahn', tipp: 'Die Seilbahn übernimmt den Aufstieg, oben bleiben die Höhenunterschiede gering.' },
       { slug: 'schneeberg-wandern', tipp: 'Zahnradbahn hinauf, dann eine leichte Gipfelrunde von 1,5–2 Stunden.' },
     ],

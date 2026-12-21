@@ -79,7 +79,7 @@ export const MONATE: Monat[] = [
     intro: 'Der Wasser-Monat: Die Schneeschmelze füllt Wasserfälle und Bergseen bis zum Anschlag, Klammen öffnen wieder – und der Grüne See in der Steiermark erreicht sein berühmtestes Türkis.',
     picks: [
       { slug: 'gruener-see-tragoess', warum: 'Die Schneeschmelze füllt den See bis zum höchsten Stand – jetzt zeigt er sein kräftigstes Smaragdgrün.' },
-      { slug: 'krimmler-wasserfaelle', warum: 'Saisonstart mit maximaler Wassermenge durch die Schneeschmelze.' },
+      { slug: 'krimmler-wasserfaelle', warum: 'Der Wasserfallweg ist wieder betreut, die Schneeschmelze lässt die Wassermenge kräftig steigen.' },
       { slug: 'eisriesenwelt-werfen', warum: 'Die Höhle öffnet wieder – Saisonstart und genaue Termine vorab prüfen.' },
       { slug: 'wasserlochklamm-palfau', warum: 'Saisonstart der Klamm, dazu kräftiges Schmelzwasser in den Fällen.' },
       { slug: 'liechtensteinklamm', warum: 'Nach der Winterpause frisch geöffnet und mit vollem Wasserstand.' },

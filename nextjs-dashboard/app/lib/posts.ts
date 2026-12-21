@@ -3768,48 +3768,56 @@ Familien (Strandbäder und viele freie Plätze am Ufer), Aktive (Wandern, Radfah
   },
   {
     slug: 'krimmler-wasserfaelle',
-    startCoords: [47.2100, 12.1700],
-    planningMistakes: [ { fehler: 'Ohne Jacke auf den Wasserfallweg', besser: 'Der Sprühnebel macht nass – leichte Regen- oder Windjacke mitnehmen.' }, { fehler: 'Mit Sandalen oder Flipflops', besser: 'Der Weg ist steil und feucht – feste Schuhe anziehen.' } ],
-    routeVariants: [ { label: 'Nur zum Untersten Wasserfall', difficulty: 'leicht', length: '1 km', duration: '30 Min.', ascent: '100 hm' }, { label: 'Alle drei Fallstufen (Top of the Falls)', difficulty: 'mittel', length: '4 km', duration: '2 Std.', ascent: '430 hm' } ],
-    startPoint: { name: 'Parkplatz Krimmler Wasserfälle', parking: 'kostenpflichtig, großer Besucherparkplatz', arrival: 'vormittags, bevor die Busse kommen', note: 'Für die Wasserfallwege wird zusätzlich Eintritt eingehoben.' },
-    title: 'Krimmler Wasserfälle – Europas höchster Wasserfall',
-    excerpt: 'Mit 380 m Fallhöhe sind die Krimmler Wasserfälle die höchsten Europas. Ein gut angelegter Wasserfallweg führt entlang der tosenden Kaskaden – ein Naturschauspiel für alle.',
+    startCoords: [47.2137, 12.1699],
+    planningMistakes: [
+      { fehler: 'Ohne Jacke auf den Wasserfallweg', besser: 'Der Sprühnebel macht nass – leichte Regen- oder Windjacke mitnehmen.' },
+      { fehler: 'Mit Sandalen oder Flipflops', besser: 'Ab dem unteren Fall steigt der Weg in Serpentinen mittel bis stark an und ist feucht – feste Schuhe anziehen.' },
+      { fehler: 'Im Spätherbst oder Winter den ganzen Weg einplanen', besser: 'Betreut ist der Wasserfallweg etwa von Mitte April bzw. Mai bis Oktober. Im Winter ist er laut Gemeinde nur bis zu Hanke’s Cafe Restaurant begehbar, der Weg zu den oberen Fällen ist gesperrt.' },
+      { fehler: 'Im September die Wassermassen vom Frühsommer erwarten', besser: 'Die Fälle werden von Schmelz- und Gletscherwasser gespeist. Am gewaltigsten sind sie im Frühsommer, im Herbst führen sie deutlich weniger Wasser.' },
+    ],
+    officialLinks: [
+      { label: 'Krimmler Wasserfälle – Wasserfallweg, Fallstufen, Gehzeiten (Gemeinde Krimml)', url: 'https://krimml-wasserfalldorf.at/krimmls-naturwunder/krimmler-wasserfaelle' },
+      { label: 'Krimmler Wasserfälle – Öffnungszeiten & Tickets', url: 'https://wasserfaelle-krimml.at/' },
+    ],
+    routeVariants: [ { label: 'Nur zum Unteren Wasserfall', difficulty: 'leicht', length: 'knapp 1 km (einfach)', duration: 'ca. 20 Min. (einfach)', note: 'ebener, gut ausgebauter Weg' }, { label: 'Alle drei Fallstufen bis zum Achental', difficulty: 'mittel', length: 'ca. 4 km (einfach)', duration: 'ca. 1¼ Std. (einfach)', note: 'ab dem unteren Fall mittel bis stark ansteigend' } ],
+    startPoint: { name: 'Parkplätze Krimmler Wasserfälle (Burgwaldwiese)', parking: 'kostenpflichtig, großer Besucherparkplatz', arrival: 'vormittags, bevor die Busse kommen', note: 'Zur Ticketstelle des Alpenvereins am Beginn des Wasserfallwegs sind es rund 10 Gehminuten; der Weg ist kostenpflichtig.' },
+    title: 'Krimmler Wasserfälle – Österreichs höchste Wasserfälle',
+    excerpt: 'Rund 380 m stürzt die Krimmler Ache über drei Stufen ins Tal – die höchsten Wasserfälle Österreichs. Der Wasserfallweg des Alpenvereins führt in gut einer Stunde an allen drei Fällen vorbei.',
     date: '2026-06-11',
     category: 'Ausflug',
     region: 'salzburg',
     bestSeason: 'Mai–Oktober',
-    highlights: ['380 m – höchster Wasserfall Europas', 'Gut angelegter Wasserfallweg', 'Heilklima durch Wassernebel'],
+    highlights: ['380 m – Österreichs höchste Wasserfälle', 'Wasserfallweg des Alpenvereins mit Aussichtskanzeln', 'Sprühnebel, der Asthma-Beschwerden lindern kann'],
     content: `
-Die **Krimmler Wasserfälle** im hinteren Salzburger Pinzgau sind mit rund 380 Metern Fallhöhe die höchsten Wasserfälle Österreichs – und einer der wenigen Orte, an denen die schiere Wassermenge körperlich spürbar wird. Man hört sie, bevor man sie sieht.
+Die **Krimmler Wasserfälle** im hinteren Salzburger Pinzgau sind mit rund 380 Metern Fallhöhe die höchsten Wasserfälle Österreichs. Die Krimmler Ache stürzt dort über drei Stufen aus dem Krimmler Achental ins Obere Salzachtal; die Fälle liegen im Nationalpark Hohe Tauern. Man hört sie, bevor man sie sieht.
+
+## Drei Fallstufen
+Laut Gemeinde Krimml misst der **Untere Fall** rund 140 m, der **Mittlere** rund 100 m und der **Obere** rund 145 m – die höchste einzelne Stufe. Gespeist werden sie von Gletscher- und Schmelzwasser aus dem Krimmler Achental.
 
 ## Der Wasserfallweg
-Der Aufstieg führt in Serpentinen an allen drei Fallstufen vorbei. Insgesamt sind es rund 400 Höhenmeter bis zum obersten Aussichtspunkt; für Auf- und Abstieg sollte man zwei bis drei Stunden einplanen.
+Der Weg gehört der Sektion Warnsdorf/Krimml des Österreichischen Alpenvereins, die ihn um 1900 als rund 4 km langen Weg mit Kanzeln und Brücken angelegt hat und bis heute erhält – deshalb wird Eintritt eingehoben. Die Ticketstelle liegt am Beginn des Wegs, rund 10 Gehminuten vom Parkplatz.
 
-Unterwegs gibt es mehrere **Kanzeln**, die direkt in den Sprühnebel hineinreichen. An der untersten Stufe wird man garantiert nass – das gehört dazu und ist an heißen Tagen ausgesprochen angenehm.
+Die Gehzeiten ab Krimml laut Gemeinde: zum **Unteren Fall** rund 20 Minuten auf ebenem, gut ausgebautem Weg, zum **Mittleren Fall** rund 45 Minuten, zum **Oberen Fall** und zum Eingang ins Achental rund 1¼ Stunden. Ab dem unteren Fall steigt der Weg in Serpentinen mittel bis stark an. Mit Rückweg und Pausen solltest du für den ganzen Weg gut zwei bis drei Stunden einplanen.
 
-Der Weg ist gut ausgebaut und breit, aber durchgehend steigend. Kinderwagen funktionieren nur auf dem untersten Abschnitt.
-
-Wer nicht den ganzen Weg gehen will: Schon der erste Aussichtspunkt nach etwa 15 Minuten zeigt die unterste Stufe in voller Höhe. Der Rest ist Zugabe – schön, aber nicht zwingend.
+Unterwegs gibt es mehrere **Kanzeln**, die direkt in den Sprühnebel hineinreichen. Am unteren Fall wird man garantiert nass – das gehört dazu und ist an heißen Tagen ausgesprochen angenehm. Wer nicht den ganzen Weg gehen will: Schon der untere Fall ist das Ziel eines eigenen Ausflugs. Der Rest ist Zugabe – schön, aber nicht zwingend.
 
 ## Warum die Luft hier besonders ist
-Der Sprühnebel der Fälle erzeugt ein Aerosol mit sehr feinen Wassertröpfchen. Der Effekt dieser Luft auf die Atemwege wurde wissenschaftlich untersucht, und in Krimml gibt es dazu ein eigenes Gesundheitsangebot. Auch ohne medizinisches Interesse: Die Luft am Wasserfall fühlt sich messbar anders an.
+Der Sprühnebel der Fälle enthält sehr feine Wassertröpfchen und viele negativ geladene Luftionen. Laut Gemeinde Krimml ist nachgewiesen, dass er Beschwerden bei allergischem Asthma spürbar lindern kann; am unteren Fall gibt es dafür einen eigenen Therapieplatz. Auch ohne medizinisches Interesse: Die kühle, feuchte Luft am Wasserfall tut an heißen Tagen gut.
 
 ## Wann am meisten Wasser fließt
-Die Fälle werden von Gletscher- und Schmelzwasser gespeist. Am gewaltigsten sind sie deshalb von **Ende Mai bis Juli**, wenn die Schneeschmelze in den Hohen Tauern auf Hochtouren läuft.
-
-Im Spätsommer und Herbst führen sie deutlich weniger Wasser. Sie sind dann immer noch sehenswert, aber nicht mehr überwältigend. Wer die volle Wucht will, kommt im Frühsommer – am besten früh am Tag.
+Am gewaltigsten sind die Fälle im **Frühsommer**, wenn die Schneeschmelze in den Hohen Tauern auf Hochtouren läuft. Im Spätsommer und Herbst führen sie deutlich weniger Wasser. Sie sind dann immer noch sehenswert, aber nicht mehr überwältigend. Wer die volle Wucht will, kommt im Juni oder Juli – am besten früh am Tag.
 
 ## Beste Zeit
-Der Wasserfallweg ist in der Regel von **April/Mai bis Oktober** geöffnet; im Winter ist er wegen Lawinen- und Eisgefahr gesperrt. Die genauen Termine wechseln jährlich.
+Betreut ist der Wasserfallweg in der warmen Jahreszeit, laut Gemeinde etwa von Mitte April bis Mitte Oktober, laut Österreich Werbung von Anfang Mai bis Ende Oktober – die genauen Termine wechseln, also vorab beim Betreiber prüfen. Im Winter ist der Weg nur bis zu Hanke’s Cafe Restaurant begehbar, der Abschnitt zu den oberen Fällen ist aus Sicherheitsgründen gesperrt.
 
 Vormittags ist es deutlich ruhiger. Ab Mittag kommen die Reisebusse.
 
 ## Anreise
-Krimml liegt am Ende des Oberpinzgaus, rund 1,5 Stunden von Salzburg und knapp eine Stunde von Zell am See. Es gibt Parkplätze am Ortsrand, von dort sind es wenige Minuten zum Eingang.
+Krimml liegt am Ende des Oberpinzgaus, knapp eine Autostunde von Zell am See und gut zwei Stunden von Salzburg. Am Ortsrand gibt es große, kostenpflichtige Besucherparkplätze.
 
-Öffentlich gut machbar: Pinzgauer Lokalbahn bis Krimml beziehungsweise Bus ab Zell am See. Das ist eine der besseren Öffi-Verbindungen zu einem Naturziel in Salzburg.
+Öffentlich geht es mit der Pinzgauer Lokalbahn ab Zell am See bis Krimml und das letzte Stück mit dem Bus – Verbindungen vorab prüfen.
 
-Von Tiroler Seite führt die Gerlos Alpenstraße herüber – mautpflichtig, aber landschaftlich lohnend.
+Von Tiroler Seite führt die Gerlos Alpenstraße aus dem Zillertal herüber – mautpflichtig, aber landschaftlich lohnend.
 
 ## Was du mitnehmen solltest
 - **Regenjacke**, unbedingt: An den unteren Kanzeln steht man im Sprühnebel
@@ -3818,16 +3826,16 @@ Von Tiroler Seite führt die Gerlos Alpenstraße herüber – mautpflichtig, abe
 - Wasserdichte Hülle fürs Handy
 
 ## Ehrlich gesagt
-Die Krimmler Wasserfälle sind eines der bekanntesten Naturziele Österreichs, und das merkt man. In der Hochsaison ist der untere Wegabschnitt stark frequentiert, teils mit Gruppen.
+Die Krimmler Wasserfälle sind eines der bekanntesten Naturziele Österreichs – laut Wikipedia kamen 2022 rund 350.000 Besucherinnen und Besucher. In der Hochsaison ist der untere Wegabschnitt entsprechend stark frequentiert, teils mit Gruppen.
 
-Der Eintritt zum Wasserfallweg ist kostenpflichtig – für viele überraschend bei einem Naturdenkmal, erklärt sich aber durch die Erhaltung des Wegs.
+Der Eintritt zum Wasserfallweg überrascht viele bei einem Naturdenkmal, erklärt sich aber durch die Erhaltung des Wegs durch den Alpenverein.
 
-Und: Wer im September kommt und die Bilder vom Juni im Kopf hat, wird enttäuscht sein. Die Wassermenge macht hier den Unterschied zwischen "schön" und "beeindruckend".
+Und: Wer im September kommt und die Bilder vom Juni im Kopf hat, wird enttäuscht sein. Die Wassermenge macht hier den Unterschied zwischen „schön“ und „beeindruckend“.
 
 ## Gut kombinierbar
 - [Hohe Tauern Nationalpark](/blog/hohe-tauern-nationalpark-salzburg) – das Schutzgebiet, in dem die Fälle liegen
-- [Zell am See](/blog/zell-am-see-zeller-see) – rund eine Stunde talauswärts
-- [Zillertal](/blog/zillertal-wandern) – über die Gerlosstraße auf der Tiroler Seite
+- [Zell am See](/blog/zell-am-see-zeller-see) – knapp eine Stunde talauswärts
+- [Zillertal](/blog/zillertal-wandern) – über die Gerlos Alpenstraße auf der Tiroler Seite
 
 ---
 
