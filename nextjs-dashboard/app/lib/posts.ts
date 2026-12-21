@@ -3744,7 +3744,7 @@ Um den See führen Spazier- und Radwege, die Runde ist je nach Variante rund 11 
 
 ## Berge ringsum
 - **Schmittenhöhe (1.965 m):** der Hausberg, mit der Seilbahn direkt aus Zell am See erreichbar – oben Wanderwege und Blick auf die Hohen Tauern
-- **Kitzsteinhorn (Kaprun):** das Gletscher-Skigebiet ist laut Betreiber von Ende September bis in den Juli in Betrieb. Die Bergstation mit der Gipfelwelt 3000 liegt auf 3.029 m und ist ganzjährig ohne alpinistisches Können erreichbar – mehr im Artikel [Kitzsteinhorn & Kaprun](/blog/kitzsteinhorn-kaprun)
+- **Kitzsteinhorn (Kaprun):** das Gletscher-Skigebiet hat eine lange Saison ab dem Herbst, die genauen Daten legt der Betreiber jedes Jahr fest. Die Bergstation mit der Gipfelwelt 3000 liegt auf 3.029 m und ist ganzjährig ohne alpinistisches Können erreichbar – mehr im Artikel [Kitzsteinhorn & Kaprun](/blog/kitzsteinhorn-kaprun)
 
 ## Die Sommerkarte
 Wer bei einem Partnerbetrieb in Zell am See-Kaprun mindestens eine Nacht bucht, bekommt die Zell am See-Kaprun Sommerkarte. 2025 waren damit unter anderem die Schmittenhöhebahn, die Bergbahnen am Kitzsteinhorn (ohne Skilifte), eine Schiffsrundfahrt auf dem Zeller See und die drei Strandbäder inkludiert. Die Leistungen ändern sich jedes Jahr – vor der Buchung auf der offiziellen Seite nachlesen.
@@ -6162,54 +6162,68 @@ Menschen mit eingeschränkter Mobilität sollten vorab klären, was machbar ist 
   },
   {
     slug: 'wolfgangsee-st-gilgen',
-    startCoords: [47.7680, 13.3710],
-    startPoint: { name: 'Parkplätze St. Gilgen / Strobl', parking: 'ortsnah kostenpflichtig', arrival: 'vormittags', note: 'Schafbergbahn und Schifffahrt starten direkt im Ort.' },
-    title: 'Wolfgangsee & St. Gilgen – Salzkammergut-Idylle',
-    excerpt: 'Tiefblaues Wasser, das „Weiße Rössl" und die Schafbergbahn: Der Wolfgangsee an der Grenze zum Salzkammergut gehört zu den schönsten Badeseen rund um Salzburg.',
+    startCoords: [47.7690, 13.3681],
+    startPoint: { name: 'Strandbad St. Gilgen (Mondseestraße 12)', parking: 'Eintritt frei, Parken kostenpflichtig – an heißen Tagen am Nachmittag knapp', arrival: 'vormittags', note: 'Schiffsanlegestelle und Zwölferhornbahn liegen im Ort. Die Schafbergbahn fährt in St. Wolfgang am anderen Ufer ab – mit dem Schiff hinüber.' },
+    title: 'Wolfgangsee & St. Gilgen – Gratis baden, Zwölferhorn und Schiff zum Schafberg',
+    excerpt: 'St. Gilgen am Westende des Wolfgangsees: Strandbad und Badewiese ohne Eintritt, die Gondel aufs Zwölferhorn, das Geburtshaus von Mozarts Mutter – und mit dem Schiff hinüber zur Schafbergbahn in St. Wolfgang.',
     date: '2026-06-15', category: 'Baden', region: 'salzburg', bestSeason: 'Juni–September',
-    highlights: ['Klares Salzkammergut-Wasser', 'Schafbergbahn mit Traumblick', 'Nostalgische Raddampfer'],
+    highlights: ['Strandbad und Badewiese Sonnplatz ohne Eintritt', 'Zwölferhorn-Gondel ab dem Ort (1.522 m)', 'Mit dem Schiff zur Schafbergbahn nach St. Wolfgang'],
+    planningMistakes: [
+      { fehler: 'Die Schafbergbahn in St. Gilgen suchen', besser: 'Die Zahnradbahn auf den Schafberg fährt in St. Wolfgang am Nordufer (Oberösterreich) ab. Von St. Gilgen kommt man mit der WolfgangseeSchifffahrt bequem hin – die Station „St. Wolfgang Schafbergbahn“ liegt direkt an der Talstation.' },
+      { fehler: 'Für jeden Badeplatz am See Eintritt einplanen', besser: 'In St. Gilgen ist das Strandbad laut Salzkammergut Tourismus frei zugänglich, die Badewiese Sonnplatz ebenso – gezahlt wird nur fürs Parken. Andere Plätze am See wie die Liegewiese Gschwendt, die Wasswiese oder das Waldbad Fürberg kosten Eintritt.' },
+      { fehler: 'Bei Hochnebel aufs Zwölferhorn fahren', besser: 'Die Gondel lohnt sich nur bei klarer Sicht. Vorher die Webcam prüfen – und an die Revisionspausen denken: Die Bahn hat Sommer- und Wintersaison mit geschlossenen Wochen dazwischen.' },
+    ],
+    officialLinks: [
+      { label: 'Wolfgangsee Tourismus', url: 'https://wolfgangsee.salzkammergut.at/' },
+      { label: 'Strandbad St. Gilgen (Salzkammergut Tourismus)', url: 'https://www.salzkammergut.at/oesterreich-poi/detail/201390/strandbad-st-gilgen.html' },
+      { label: 'Zwölferhorn Seilbahn – Betriebszeiten', url: 'https://www.zwoelferhorn.at/' },
+      { label: 'WolfgangseeSchifffahrt & SchafbergBahn – Fahrpläne', url: 'https://www.5schaetze.at/' },
+      { label: 'Mozarthaus St. Gilgen', url: 'https://www.mozarthaus.info/' },
+    ],
     content: `
-**St. Gilgen** liegt am westlichen Ende des Wolfgangsees, dort wo der See dem Salzkammergut zugewandt ist und Salzburg nur eine halbe Stunde entfernt liegt. Der Ort ist kleiner und ruhiger als das gegenüberliegende St. Wolfgang – und genau das ist sein Argument.
+**St. Gilgen** liegt am Westende des Wolfgangsees, mitten im Salzkammergut und nur rund 30 km von der Stadt Salzburg entfernt. Der See selbst ist gut zehn Kilometer lang und teilt sich zwischen Salzburg und Oberösterreich auf: St. Gilgen und Strobl gehören zu Salzburg, St. Wolfgang mit dem „Weißen Rössl“ und der Schafbergbahn liegt am Nordufer in Oberösterreich. St. Gilgen ist ruhiger als St. Wolfgang – und der beste Ausgangspunkt, wenn man ohne Auto anreist.
 
 ## Was dich erwartet
-Ein überschaubarer Ortskern mit Seepromenade, ein Badeplatz, die Talstation der Zwölferhornbahn und Schiffsanlegestellen. St. Gilgen ist kein Ort, der sich aufdrängt; man kommt hierher, um den See zu nutzen, nicht um ein Programm abzuarbeiten.
+Ein überschaubarer Ortskern mit Seepromenade, ein großes Strandbad ohne Eintritt, die Talstation der Zwölferhornbahn und die Anlegestelle der WolfgangseeSchifffahrt. Man kommt hierher, um den See zu nutzen, nicht um ein Programm abzuarbeiten.
 
-Historisch interessant: Mozarts Mutter wurde in St. Gilgen geboren, seine Schwester Nannerl lebte später hier. Das Mozarthaus am Hauptplatz erinnert daran – ein kleiner, ruhiger Kontrapunkt zum Mozart-Rummel in Salzburg.
+## Baden: zwei Plätze ohne Eintritt
+Für einen so bekannten See ungewöhnlich: In St. Gilgen badet man gratis.
 
-## Der Zwölferhorn
-Die Seilbahn bringt dich auf rund 1.500 Meter. Oben öffnet sich der Blick über den gesamten Wolfgangsee, hinüber zum Schafberg und bei guter Sicht bis ins Tennengebirge. Die Wege am Gipfelplateau sind gutmütig und auch mit Kindern machbar.
+- **Strandbad St. Gilgen** (Mondseestraße 12): weitläufige Anlage mit Kinderbereich, großer Steganlage mit Sprungbrett, Liegewiese, WC, Duschen, Kabinen und dem Restaurant Brunnwind. Laut Salzkammergut Tourismus ist der Eintritt kostenlos, Liegestühle gibt es gegen Gebühr – bezahlt wird laut einem [Preis-Check von SALZBURG24](https://www.salzburg24.at/news/salzburg/von-gratis-bis-ueber-10-euro-das-kostet-das-badevergnuegen-an-den-salzburger-seen-heuer-art-329824) (Juni 2026) nur das Parken.
+- **Badewiese Sonnplatz:** kleinere, ruhige Wiese am Ortsrand an der Mondseestraße, in der Nähe des Yachtclubs – ebenfalls ohne Eintritt.
 
-Der Abstieg zu Fuß ins Tal ist möglich, dauert aber und geht auf die Knie – die meisten fahren wieder mit der Bahn.
+Wer anderswo am See baden will: Die Liegewiese Gschwendt, der Naturstrand Wasswiese und das Waldbad Fürberg kosten laut SALZBURG24 Eintritt, an der Franzosenschanze zahlt man nur fürs Parken. Ende Juni 2026 hatte der See dort rund 22 °C. Die Badewasser-Qualität des Strandbads aus den offiziellen AGES-Proben steht in der Seitenleiste, die aktuellen Messwerte des Landes im Steckbrief [Wassertemperatur Wolfgangsee](/wassertemperatur/wolfgangsee).
 
-## Baden
-Der Wolfgangsee gehört zu den wärmeren Seen des Salzkammerguts und erreicht im Hochsommer angenehme Temperaturen. In St. Gilgen gibt es ein Strandbad mit Liegewiese; daneben existieren kleinere öffentliche Zugänge.
+## Das Zwölferhorn
+Die Zwölferhorn Seilbahn startet mitten im Ort auf 568 m; laut Betreiber dauert die Fahrt in den kleinen Gondeln rund elf Minuten. Von der Bergstation ist es nur ein kurzer Weg zum Gipfel auf 1.522 m – mit Blick über den ganzen Wolfgangsee, hinüber zum Schafberg und auf die umliegenden Salzkammergut-Seen. Die Bahn hat eine Sommer- und eine Wintersaison mit Revisionspausen dazwischen; die aktuellen Betriebszeiten stehen auf der Seite der Bahn.
 
-Wer mehr Platz sucht, fährt mit dem Schiff an eine andere Bucht – die Schifffahrt verbindet St. Gilgen, Strobl und St. Wolfgang und ist selbst schon ein Ausflug.
+Zu Fuß ins Tal geht es auch, das sind aber rund 950 Höhenmeter bergab – die meisten fahren wieder mit der Gondel.
 
-## Die Schifffahrt als Programm
-Das ist der Tipp für einen Tag ohne Auto: mit dem Bus aus Salzburg nach St. Gilgen, mit dem Schiff nach St. Wolfgang, dort mit der Schafbergbahn hinauf und denselben Weg zurück. Ein voller, aber sehr runder Tag – Fahrpläne vorab prüfen, weil Schiff und Bergbahn saisonal verkehren.
+## Mit dem Schiff zur Schafbergbahn
+Der Klassiker für einen Tag ohne Auto: mit dem Bus von Salzburg nach St. Gilgen, mit der WolfgangseeSchifffahrt hinüber zur Station „St. Wolfgang Schafbergbahn“ und mit der Zahnradbahn auf den Schafberg. Die Schafbergbahn gilt als steilste Zahnradbahn Österreichs und braucht laut Betreiber rund 35 Minuten auf den Gipfel. Schiff und Bergbahn gehören zum selben Betreiber und fahren nur saisonal, mit eigenem Vor-, Haupt- und Nachsaisonfahrplan – vorab prüfen, besonders für die letzte Rückfahrt.
+
+## Mozart in St. Gilgen
+Das **Mozarthaus** an der Ischler Straße 15 war früher das Pfleggericht. Mozarts Großvater Wolfgang Nikolaus Pertl ließ es als Pfleger um 1720 errichten, und Mozarts Mutter **Anna Maria Pertl** kam hier am 25. Dezember 1720 zur Welt. Mozarts Schwester **Nannerl** heiratete 1784 den St. Gilgener Pfleger Johann Baptist von Berchtold zu Sonnenburg und lebte bis zu seinem Tod 1801 im selben Haus. Wolfgang Amadeus selbst war übrigens nie in St. Gilgen. Ob das Haus gerade innen besichtigt werden kann, vorab auf der Seite des Mozarthauses prüfen.
 
 ## Beste Zeit
-**Mai bis Oktober.** Im Juni und September ist es am angenehmsten: warm genug, aber ohne die Hochsaison-Enge. Juli und August sind voll, besonders an Wochenenden.
+**Juni bis September** zum Baden, Juli und August sind an Wochenenden voll. Für Zwölferhorn, Schiff und Schafberg sind Juni und September oft die angenehmsten Monate: mildes Wetter, weniger Andrang.
 
 ## Anreise & Parken
-Von Salzburg rund 30 Minuten über die Wolfgangseestraße. Parkplätze gibt es im Ort, sie sind im Sommer kostenpflichtig und am Nachmittag knapp.
+Mit dem Auto von Salzburg über die Wolfgangseestraße (B 158) – rund 30 km, je nach Verkehr eine gute halbe Stunde. Die Parkplätze im Ort und beim Strandbad sind kostenpflichtig und an heißen Tagen am Nachmittag knapp.
 
-St. Gilgen ist mit dem Bus ab Salzburg sehr gut erreichbar – die Verbindung ist dicht und dauert kaum länger als die Autofahrt. An heißen Wochenenden ist das klar die bessere Wahl.
+Mit dem Bus: Die Linie 150 Salzburg – Bad Ischl hält in St. Gilgen, ebenso in Hof und Fuschl am See. An heißen Wochenenden ist das klar die entspanntere Wahl; Takt und Fahrzeit vorab beim Salzburger Verkehrsverbund prüfen.
 
 ## Ehrlich gesagt
-Der Wolfgangsee ist touristisch stark erschlossen, und das spürt man auch in St. Gilgen. Wer Abgeschiedenheit sucht, ist hier falsch – dafür gibt es stillere Seen in der Region.
-
-Das Ufer ist außerdem größtenteils verbaut oder privat; frei zugängliche Stellen sind begrenzt. Und die Zwölferhornbahn lohnt sich nur bei klarer Sicht – bei Hochnebel zahlt man für eine graue Wand.
+Der Wolfgangsee ist touristisch stark erschlossen, und das spürt man auch in St. Gilgen – wer Abgeschiedenheit sucht, ist hier falsch. Das Ufer ist großteils verbaut oder privat, die öffentlichen Plätze sind an Sommerwochenenden entsprechend voll. Der große Pluspunkt gegenüber Fuschlsee und Seenland: Man kann in St. Gilgen ohne Eintritt baden.
 
 ## Gut kombinierbar
-- [Fuschlsee](/blog/fuschlsee-baden) – zehn Minuten Richtung Salzburg, kleiner und ruhiger
-- [Bad Ischl](/blog/bad-ischl-kaiservilla) – das Zentrum des Salzkammerguts, rund 40 Minuten entfernt
-- [Mondsee](/blog/mondsee-baden-salzkammergut) – der wärmste See der Gegend
+- [Fuschlsee](/blog/fuschlsee-baden) – rund zehn Kilometer Richtung Salzburg, kleiner und kühler
+- [Bad Ischl](/blog/bad-ischl-kaiservilla) – die Kaiserstadt des Salzkammerguts, mit dem Bus 150 erreichbar
+- [Mondsee](/blog/mondsee-baden-salzkammergut) – gilt als einer der wärmeren Seen des Salzkammerguts, gleich nördlich über die Mondseestraße (B 154)
 
 ---
 
-**Kurz gesagt:** St. Gilgen ist die ruhigere Seite des Wolfgangsees und der beste Startpunkt für einen Seetag ganz ohne Auto.
+**Kurz gesagt:** St. Gilgen ist die ruhigere Seite des Wolfgangsees – gratis baden im Strandbad oder am Sonnplatz, bei klarer Sicht aufs Zwölferhorn und mit dem Schiff hinüber zur Schafbergbahn.
 `,
     affiliateLinks: [
       { label: 'Hotels am Wolfgangsee – booking.com', url: 'https://www.booking.com/searchresults.de.html?ss=St.+Gilgen' },
@@ -6519,52 +6533,73 @@ Wichtiger noch: Viele unterschätzen das Gelände oben. Weil die Auffahrt so ein
   },
   {
     slug: 'kitzsteinhorn-kaprun',
-    startCoords: [47.1900, 12.6900],
-    title: 'Kitzsteinhorn Kaprun – Salzburgs Gletscher am „Top of Salzburg"',
-    excerpt: 'Schnee das ganze Jahr, die Aussichtsplattform „Top of Salzburg" auf 3.029 m und eine Gletscher-Erlebniswelt: Das Kitzsteinhorn über Kaprun ist Hochgebirge zum Anfassen.',
+    startCoords: [47.2292, 12.7266],
+    startPoint: { name: 'Kitzsteinhorn-Talstation (Gletscherjet 1 / Panoramabahn), Kesselfallstraße 60, Kaprun', parking: 'Parkplätze an der Talstation; alternativ Bus 660 ab Bahnhof Zell am See', arrival: 'vormittags – laut Betreiber spätestens um 14 Uhr von hier hinauffahren', note: 'Zweiter Einstieg im Ortszentrum (Kaprun Center): MK Maiskogelbahn + 3K K-onnection, die aber nicht ganzjährig fahren.' },
+    title: 'Kitzsteinhorn Kaprun – „Top of Salzburg“ auf 3.029 m',
+    excerpt: 'Mit den Seilbahnen von Kaprun auf 3.029 m: Panorama-Plattformen mit Blick auf den Großglockner, ein Stollen durch den Berg, im Juli und August Schnee in der ICE ARENA – ganzjährig ohne Bergsteigerkenntnisse erreichbar.',
     date: '2026-06-15', category: 'Ausflug', region: 'salzburg', bestSeason: 'Ganzjährig',
-    highlights: ['Ganzjähriger Gletscher über Kaprun', 'Plattform "Top of Salzburg" (3.029 m)', 'Gletscher-Erlebniswelt & Stollen'],
+    highlights: ['TOP OF SALZBURG (Gipfelwelt 3000) ganzjährig per Seilbahn', 'Nationalpark Gallery: 360 m Stollen durch den Berg', 'Im Juli & August Schneerutschen in der ICE ARENA'],
+    planningMistakes: [
+      { fehler: 'Am Nachmittag losfahren', besser: 'Die Auffahrt dauert laut Betreiber 50 bis 70 Minuten mit mehreren Bahnen. Empfohlen ist die Bergfahrt spätestens um 13:30 Uhr ab Kaprun-Zentrum bzw. 14:00 Uhr ab der Talstation, die letzten Talfahrten gehen um 15:30 oder 16:00 Uhr.' },
+      { fehler: 'Bei Wolken einfach hinauffahren', besser: 'Die Auffahrt ist teuer, und bei Wolken über 2.500 m sieht man oben nur Grau. Vorher die Webcams auf kitzsteinhorn.at prüfen und im Zweifel verschieben.' },
+      { fehler: 'Im Sommer in T-Shirt und Sneakers kommen', besser: 'Auf 3.000 m ist es auch im Juli kalt und windig, oben liegt Schnee oder Schotter. Warme Jacke, Stirnband, feste geschlossene Schuhe, Sonnenbrille und Sonnenschutz mitnehmen – das empfiehlt auch der Betreiber.' },
+    ],
+    officialLinks: [
+      { label: 'Kitzsteinhorn – TOP OF SALZBURG', url: 'https://www.kitzsteinhorn.at/de/top-of-salzburg' },
+      { label: 'Kitzsteinhorn – Betriebs- & Öffnungszeiten', url: 'https://www.kitzsteinhorn.at/de/service/informationen/betriebs-oeffnungszeiten' },
+      { label: 'Kitzsteinhorn – Anreise & Parken', url: 'https://www.kitzsteinhorn.at/de/service/informationen/anreise-parken' },
+      { label: 'Kitzsteinhorn – Wetter & Webcams', url: 'https://www.kitzsteinhorn.at/de/service/informationen/wetter-webcams' },
+    ],
     content: `
-Das **Kitzsteinhorn** über Kaprun ist einer der wenigen Orte in Österreich, an denen man auch im Hochsommer auf einem Gletscher stehen kann – und zwar ohne Bergsteigerausrüstung. Von der Bergstation sind es nur ein paar Schritte bis zu Panoramaplattformen auf rund 3.000 Metern.
+Das **Kitzsteinhorn** (3.203 m) über Kaprun ist einer der wenigen Orte in Österreich, an denen man ganz ohne Bergsteigerkenntnisse in die Gletscherwelt kommt. Die Seilbahnen führen das ganze Jahr bis zur **Gipfelwelt 3000** auf 3.029 m – laut Betreiber Salzburgs höchstgelegenes Ausflugsziel und der höchste mit Seilbahnen erreichbare Punkt im Bundesland. Es liegt direkt an der Grenze zum Nationalpark Hohe Tauern.
 
-## Gipfelwelt 3000
-Die Aussichtsplattform "Top of Salzburg" liegt auf gut 3.000 Metern und blickt direkt auf den Großglockner und die Gletscherwelt der Hohen Tauern. Bei klarer Sicht ist das einer der eindrucksvollsten Ausblicke, die man in Österreich ohne eigene Bergerfahrung erreichen kann.
+## TOP OF SALZBURG (Gipfelwelt 3000)
+Oben gibt es zwei Panorama-Plattformen: „TOP OF SALZBURG“ und die Plattform am Ende der **Nationalpark Gallery**. Der Stollen ist laut Betreiber 360 m lang, führt quer durch das Kitzsteinhorn und hat sechs Infostationen zu Geschichte, Natur und Technik der Hohen Tauern – etwa zur Entstehung von Bergkristallen oder zum Permafrost. Am Ende öffnet sich der Blick bis zum Großglockner.
 
-Dazu gehört die **Nationalpark Gallery**, ein in den Fels getriebener Stollen mit Ausstellungsstationen zum Nationalpark Hohe Tauern, und ein Panoramakino. Das Ganze ist so angelegt, dass auch ein Besuch bei schlechtem Wetter nicht völlig umsonst ist – wobei die Aussicht dann natürlich fehlt.
+Dazu kommen das **Cinema 3000**, laut Betreiber Österreichs höchstgelegenes Kino, und das Gipfel Restaurant. Ein kurzer Panorama Trail führt von der Gallery-Plattform zu einem lebensgroßen Steinadler aus Bronze und weiter zur ICE ARENA. Nationalpark-Ranger bieten unter der Woche geführte Touren an (Programm auf der Seite des Betreibers).
 
-## Ganzjähriger Skibetrieb
-Das Kitzsteinhorn ist ein Gletscherskigebiet und hat deshalb eine ungewöhnlich lange Saison. Im Sommer trainieren hier Skiteams, im Herbst starten Wintersportler früher als anderswo. Für Sommergäste heißt das vor allem: Man kann im August auf Schnee stehen – auch wenn die Pisten dann begrenzt sind.
+## Schnee im Sommer: die ICE ARENA
+Im **Juli und August** ist am Gletscherplateau auf rund 3.000 m die ICE ARENA geöffnet: Schneerutschen mit kostenlosen Rutschgeräten, ein Förderband zurück nach oben, Schneemann bauen. Für Kinder ist das der Höhepunkt des Tages – mitten im Sommer im Schnee.
+
+Skifahren ist am Kitzsteinhorn dagegen kein Ganzjahresangebot: Die Skisaison beginnt meist schon im Herbst und reicht bis ins späte Frühjahr, die genauen Daten legt der Betreiber jedes Jahr neu fest. Im Hochsommer kommt man zum Schauen, Wandern und Rutschen.
 
 ## Wandern
-Rund um die Mittelstationen beginnen markierte Wege. Der **Gipfelweg** und die Wege auf Höhe der Alpincenter-Station bieten Hochgebirgskulisse bei überschaubarem Aufwand. Wichtig: Das ist Hochgebirge, nicht Almwanderung – Wetterumschwünge kommen schnell, und die Wege sind steinig.
+Der Betreiber teilt die Wege in zwei Höhenstufen:
+
+- **Langwied (rund 2.000 m):** leichte Rundwege ab der Häuslalm, etwa der Almrosenweg, der Häuslalmweg und der breite Hirterbodenweg, der sich laut Betreiber auch für Familien mit Kleinkindern eignet
+- **Alpincenter (2.450 m):** hochalpine Runden wie der Panoramaweg Gletscherblick oder die Wanderung zum Gletschersee über die Moräne – teils felsig, Trittsicherheit nötig
+- **Alexander Enzinger Weg:** anspruchsvoller Höhenweg zwischen Maiskogel und Kitzsteinhorn mit schmalen, ausgesetzten Stellen – nur für erfahrene Bergwanderer bei gutem Wetter
+
+Gratis-Wanderkarten gibt es laut Betreiber an den Kassen. Wichtig: Ab dem Alpincenter ist das Hochgebirge, Wetterumschwünge kommen schnell.
 
 ## Beste Zeit
-Von Juni bis Oktober für Aussicht und Wandern, von Herbst bis Frühjahr für Wintersport. Entscheidend ist weniger der Monat als die Sicht: Bei Hochnebel oder Wolken über 2.500 Metern steht man oben im Grau und sieht nichts.
-
-Deshalb der wichtigste Tipp: **Vorher die Bergwetterprognose und die Webcams prüfen.** Bei zweifelhaftem Wetter lieber verschieben – die Auffahrt ist zu teuer für einen Blindflug.
+Ganzjährig für die Gipfelwelt, **Juli und August** für die ICE ARENA und die Hochgebirgswege, Herbst bis Frühjahr zum Skifahren. Entscheidend ist weniger der Monat als die Sicht – vorher Bergwetter und Webcams prüfen.
 
 ## Anreise
-Kaprun liegt rund eine Stunde südlich von Salzburg, direkt neben Zell am See. Von dort führen Shuttlebusse zur Talstation; es gibt auch Parkplätze. Mit der Bahn bis Zell am See, dann Bus nach Kaprun – das funktioniert verlässlich.
+Kaprun liegt rund 100 km südlich von Salzburg, gleich neben Zell am See. Es gibt zwei Einstiege:
+
+- **Talstation am Kapruner Talschluss** (Kesselfallstraße 60): Gletscherjet 1 bzw. Panoramabahn, bis ganz oben laut Betreiber 50 bis 60 Minuten
+- **Kapruner Ortszentrum** (Kaprun Center): MK Maiskogelbahn, dann 3K K-onnection bis Langwied, rund 60 bis 70 Minuten – diese beiden Bahnen fahren aber nicht das ganze Jahr
+
+Ohne Auto: mit der Bahn bis Zell am See, dann mit dem Postbus **660** über Kaprun bis zur Kitzsteinhorn-Talstation. Übernachtungsgäste in der Region fahren mit dem Guest Mobility Ticket in ganz Salzburg mit den Öffis. Im Mai, Juni und von etwa Mitte September bis Anfang Oktober ersetzt wegen Revision ein Sessellift eine der Kabinenbahnen – Betriebszeiten tagesaktuell prüfen.
 
 ## Was du mitnehmen solltest
-- Warme Jacke, Mütze und Handschuhe – auf 3.000 Metern kann es auch im Juli um den Gefrierpunkt sein
+- Warme Jacke, Mütze oder Stirnband – auf 3.000 m kann es auch im Juli um den Gefrierpunkt sein
 - Sonnenbrille und hoher Lichtschutzfaktor: Schnee und Höhe verstärken die Strahlung erheblich
-- Feste Schuhe, auch für die kurzen Wege oben
-- Bei Kreislaufproblemen: den Höhenunterschied nicht unterschätzen
+- Feste, geschlossene Schuhe – beim Umsteigen liegt im Winter Schnee, im Sommer Schotter
+- Hunde dürfen mit, in den Bahnen und oben gilt laut Betreiber Leinen- und Maulkorbpflicht
 
 ## Ehrlich gesagt
-Die Auffahrt ist teuer – deutlich teurer als eine gewöhnliche Bergbahn. Das ist bei einem Gletscherskigebiet mit entsprechendem Aufwand nachvollziehbar, macht einen Fehlversuch bei schlechter Sicht aber besonders ärgerlich.
-
-Außerdem ist das Kitzsteinhorn ein durchgeplantes Ausflugsziel mit Gastronomie, Shop und viel Betrieb an schönen Tagen – wer Bergeinsamkeit sucht, findet sie hier nicht. Und die Höhe macht manchen zu schaffen: Kopfweh und Kurzatmigkeit sind auf 3.000 Metern normal, wenn man direkt aus dem Tal hochfährt.
+Die Auffahrt ist teuer – deutlich teurer als eine gewöhnliche Bergbahn. Das macht einen Fehlversuch bei schlechter Sicht besonders ärgerlich. Außerdem ist das Kitzsteinhorn ein durchgeplantes Ausflugsziel mit Gastronomie und viel Betrieb an schönen Tagen – Bergeinsamkeit findet man hier nicht. Und die Höhe macht manchen zu schaffen: Wer direkt aus dem Tal auf 3.000 m fährt, kommt schneller außer Atem; der Betreiber rät, oben öfter Pausen einzulegen.
 
 ## Gut kombinierbar
 - [Zell am See](/blog/zell-am-see-zeller-see) – der See direkt nebenan, ideal als Kontrastprogramm
 - [Hohe Tauern Nationalpark](/blog/hohe-tauern-nationalpark-salzburg) – dieselbe Bergwelt zu Fuß
-- [Heiligenblut & Großglockner](/blog/heiligenblut-grossglockner-dorf) – die Kärntner Seite des Massivs
+- [Heiligenblut & Großglockner](/blog/heiligenblut-grossglockner-dorf) – die Kärntner Seite des Glockners
 
 ---
 
-**Kurz gesagt:** Hochgebirge ohne Bergsteigen – aber nur an einem Tag mit garantiert klarer Sicht buchen.
+**Kurz gesagt:** Ganzjährig per Seilbahn auf 3.029 m, im Juli und August mit Schnee zum Rutschen – aber nur an einem Tag mit klarer Sicht und früh genug am Vormittag hinauffahren.
 `,
     affiliateLinks: [
       { label: 'Hotels in Kaprun – booking.com', url: 'https://www.booking.com/searchresults.de.html?ss=Kaprun' },

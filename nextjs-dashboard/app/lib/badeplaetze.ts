@@ -52,7 +52,7 @@ export const BADEPLAETZE: Badeplatz[] = [
   // Salzburg
   { name: 'Badeplätze am Fuschlsee', see: 'Fuschlsee', region: 'Salzburg', slug: 'fuschlsee-baden', features: ['gratis', 'schatten', 'wandern'], agesId: 'AT3230002600100010', hinweis: 'Gratis am öffentlichen Strand im Ortskern von Fuschl, die Bäder rundum kosten Eintritt. Dazu passt der Seerundweg (11 km, ca. 3 Std.).' },
   { name: 'Strandbad Zell am See', see: 'Zeller See', region: 'Salzburg', slug: 'zell-am-see-zeller-see', features: ['flach', 'wc', 'gastro'], agesId: 'AT3220005300250050', hinweis: 'Baden mit Blick auf die Hohen Tauern.' },
-  { name: 'Strandbad St. Gilgen', see: 'Wolfgangsee', region: 'Salzburg', slug: 'wolfgangsee-st-gilgen', features: ['flach', 'wc', 'gastro', 'schatten'], agesId: 'AT3230004400240030', hinweis: 'Familienfreundlich, direkt im Ort.' },
+  { name: 'Strandbad St. Gilgen', see: 'Wolfgangsee', region: 'Salzburg', slug: 'wolfgangsee-st-gilgen', features: ['gratis', 'flach', 'wc', 'gastro', 'schatten'], agesId: 'AT3230004400240030', hinweis: 'Großes Strandbad im Ort mit Kinderbereich, Steganlage mit Sprungbrett und Restaurant; Eintritt laut Salzkammergut Tourismus frei, Parken kostenpflichtig.' },
   // Oberösterreich
   { name: 'Freie Einstiege Attersee-Ostufer', see: 'Attersee', region: 'Oberösterreich', slug: 'attersee-baden', features: ['gratis', 'wandern'], agesId: 'AT3150006900010070', hinweis: 'Glasklares Wasser; wenige Parkplätze – Rad oder Bus nutzen.' },
   { name: 'Strandbad Gmunden', see: 'Traunsee', region: 'Oberösterreich', slug: 'traunsee-gmunden', features: ['wc', 'gastro', 'schatten'], agesId: 'AT3150000500270040', hinweis: 'Kühles, tiefes Wasser unterm Traunstein.' },

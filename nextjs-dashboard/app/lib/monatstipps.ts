@@ -31,7 +31,7 @@ export const MONATE: Monat[] = [
       { slug: 'seefeld-tirol', warum: 'Langlauf-Hochburg mit stabiler Schneelage bis in den späten Winter.' },
       { slug: 'stubaital-stubaier-gletscher', warum: 'Österreichs größtes Gletscherskigebiet, im Februar zuverlässig weiß.' },
       { slug: 'pitztaler-gletscher', warum: 'Tirols höchstgelegenes Skigebiet – auch bei wenig Schnee im Tal noch top.' },
-      { slug: 'kitzsteinhorn-kaprun', warum: 'Ganzjahresgletscher über Kaprun, im Hochwinter besonders verlässlich.' },
+      { slug: 'kitzsteinhorn-kaprun', warum: 'Gletscherskigebiet über Kaprun, im Hochwinter besonders verlässlich.' },
       { slug: 'innsbruck-sehenswuerdigkeiten', warum: 'Alpine Kulisse direkt hinter der Altstadt, ideal für einen Tag zwischen Kultur und Bergblick.' },
       { slug: 'rogner-bad-blumau-therme', warum: 'Warmes Hundertwasser-Bad, wenn draußen noch tiefster Winter herrscht.' },
       { slug: 'therme-lutzmannsburg', warum: 'Familientherme fürs verlängerte Wochenende – die Semesterferien fallen oft in diesen Monat.' },
