@@ -4,6 +4,7 @@ import { basislagerByRegion, BASISLAGER_RADIUS_KM } from '@/app/lib/basislager';
 import { BASE, regionName, breadcrumbSchema } from '@/app/lib/seo';
 import { CATEGORY_STYLE } from '@/app/lib/blog-utils';
 import { cloak } from '@/app/lib/affiliate';
+import { kartePunktHref } from '@/app/lib/karte-regionen';
 
 export const metadata: Metadata = {
   title: 'Basislager in Österreich – die besten Ausgangsorte für mehrere Ausflüge',
@@ -101,6 +102,15 @@ export default function BasislagerPage() {
                   {b.ziele.length > MAX_ZIELE && (
                     <li className="text-fine text-ink-soft pt-1">+ {b.ziele.length - MAX_ZIELE} weitere Ziele in der Nähe</li>
                   )}
+                  <li className="pt-1.5">
+                    <Link
+                      href={kartePunktHref([b.stay.lat, b.stay.lng], b.stay.ort, 10)}
+                      aria-label={`Umgebung von ${b.stay.ort} auf der Karte`}
+                      className="tap text-caption font-medium text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark"
+                    >
+                      Umgebung auf der Karte →
+                    </Link>
+                  </li>
                 </ul>
 
                 <a

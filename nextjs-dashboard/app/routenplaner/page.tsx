@@ -4,6 +4,8 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Routenplaner – Wanderrouten in Österreich',
   description: 'Plane deine Wanderroute in Österreich – Wegpunkte setzen, Distanz, Gehzeit & Höhenprofil berechnen.',
+  // Ohne eigene Angabe erbt die Seite '/' aus dem Root-Layout.
+  alternates: { canonical: '/routenplaner' },
 };
 
 export default function RoutenplanerPage() {

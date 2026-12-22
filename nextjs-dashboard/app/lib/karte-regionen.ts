@@ -69,3 +69,10 @@ export function karteHref(region?: string, kategorien?: string[]): string {
   if (kat) params.push(`kat=${kat}`);
   return params.length ? `/karte?${params.join('&')}` : '/karte';
 }
+
+/** Deep-Link auf /karte mit einem Punkt als Bezug: grüner Marker, beide Listen unter der Karte nach
+ *  Abstand zu diesem Punkt. Zoom 14 zeigt den Startpunkt selbst, 11 die Umgebung (je nach
+ *  Bildschirm etwa 10–30 km rundum), 10 einen größeren Umkreis (Basislager, abgelegene Artikel). */
+export function kartePunktHref(punkt: [number, number], name: string, zoom = 14): string {
+  return `/karte?lat=${punkt[0]}&lng=${punkt[1]}&zoom=${zoom}&name=${encodeURIComponent(name)}`;
+}

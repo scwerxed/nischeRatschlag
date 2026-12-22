@@ -27,6 +27,8 @@ const ARTICLE_COUNT = SPOTS.reduce((n, s) => n + s.articles.length, 0);
 export const metadata: Metadata = {
   title: 'Interaktive Wanderkarte',
   description: `Interaktive Österreich-Karte mit ${ARTICLE_COUNT} Ausflugszielen aus unserem Magazin (Wandern, Baden, Ausflüge), dazu Wanderwege, Gipfel und Unterkünfte – ganz Österreich oder je Bundesland.`,
+  // Ohne eigene Angabe erbt die Seite '/' aus dem Root-Layout – gilt auch für alle ?lat=/?region=-Varianten.
+  alternates: { canonical: '/karte' },
 };
 
 export default function KartePage() {

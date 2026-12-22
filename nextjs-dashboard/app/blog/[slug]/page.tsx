@@ -16,6 +16,7 @@ import { seasonStatus, SEASON_LABEL } from '@/app/lib/season';
 import { unterkuenfte } from '@/app/lib/unterkuenfte';
 import { nearestCityKm, distKm, nearbyPosts, UMKREIS_KM } from '@/app/lib/wochenendtrip';
 import { basislagerFuer, BASISLAGER_RADIUS_KM } from '@/app/lib/basislager';
+import { kartePunktHref } from '@/app/lib/karte-regionen';
 import { seeMessstellenFuer, badestelleFuer, steckbriefFuerBadestelle, AGES_EINSTUFUNG } from '@/app/lib/gewaesser';
 import { QUELLEN_LABEL, seeSlug } from '@/app/lib/seen-messstellen';
 import SeeLive from '@/app/ui/see-live';
@@ -209,8 +210,11 @@ export default async function BlogPostPage({ params }: Props) {
   // früher ein „Startpunkt“-Pin in der Landesmitte, der einen Ort vorgaukelte.
   const precise = post.startCoords ?? post.trails?.[0]?.coords?.[0];
   const mapHref = precise
-    ? `/karte?lat=${precise[0]}&lng=${precise[1]}&zoom=14&name=${encodeURIComponent(post.title)}`
+    ? kartePunktHref(precise, post.title)
     : `/karte?region=${encodeURIComponent(post.region)}`;
+  // Dieselbe Karte weiter herausgezoomt: Ziele und Unterkünfte rundum, nach Abstand gelistet.
+  // Liegt nichts im Umkreis, eine Stufe weiter – sonst wäre der Ausschnitt fast leer.
+  const umgebungHref = precise ? kartePunktHref(precise, post.title, nearby.length > 0 ? 11 : 10) : undefined;
   const mapCtaLabel = precise ? 'Startpunkt auf Karte' : 'Region auf Karte';
 
   // Weite Anfahrt von allen 6 Startstädten? Dann lohnt sich ggf. eine Übernachtung vor Ort statt
@@ -492,14 +496,20 @@ export default async function BlogPostPage({ params }: Props) {
             <ShareButtons title={post.title} />
           </div>
 
-          {/* Weitere Ziele im Umkreis (Luftlinie, auch über Bundesländergrenzen) */}
-          {nearby.length > 0 && (
+          {/* Weitere Ziele im Umkreis (Luftlinie, auch über Bundesländergrenzen). Liegt nichts so
+              nah, bleibt der Weg auf die Karte – dort lässt sich beliebig weit herauszoomen. */}
+          {umgebungHref && (
             <div className="mt-12">
-              <h2 className="font-serif text-tagline font-bold text-ink mb-1">Weitere Ziele im Umkreis</h2>
+              <h2 className="font-serif text-tagline font-bold text-ink mb-1">
+                {nearby.length > 0 ? 'Weitere Ziele im Umkreis' : 'Was liegt in der Umgebung?'}
+              </h2>
               <p className="text-caption text-ink-soft mb-4">
-                Andere Ziele bis {UMKREIS_KM}&nbsp;km Luftlinie vom Startpunkt, das nächste zuerst. Im Gebirge ist der tatsächliche Weg oft deutlich länger.
+                {nearby.length > 0
+                  ? <>Andere Ziele bis {UMKREIS_KM}&nbsp;km Luftlinie vom Startpunkt, das nächste zuerst. Im Gebirge ist der tatsächliche Weg oft deutlich länger.</>
+                  : <>Im Umkreis von {UMKREIS_KM}&nbsp;km Luftlinie haben wir noch kein weiteres Ziel beschrieben. Auf der Karte siehst du, was als Nächstes kommt – einfach herauszoomen.</>}
               </p>
-              <div className="grid sm:grid-cols-2 gap-4">
+              {nearby.length > 0 && (
+              <div className="grid sm:grid-cols-2 gap-4 mb-4">
                 {nearby.map((n) => (
                   <Link key={n.post.slug} href={`/blog/${n.post.slug}`} className="group block border border-hairline p-4 hover:border-ink transition rounded-lg">
                     <span className="flex items-baseline justify-between gap-3">
@@ -515,6 +525,10 @@ export default async function BlogPostPage({ params }: Props) {
                   </Link>
                 ))}
               </div>
+              )}
+              <Link href={umgebungHref} className="tap inline-flex items-center text-caption font-medium text-ink underline decoration-signal underline-offset-[3px] hover:text-signal-dark">
+                Ziele und Unterkünfte rundum auf der Karte, mit Abstand →
+              </Link>
             </div>
           )}
 
